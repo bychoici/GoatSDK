@@ -76,16 +76,6 @@ sync_core_sources() {
   rm -f "$SPM/GoatSDKCore/Sources/PrivacyInfo.xcprivacy" 2>/dev/null || true
 }
 
-sync_vk_bundles() {
-  [[ -d "$LIB/vk/VKID" ]] || return 0
-  local VK_SRC="$SPM/GoatSDKPlugins/Sources/GoatPluginVK"
-  mkdir -p "$VK_SRC"
-  rm -rf "$VK_SRC/VKID-Resources.bundle" "$VK_SRC/VKID-Core-Resources.bundle" "$VK_SRC/VKCaptchaSDKResources.bundle"
-  ditto "$LIB/vk/VKID/VKID-Resources.bundle" "$VK_SRC/VKID-Resources.bundle"
-  ditto "$LIB/vk/VKIDCore/VKID-Core-Resources.bundle" "$VK_SRC/VKID-Core-Resources.bundle"
-  ditto "$LIB/vk/VKCaptchaSDK/VKCaptchaSDKResources.bundle" "$VK_SRC/VKCaptchaSDKResources.bundle"
-}
-
 prepare_goatsdkcore() {
   mkdir -p "$ART/GoatSDKCore"
   require_dir "$LIB/GoatSDK"
@@ -115,8 +105,8 @@ prepare_firebase() {
 prepare_tiktok() {
   mkdir -p "$ART/GoatPluginTiktok"
   require_dir "$LIB/tiktok"
+  rm -f "$ART/GoatPluginTiktok/TikTokBusinessSDK.xcframework.zip"
   pack_xcframework_zip "$ART/GoatPluginTiktok" "TiktokSdkManager" "$LIB/tiktok"
-  pack_optional "$ART/GoatPluginTiktok" "TikTokBusinessSDK" "$LIB/tiktok"
 }
 
 prepare_applovin() {
@@ -128,19 +118,18 @@ prepare_applovin() {
 prepare_vk() {
   mkdir -p "$ART/GoatPluginVK"
   require_dir "$LIB/vk"
+  rm -f "$ART/GoatPluginVK/VKID.xcframework.zip" \
+    "$ART/GoatPluginVK/VKIDCore.xcframework.zip" \
+    "$ART/GoatPluginVK/VKCaptchaSDK.xcframework.zip"
   pack_xcframework_zip "$ART/GoatPluginVK" "VKSdkManager" "$LIB/vk"
-  pack_optional "$ART/GoatPluginVK" "VKID" "$LIB/vk/VKID"
-  pack_optional "$ART/GoatPluginVK" "VKIDCore" "$LIB/vk/VKIDCore"
-  zip_optional_xcfw "$LIB/vk/VKCaptchaSDK/VKCaptchaSDK.xcframework" "$ART/GoatPluginVK/VKCaptchaSDK.xcframework.zip"
-  sync_vk_bundles
 }
 
 prepare_naver() {
   mkdir -p "$ART/GoatPluginNaver"
   require_dir "$LIB/naver"
+  rm -f "$ART/GoatPluginNaver/NidThirdPartyLogin.xcframework.zip" \
+    "$ART/GoatPluginNaver/NidCore.xcframework.zip"
   pack_xcframework_zip "$ART/GoatPluginNaver" "NaverSdkManager" "$LIB/naver"
-  zip_optional_xcfw "$LIB/naver/NidThirdPartyLogin.xcframework" "$ART/GoatPluginNaver/NidThirdPartyLogin.xcframework.zip"
-  zip_optional_xcfw "$LIB/naver/NidCore.xcframework" "$ART/GoatPluginNaver/NidCore.xcframework.zip"
 }
 
 prepare_all() {

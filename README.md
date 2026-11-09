@@ -70,5 +70,5 @@ source sdk-upload.env
 ## 设计说明
 
 - Goat 二进制经 `export-xcframework.sh` → `GOAT_LIB` → `prepare-artifacts.sh` → `Artifacts/`。
-- 第三方 SDK：Firebase / Facebook / AppsFlyer / AppLovin MAX 等走官方 SPM；TikTok / Naver / VK 随插件 zip vendoring。
+- 第三方 SDK 均走官方 Git SPM（含 TikTok [`tiktok-business-ios-sdk`](https://github.com/tiktok/tiktok-business-ios-sdk)、Naver [`naveridlogin-sdk-ios-swift`](https://github.com/naver/naveridlogin-sdk-ios-swift)、VK [`vkid-ios-sdk`](https://github.com/VKCOM/vkid-ios-sdk)）；各插件 Artifacts 仅含 Goat `*SdkManager.xcframework.zip`。
 - 与 CocoaPods 并行维护；对外推荐 **单仓 + 单 tag**。

@@ -29,10 +29,13 @@ let package = Package(
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-Yandex.git", exact: "8050001.0.0"),
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-Liftoff.git", exact: "7070601.0.0"),
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-Chartboost.git", exact: "9130000.0.0"),
-        .package(url: "https://github.com/AppsFlyerSDK/AppsFlyerFramework.git", exact: "6.17.8"),
+        .package(url: "https://github.com/AppsFlyerSDK/AppsFlyerFramework.git", exact: "7.0.4"),
         .package(url: "https://github.com/facebook/facebook-ios-sdk", exact: "17.0.0"),
-        .package(url: "https://github.com/firebase/firebase-ios-sdk", exact: "12.10.0"),
-        .package(url: "https://github.com/google/GoogleSignIn-iOS", from: "8.0.0"),
+        .package(url: "https://github.com/firebase/firebase-ios-sdk", exact: "13.1.0"),
+        .package(url: "https://github.com/google/GoogleSignIn-iOS", exact: "10.1.0"),
+        .package(url: "https://github.com/tiktok/tiktok-business-ios-sdk", exact: "1.6.1"),
+        .package(url: "https://github.com/naver/naveridlogin-sdk-ios-swift", exact: "5.1.0"),
+        .package(url: "https://github.com/VKCOM/vkid-ios-sdk.git", exact: "2.9.5"),
     ],
     targets: [
         .binaryTarget(
@@ -112,16 +115,12 @@ let package = Package(
             name: "TiktokSdkManagerBinary",
             path: "Artifacts/GoatPluginTiktok/TiktokSdkManager.xcframework.zip"
         ),
-        .binaryTarget(
-            name: "TikTokBusinessSDKBinary",
-            path: "Artifacts/GoatPluginTiktok/TikTokBusinessSDK.xcframework.zip"
-        ),
         .target(
             name: "GoatPluginTiktok",
             dependencies: [
                 "GoatSDKCore",
                 "TiktokSdkManagerBinary",
-                "TikTokBusinessSDKBinary",
+                .product(name: "TikTokBusinessSDK", package: "tiktok-business-ios-sdk"),
             ],
             path: "GoatSDKPlugins/Sources/GoatPluginTiktok",
             linkerSettings: [.linkedLibrary("c++")]
@@ -131,21 +130,12 @@ let package = Package(
             name: "NaverSdkManagerBinary",
             path: "Artifacts/GoatPluginNaver/NaverSdkManager.xcframework.zip"
         ),
-        .binaryTarget(
-            name: "NidThirdPartyLoginBinary",
-            path: "Artifacts/GoatPluginNaver/NidThirdPartyLogin.xcframework.zip"
-        ),
-        .binaryTarget(
-            name: "NidCoreBinary",
-            path: "Artifacts/GoatPluginNaver/NidCore.xcframework.zip"
-        ),
         .target(
             name: "GoatPluginNaver",
             dependencies: [
                 "GoatSDKCore",
                 "NaverSdkManagerBinary",
-                "NidThirdPartyLoginBinary",
-                "NidCoreBinary",
+                .product(name: "NidThirdPartyLogin", package: "naveridlogin-sdk-ios-swift"),
             ],
             path: "GoatSDKPlugins/Sources/GoatPluginNaver"
         ),
@@ -154,33 +144,15 @@ let package = Package(
             name: "VKSdkManagerBinary",
             path: "Artifacts/GoatPluginVK/VKSdkManager.xcframework.zip"
         ),
-        .binaryTarget(
-            name: "VKIDBinary",
-            path: "Artifacts/GoatPluginVK/VKID.xcframework.zip"
-        ),
-        .binaryTarget(
-            name: "VKIDCoreBinary",
-            path: "Artifacts/GoatPluginVK/VKIDCore.xcframework.zip"
-        ),
-        .binaryTarget(
-            name: "VKCaptchaSDKBinary",
-            path: "Artifacts/GoatPluginVK/VKCaptchaSDK.xcframework.zip"
-        ),
         .target(
             name: "GoatPluginVK",
             dependencies: [
                 "GoatSDKCore",
                 "VKSdkManagerBinary",
-                "VKIDBinary",
-                "VKIDCoreBinary",
-                "VKCaptchaSDKBinary",
+                .product(name: "VKID", package: "vkid-ios-sdk"),
             ],
             path: "GoatSDKPlugins/Sources/GoatPluginVK",
-            resources: [
-                .copy("VKID-Resources.bundle"),
-                .copy("VKID-Core-Resources.bundle"),
-                .copy("VKCaptchaSDKResources.bundle"),
-            ]
+            sources: ["Module.swift"]
         ),
 
         .binaryTarget(
