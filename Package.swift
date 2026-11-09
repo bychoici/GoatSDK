@@ -33,7 +33,6 @@ let package = Package(
         .package(url: "https://github.com/facebook/facebook-ios-sdk", exact: "17.0.0"),
         .package(url: "https://github.com/firebase/firebase-ios-sdk", exact: "13.1.0"),
         .package(url: "https://github.com/google/GoogleSignIn-iOS", exact: "10.1.0"),
-        .package(url: "https://github.com/tiktok/tiktok-business-ios-sdk", exact: "1.6.1"),
         .package(url: "https://github.com/naver/naveridlogin-sdk-ios-swift", exact: "5.1.0"),
         .package(url: "https://github.com/VKCOM/vkid-ios-sdk.git", exact: "2.9.5"),
     ],
@@ -115,12 +114,16 @@ let package = Package(
             name: "TiktokSdkManagerBinary",
             path: "Artifacts/GoatPluginTiktok/TiktokSdkManager.xcframework.zip"
         ),
+        .binaryTarget(
+            name: "TikTokBusinessSDKBinary",
+            path: "Artifacts/GoatPluginTiktok/TikTokBusinessSDK.xcframework.zip"
+        ),
         .target(
             name: "GoatPluginTiktok",
             dependencies: [
                 "GoatSDKCore",
                 "TiktokSdkManagerBinary",
-                .product(name: "TikTokBusinessSDK", package: "tiktok-business-ios-sdk"),
+                "TikTokBusinessSDKBinary",
             ],
             path: "GoatSDKPlugins/Sources/GoatPluginTiktok",
             linkerSettings: [.linkedLibrary("c++")]

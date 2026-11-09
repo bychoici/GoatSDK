@@ -70,5 +70,5 @@ source sdk-upload.env
 ## 设计说明
 
 - Goat 二进制经 `export-xcframework.sh` → `GOAT_LIB` → `prepare-artifacts.sh` → `Artifacts/`。
-- 第三方 SDK 均走官方 Git SPM（含 TikTok [`tiktok-business-ios-sdk`](https://github.com/tiktok/tiktok-business-ios-sdk)、Naver [`naveridlogin-sdk-ios-swift`](https://github.com/naver/naveridlogin-sdk-ios-swift)、VK [`vkid-ios-sdk`](https://github.com/VKCOM/vkid-ios-sdk)）；各插件 Artifacts 仅含 Goat `*SdkManager.xcframework.zip`。
+- 第三方：Naver / VK 走官方 Git SPM；**TikTok** 使用 Artifacts 内 `TikTokBusinessSDK.xcframework.zip`（1.6.1，与 pod 对齐），勿使用官方 `tiktok-business-ios-sdk` Git 包（与 AppLovin Pangle 的 `AdsGlobalPackage` SPM target 重名会导致解析失败）。若同时接 Applovin + TikTok，注意 Pangle 可能另带一份 TikTok，需按业务评估是否同时启用两插件。
 - 与 CocoaPods 并行维护；对外推荐 **单仓 + 单 tag**。

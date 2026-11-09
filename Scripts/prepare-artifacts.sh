@@ -105,8 +105,8 @@ prepare_firebase() {
 prepare_tiktok() {
   mkdir -p "$ART/GoatPluginTiktok"
   require_dir "$LIB/tiktok"
-  rm -f "$ART/GoatPluginTiktok/TikTokBusinessSDK.xcframework.zip"
   pack_xcframework_zip "$ART/GoatPluginTiktok" "TiktokSdkManager" "$LIB/tiktok"
+  pack_xcframework_zip "$ART/GoatPluginTiktok" "TikTokBusinessSDK" "$LIB/tiktok"
 }
 
 prepare_applovin() {

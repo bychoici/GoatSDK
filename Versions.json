@@ -1,9 +1,9 @@
 {
-  "packageReleaseTag": "5.10.4",
+  "packageReleaseTag": "5.10.5",
   "modules": {
     "GoatSDKCore": {
-      "podspecVersion": "5.10.4",
-      "artifactoryZip": "sdk-ios-5.10.4.zip",
+      "podspecVersion": "5.10.5",
+      "artifactoryZip": "sdk-ios-5.10.5.zip",
       "localEquivalent": "../GoatSDK.zip"
     },
     "GoatPluginApplovin": {
@@ -32,7 +32,7 @@
     "GoatPluginApplovinYandexAdapter": "CocoaPods pins Yandex adapter 8.6.0.0; AppLovin SPM latest at publish time is 8.5.0.1 (8050001.0.0). Update Package.swift when AppLovin publishes 8.6.0.0.",
     "GoatPluginFirebaseSPM": "firebase-ios-sdk 13.1.0 + GoogleSignIn-iOS 10.1.0 (required for gtm-session-fetcher / app-check alignment)",
     "GoatPluginAppsflyerSPM": "AppsFlyerFramework 7.0.4",
-    "GoatPluginTiktokSPM": "TikTokBusinessSDK 1.6.1 (podspec 对齐)",
+    "GoatPluginTiktokSPM": "TikTokBusinessSDK 1.6.1 vendored xcframework in Artifacts/GoatPluginTiktok",
     "GoatPluginNaverSPM": "NidThirdPartyLogin 5.1.0 via naveridlogin-sdk-ios-swift",
     "GoatPluginVKSPM": "VKID 2.9.5 via vkid-ios-sdk (Captcha 随官方包传递依赖)"
   }
