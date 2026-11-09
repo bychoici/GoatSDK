@@ -1,0 +1,40 @@
+﻿/*
+  Localizable.strings
+
+  Created by choici o on 2021/3/27.
+  波兰 POLISH
+*/
+
+
+"__UC_STRING_OOPS__" = "Niestety wystąpił nieznany błąd. Skontaktuj się z naszym działem obsługi klienta.";
+"__GTS_STRING_ALERT__" = "Uwaga";
+"__GTS_STRING_CONFRIM__" = "Potwierdź";
+"__GTS_STRING_INPUT__" = "Wprowadź";
+"__GTS_STRING_CANCEL__" = "Anuluj";
+"__GTS_STRING_OK__" = "OK";
+"__GTS_STRING_ORDER_MSG__" = "Nie masz teraz żadnego oczekującego zamówienia. Potwierdź swoje zamówienie.";
+"__GTS_STRING_SHARE_SUCC__" = "Udostępnienie udane";
+"__GTS_STRING_SHARE_FAIL__" = "Udostępnienie nieudane";
+"__GTS_STRING_SHARE_CANCEL__" = "Udostępnienie anulowane";
+"__GTS_STRING_CORRECT__" = "Podaj odpowiedni typ";
+"__GTS_STRING_LOGIN_FAIL__" = "Twój status logowania wygasł. Zaloguj się ponownie, aby kontynuować.";
+"__GTS_STRING_ERROR__" = "Błąd";
+"__GTS_STRING_SET_ACCOUNT__" = "Włącz Game Center w ustawieniach systemowych.";
+"__GTS_STRING_CANCELLED__" = "Anulowano";
+"__GTS_STRING_PRO_ERROR__" = "Błąd procesu";
+"__GTS_STRING_TRY_AGAIN__" = "Błąd. Spróbuj ponownie";
+"__UC_UPDATE_MES__" = "Update Reminder:";
+"__UC_UPDATE_LIJI__" = "Update Now";
+"__CS_TEXT_ERROR__" = "Text Error";
+"__GTS_UC_NO_ALWAYS_REMIND__" = "Nie pokazuj ponownie przez następne 7 dni";
+
+"__GTS_PAY_ERROR_MESSAGE_CANCEL__" = "Zakup anulowany";
+"__GTS_PAY_ERROR_MESSAGE_SKU_INVALID__" = "Nieprawidłowy identyfikator produktu";
+"__GTS_PAY_ERROR_MESSAGE_CLIENT_NO_ALLOWED__" = "Zakup niedozwolony";
+"__GTS_PAY_ERROR_MESSAGE_DEVICE_NO_ALLOWED__" = "Płatności na tym urządzeniu są niedozwolone";
+"__GTS_PAY_ERROR_MESSAGE_SKU_NO_AVALIABLE__" = "Produkt niedostępny w Twoim regionie";
+"__GTS_PAY_ERROR_MESSAGE_NOT_NETWORK__" = "Połączenie sieciowe nie powiodło się";
+"__GTS_PAY_ERROR_MESSAGE_USER_NOT_ALLOWED__" = "Zezwól na dostęp do usług w chmurze";
+"__GTS_PAY_ERROR_MESSAGE_USER_PRIVACY__" = "Zaakceptuj politykę prywatności Apple";
+
+"__GTS_PAY_ERROR_MESSAGE_APPLE_PRODUCT_NOT_FOUND__" = "Nie znaleziono produktów płatności dla zalogowanego konta Apple. Przełącz konto lub spróbuj ponownie później.";

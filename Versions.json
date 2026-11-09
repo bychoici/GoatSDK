@@ -1,0 +1,34 @@
+{
+  "packageReleaseTag": "5.10.0",
+  "modules": {
+    "GoatSDKCore": {
+      "podspecVersion": "5.10.0",
+      "artifactoryZip": "sdk-ios-5.10.0.zip",
+      "localEquivalent": "../GoatSDK.zip"
+    },
+    "GoatPluginApplovin": {
+      "podspecVersion": "2.8"
+    },
+    "GoatPluginAppsflyer": {
+      "podspecVersion": "1.10"
+    },
+    "GoatPluginFacebook": {
+      "podspecVersion": "1.9"
+    },
+    "GoatPluginFirebase": {
+      "podspecVersion": "1.19"
+    },
+    "GoatPluginNaver": {
+      "podspecVersion": "1.0.2"
+    },
+    "GoatPluginTiktok": {
+      "podspecVersion": "1.2"
+    },
+    "GoatPluginVK": {
+      "podspecVersion": "1.4"
+    }
+  },
+  "notes": {
+    "GoatPluginApplovinYandexAdapter": "CocoaPods pins Yandex adapter 8.6.0.0; AppLovin SPM latest at publish time is 8.5.0.1 (8050001.0.0). Update Package.swift when AppLovin publishes 8.6.0.0."
+  }
+}

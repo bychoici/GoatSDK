@@ -1,0 +1,7 @@
+.DS_Store
+__MACOSX/
+.swiftpm/
+.build/
+Package.resolved
+*.xcuserstate
+Scripts/sdk-upload.env

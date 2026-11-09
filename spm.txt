@@ -1,0 +1,50 @@
+Goat SDK — Swift Package Manager 发版说明
+========================================
+
+目录：与 ../cocoapods 并列，迁移自以下 podspec：
+  GoatSDKCore, GoatPluginApplovin, GoatPluginAppsflyer, GoatPluginFacebook,
+  GoatPluginFirebase, GoatPluginNaver, GoatPluginTiktok, GoatPluginVK
+
+1. 一键导出 xcframework + 上传 + 更新 SPM（推荐）
+   cd /Users/choicio/Desktop/GOAT_LIB/spm/Scripts
+   source sdk-upload.env      # 见 sdk-upload.env.example，勿提交密码
+   ./release-module.sh sdk-ios 5.10.1 --upload --publish-git   # 含 git 收尾
+   ./release-module.sh sdk-ios 5.10.1 --upload                 # 不含 git，仅本地+Artifactory+Artifacts
+   ./release-module.sh MaxSdkManager 2.8 --upload
+   ./release-module.sh FirebaseSdkManager 1.19 --upload
+   ModuleKey 列表见 release-manifest.json
+
+   （若 GOAT_LIB/spm 不是 git 仓库而要用 --publish-git：clone 远端 spm 到某路径后
+    export GOAT_SPM_ROOT=/path/to/spm-clone）
+
+2. 仅刷新 SPM Artifacts（GOAT_LIB 已手动更新时）
+   ./Scripts/prepare-artifacts.sh
+
+3. 校验 Package 结构
+   cd /path/to/spm
+   ./Scripts/validate.sh
+   （Core 单独：cd GoatSDKCore && swift package resolve）
+
+4. 发布（替代 pod trunk push）
+   git add -A && git commit -m "Release GoatSDK SPM 5.10.0"
+   git tag 5.10.0
+   git push origin main --tags
+
+5. 合作伙伴集成（Xcode）
+   File → Add Package Dependencies → 本仓库 Git URL
+   Dependency Rule：Exact Version 5.10.0（与 Versions.json packageReleaseTag 一致）
+   按需勾选 Product：GoatSDKCore、GoatPluginFirebase …
+
+6. CocoaPods 对照
+   pod 'GoatSDKCore','5.10.0'     → Product GoatSDKCore
+   pod 'GoatPluginFirebase','1.19' → Product GoatPluginFirebase
+
+7. 宿主工程 Build Settings（与 podspec xcconfig 一致）
+   Other Linker Flags 增加：-ObjC
+   GoatSDKCore 建议 weak link：AdSupport, AdServices, CoreTelephony, StoreKit,
+   AppTrackingTransparency, SwiftUI, WebKit（可在 Xcode → General → Frameworks 设为 Optional）
+
+8. Artifactory 远程二进制（可选）
+   Artifacts/checksums.txt 已生成各 zip 的 checksum；
+   可将 Artifacts 上传到 repo.goatgames.com 后，把 Package.swift 中
+   path: 改为 url: + checksum:（与 GoatSDKCore.podspec 的 :http 路径并列维护）。

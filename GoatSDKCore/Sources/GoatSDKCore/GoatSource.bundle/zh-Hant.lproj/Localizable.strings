@@ -1,0 +1,51 @@
+/*
+  Localizable.strings
+
+  Created by choici o on 2021/3/27.
+  
+*/
+
+
+"__UC_STRING_OOPS__" = "哎呀！發生了未知錯誤，請聯繫客服。";
+"__GTS_STRING_ALERT__" = "警示";
+"__GTS_STRING_CONFRIM__" = "確認";
+"__GTS_STRING_INPUT__" = "輸入";
+"__GTS_STRING_CANCEL__" = "取消";
+"__GTS_STRING_OK__" = "可以";
+"__GTS_STRING_ORDER_MSG__" = "你現在沒有任何待定的訂單了。請確認您的訂單。";
+"__GTS_STRING_SHARE_SUCC__" = "分享成功";
+"__GTS_STRING_SHARE_FAIL__" = "分享失敗";
+"__GTS_STRING_SHARE_CANCEL__" = "分享取消";
+"__GTS_STRING_CORRECT__" = "輸入正確的類型";
+"__GTS_STRING_LOGIN_FAIL__" = "您的登入狀態已過期，請重新登入。";
+"__GTS_STRING_ERROR__" = "錯誤";
+"__GTS_STRING_SET_ACCOUNT__" = "請在系統設定中開啟Game Center功能";
+"__GTS_STRING_CANCELLED__" = "已取消";
+"__GTS_STRING_PRO_ERROR__" = "流程錯誤";
+"__GTS_STRING_TRY_AGAIN__" = "失敗，請再試一次";
+"__UC_UPDATE_MES__" = "更新提示:";
+"__UC_UPDATE_LIJI__" = "立即更新";
+"__CS_TEXT_ERROR__" = "語言糾錯";
+"__GTS_UC_NO_ALWAYS_REMIND__" = "近7天不再提示";
+
+"__GTS_PHONE_BINDING_TITLE__" = "綁定手機號碼";
+"__GTS_PHONE_BINDING_SUBTITLE__" = "綁定領取專屬獎勵";
+"__GTS_PHONE_REMIND_NUMBER__" = "手機號碼";
+"__GTS_PHONE_INPUT_NUMBER__" = "請輸入手機號碼";
+"__GTS_PHONE_REMIND_CODE__" = "驗證碼";
+"__GTS_PHONE_INPUT_VERIFY_CODE__" = "請輸入驗證碼";
+"__GTS_PHONE_GET_VERIFY_CODE__" = "獲取驗證碼";
+"__GTS_PHONE_BIND_PHONE__" = "立即綁定";
+"__GTS_PHONE_BINDED__" = "已綁定";
+"__GTS_PHONE_BINDING_TIP__" = "成功綁定後，該手機號將用於接收遊戲活動、更新等通知，同時保障帳號安全，提升遊戲體驗。點擊“取得驗證碼”即表示您同意我們向該手機號傳送驗證及相關服務簡訊。";
+
+"__GTS_PAY_ERROR_MESSAGE_CANCEL__" = "購買已取消";
+"__GTS_PAY_ERROR_MESSAGE_SKU_INVALID__" = "商品ID無效";
+"__GTS_PAY_ERROR_MESSAGE_CLIENT_NO_ALLOWED__" = "不允許購買";
+"__GTS_PAY_ERROR_MESSAGE_DEVICE_NO_ALLOWED__" = "此裝置不允許付款";
+"__GTS_PAY_ERROR_MESSAGE_SKU_NO_AVALIABLE__" = "您所在區域無法購買此商品";
+"__GTS_PAY_ERROR_MESSAGE_NOT_NETWORK__" = "網路連線失敗";
+"__GTS_PAY_ERROR_MESSAGE_USER_NOT_ALLOWED__" = "請允許存取雲端服務";
+"__GTS_PAY_ERROR_MESSAGE_USER_PRIVACY__" = "請接受Apple隱私權政策";
+
+"__GTS_PAY_ERROR_MESSAGE_APPLE_PRODUCT_NOT_FOUND__" = "当前 Apple 帳號未查詢到支付商品，請切換帳號或稍後重試";

@@ -1,0 +1,38 @@
+/*
+  Localizable.strings
+
+  Created by choici o on 2024/8/26.
+  泰语 th
+*/
+
+
+"__UC_STRING_OOPS__" = "มีปัญหาที่ไม่ทราบสาเหตุ โปรดติดต่อฝ่ายบริการลูกค้า";
+"__GTS_STRING_ALERT__" = "";
+"__GTS_STRING_CONFRIM__" = "ยืนยัน";
+"__GTS_STRING_INPUT__" = "";
+"__GTS_STRING_CANCEL__" = "เกมของฉัน";
+"__GTS_STRING_OK__" = "OK";
+"__GTS_STRING_ORDER_MSG__" = "คุณไม่มีคำสั่งซื้อที่กำลังรอดำเนินการในขณะนี้ กรุณายืนยันคำสั่งซื้อของคุณ";
+"__GTS_STRING_SHARE_SUCC__" = "";
+"__GTS_STRING_SHARE_FAIL__" = "";
+"__GTS_STRING_SHARE_CANCEL__" = "";
+"__GTS_STRING_CORRECT__" = "";
+"__GTS_STRING_LOGIN_FAIL__" = "";
+"__GTS_STRING_ERROR__" = "";
+"__GTS_STRING_SET_ACCOUNT__" = "โปรดตั้งค่าบัญชี Game Center ในการตั้งค่าแล้วเริ่มเกมใหม่";
+"__GTS_STRING_CANCELLED__" = "ยกเลิก";
+"__GTS_STRING_PRO_ERROR__" = "";
+"__GTS_STRING_TRY_AGAIN__" = "";
+"__UC_UPDATE_MES__" = "แจ้งเตือนการอัปเดต";
+"__UC_UPDATE_LIJI__" = "อัปเดตทันที";
+"__CS_TEXT_ERROR__" = "ข้อความผิดพลาด";
+"__GTS_UC_NO_ALWAYS_REMIND__" = "ไม่ต้องแสดงอีกใน 7 วันถัดไป";
+
+"__GTS_PAY_ERROR_MESSAGE_CANCEL__" = "การซื้อถูกยกเลิก";
+"__GTS_PAY_ERROR_MESSAGE_SKU_INVALID__" = "รหัสสินค้าไม่ถูกต้อง";
+"__GTS_PAY_ERROR_MESSAGE_CLIENT_NO_ALLOWED__" = "ไม่อนุญาตให้ซื้อ";
+"__GTS_PAY_ERROR_MESSAGE_DEVICE_NO_ALLOWED__" = "ไม่อนุญาตให้ชำระเงินบนอุปกรณ์นี้";
+"__GTS_PAY_ERROR_MESSAGE_SKU_NO_AVALIABLE__" = "สินค้าไม่พร้อมใช้งานในภูมิภาคของคุณ";
+"__GTS_PAY_ERROR_MESSAGE_NOT_NETWORK__" = "การเชื่อมต่อเครือข่ายล้มเหลว";
+"__GTS_PAY_ERROR_MESSAGE_USER_NOT_ALLOWED__" = "โปรดอนุญาตการเข้าถึงบริการคลาวด์";
+"__GTS_PAY_ERROR_MESSAGE_USER_PRIVACY__" = "โปรดยอมรับนโยบายความเป็นส่วนตัวของ Apple";

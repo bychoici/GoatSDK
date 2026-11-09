@@ -1,0 +1,66 @@
+/*
+  Localizable.strings
+
+  Created by choici o on 2021/3/27.
+  英语
+*/
+
+"__UC_STRING_OOPS__" = "Oops! An unknown error has occurred, please contact our customer service.";
+
+//2021-10-28新增
+
+"__GTS_STRING_ALERT__" = "Alert";
+"__GTS_STRING_CONFRIM__" = "CONFIRM";
+"__GTS_STRING_INPUT__" = "INPUT";
+"__GTS_STRING_CANCEL__" = "CANCEL";
+"__GTS_STRING_OK__" = "OK";
+
+"__GTS_STRING_ORDER_MSG__" = "You don't have any pending order now. Please confirm your order.";
+"__GTS_STRING_SHARE_SUCC__" = "Sharing success";
+"__GTS_STRING_SHARE_FAIL__" = "Sharing Failure";
+"__GTS_STRING_SHARE_CANCEL__" = "Sharing Cancel";
+"__GTS_STRING_CORRECT__" = "Enter the correct type";
+"__GTS_STRING_LOGIN_FAIL__" = "The login status has expired, please relogin to continue.";
+"__GTS_STRING_ERROR__" = "Error";
+"__GTS_STRING_SET_ACCOUNT__" = "Please set Game Center acount in settings, and restart the game.";
+"__GTS_STRING_CANCELLED__" = "Cancelled";
+"__GTS_STRING_PRO_ERROR__" = "Process Error";
+"__GTS_STRING_TRY_AGAIN__" = "Failure,Please Try Again";
+"__UC_UPDATE_MES__" = "Update Reminder:";
+"__UC_UPDATE_LIJI__" = "Update Now";
+"__CS_TEXT_ERROR__" = "Text Error";
+
+"__JP_PL_TITLE__" = "Restriction on Top-up";
+"__JP_PL_CONTENT__" = "Please confirm your age.\nMinor need consent from their guardians(e.g., parents) before recharging in-game currency.";
+"__JP_PL_CHOOSE_AGE_1__" = "Under 16:";
+"__JP_PL_CHOOSE_CONTENT_1__" = "less than 5000 yen per month.";
+"__JP_PL_CHOOSE_AGE_2__" = "Over 16 but under 19: ";
+"__JP_PL_CHOOSE_CONTENT_2__" = "less than 20000 yen per month.";
+"__JP_PL_CHOOSE_AGE_3__" = "Over 20: ";
+"__JP_PL_CHOOSE_CONTENT_3__" = "no limit.";
+"__JP_PL_BACK_ALERT__" = "If you don't fill in the age, you will not be able to use the Mall function.";
+"__JP_PL_CONFRIM__" = "Confirm";
+"__JP_PL_CANCEL__" = "Cancel";
+
+"__GTS_UC_NO_ALWAYS_REMIND__" = "Do not show again for the next 7 days";
+
+"__GTS_PHONE_BINDING_TITLE__" = "Connection";
+"__GTS_PHONE_BINDING_SUBTITLE__" = "for EXCLUSIVE rewards";
+"__GTS_PHONE_REMIND_NUMBER__" = "Number";
+"__GTS_PHONE_INPUT_NUMBER__" = "Enter Your Phone Number";
+"__GTS_PHONE_REMIND_CODE__" = "Verification Code";
+"__GTS_PHONE_INPUT_VERIFY_CODE__" = "Enter the Code";
+"__GTS_PHONE_GET_VERIFY_CODE__" = "Get Code";
+"__GTS_PHONE_BIND_PHONE__" = "Connect Now";
+"__GTS_PHONE_BINDED__" = "Already done";
+"__GTS_PHONE_BINDING_TIP__" = "After binding, this number will be used for game notifications, account security, and better gaming experience. Clicking \"Get  Code\" confirms your consent to receive verification and service messages.";
+
+"__GTS_PAY_ERROR_MESSAGE_CANCEL__" = "Purchase cancelled";
+"__GTS_PAY_ERROR_MESSAGE_SKU_INVALID__" = "Invalid product ID";
+"__GTS_PAY_ERROR_MESSAGE_CLIENT_NO_ALLOWED__" = "Purchase not allowed";
+"__GTS_PAY_ERROR_MESSAGE_DEVICE_NO_ALLOWED__" = "Payments not allowed on this device";
+"__GTS_PAY_ERROR_MESSAGE_SKU_NO_AVALIABLE__" = "Product not available in your region";
+"__GTS_PAY_ERROR_MESSAGE_NOT_NETWORK__" = "Network connection failed";
+"__GTS_PAY_ERROR_MESSAGE_USER_NOT_ALLOWED__" = "Please allow access to cloud services";
+"__GTS_PAY_ERROR_MESSAGE_USER_PRIVACY__" = "Please accept Apple's privacy policy";
+

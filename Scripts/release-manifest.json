@@ -1,0 +1,98 @@
+{
+  "sdk-ios": {
+    "artifactId": "sdk-ios",
+    "spmVersionKey": "GoatSDKCore",
+    "uploadZip": "GoatSDK.zip",
+    "libDir": "GoatSDK",
+    "zipPrefix": "GoatSDK",
+    "builds": [
+      { "scheme": "GoatBasic", "project": "GoatBasic/GoatBasic.xcodeproj", "product": "GoatBasic" },
+      { "scheme": "GoatSDK", "project": "GoatSDK/GoatSDK.xcodeproj", "product": "GoatSDK" }
+    ],
+    "extras": [
+      { "from": "example-ios-objc/GOAT_LIB/Goat/SDKEmpty.swift", "to": "SDKEmpty.swift" },
+      { "from": "example-ios-objc/GOAT_LIB/Goat/GoatSource.bundle", "to": "GoatSource.bundle" }
+    ]
+  },
+  "GoatSDK": {
+    "extends": "sdk-ios",
+    "builds": [{ "scheme": "GoatSDK", "project": "GoatSDK/GoatSDK.xcodeproj", "product": "GoatSDK" }]
+  },
+  "GoatBasic": {
+    "extends": "sdk-ios",
+    "builds": [{ "scheme": "GoatBasic", "project": "GoatBasic/GoatBasic.xcodeproj", "product": "GoatBasic" }]
+  },
+  "AppsFlyerSdkManager": {
+    "artifactId": "plugin-ios-appsflyer",
+    "spmVersionKey": "GoatPluginAppsflyer",
+    "uploadZip": "appsflyer.zip",
+    "libDir": "appsflyer",
+    "zipPrefix": "appsflyer",
+    "builds": [
+      { "scheme": "AppsFlyerSdkManager", "project": "AppsFlyerSdkManager/AppsFlyerSdkManager.xcodeproj", "product": "AppsFlyerSdkManager" }
+    ]
+  },
+  "FacebookSdkManager": {
+    "artifactId": "plugin-ios-facebook",
+    "spmVersionKey": "GoatPluginFacebook",
+    "uploadZip": "facebook.zip",
+    "libDir": "facebook",
+    "zipPrefix": "facebook",
+    "builds": [
+      { "scheme": "FacebookSdkManager", "project": "FacebookSdkManager/FacebookSdkManager.xcodeproj", "product": "FacebookSdkManager" }
+    ]
+  },
+  "FirebaseSdkManager": {
+    "artifactId": "plugin-ios-firebase",
+    "spmVersionKey": "GoatPluginFirebase",
+    "uploadZip": "firebase.zip",
+    "libDir": "firebase",
+    "zipPrefix": "firebase",
+    "builds": [
+      { "scheme": "FirebaseSdkManager", "project": "FirebaseSdkManager/FirebaseSdkManager.xcodeproj", "product": "FirebaseSdkManager" }
+    ]
+  },
+  "TiktokSdkManager": {
+    "artifactId": "plugin-ios-tiktok",
+    "spmVersionKey": "GoatPluginTiktok",
+    "uploadZip": "tiktok.zip",
+    "libDir": "tiktok",
+    "zipPrefix": "tiktok",
+    "builds": [
+      { "scheme": "TiktokSdkManager", "project": "TiktokSdkManager/TiktokSdkManager.xcodeproj", "product": "TiktokSdkManager" }
+    ],
+    "preserveLibDir": true
+  },
+  "VKSdkManager": {
+    "artifactId": "plugin-ios-vk",
+    "spmVersionKey": "GoatPluginVK",
+    "uploadZip": "vk.zip",
+    "libDir": "vk",
+    "zipPrefix": "vk",
+    "builds": [
+      { "scheme": "VKSdkManager", "project": "VKSdkManager/VKSdkManager.xcodeproj", "product": "VKSdkManager" }
+    ],
+    "preserveLibDir": true
+  },
+  "NaverSdkManager": {
+    "artifactId": "plugin-ios-naver",
+    "spmVersionKey": "GoatPluginNaver",
+    "uploadZip": "naver.zip",
+    "libDir": "naver",
+    "zipPrefix": "naver",
+    "builds": [
+      { "scheme": "NaverSdkManager", "project": "NaverSdkManager/NaverSdkManager.xcodeproj", "product": "NaverSdkManager" }
+    ],
+    "preserveLibDir": true
+  },
+  "MaxSdkManager": {
+    "artifactId": "plugin-ios-max-only-manager",
+    "spmVersionKey": "GoatPluginApplovin",
+    "uploadZip": "max-only-manager.zip",
+    "libDir": "max-only-manager",
+    "zipPrefix": "max-only-manager",
+    "builds": [
+      { "scheme": "MaxSdkManager", "project": "MaxSdkManager/MaxSdkManager.xcodeproj", "product": "MaxSdkManager" }
+    ]
+  }
+}

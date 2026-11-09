@@ -1,0 +1,37 @@
+/*
+  Localizable.strings
+
+  Created by choici o on 2021/3/27.
+  意大利语 Italian
+*/
+
+"__UC_STRING_OOPS__" = "Oops! Si è verificato un errore sconosciuto, contatta l'assistenza.";
+"__GTS_STRING_ALERT__" = "Avviso";
+"__GTS_STRING_CONFRIM__" = "Conferma";
+"__GTS_STRING_INPUT__" = "Invia";
+"__GTS_STRING_CANCEL__" = "Annulla";
+"__GTS_STRING_OK__" = "OK";
+"__GTS_STRING_ORDER_MSG__" = "Non hai nessun ordine in sospeso ora. Ti preghiamo di confermare il tuo ordine.";
+"__GTS_STRING_SHARE_SUCC__" = "Condivisione riuscita";
+"__GTS_STRING_SHARE_FAIL__" = "Errore di condivisione";
+"__GTS_STRING_SHARE_CANCEL__" = "Condivisione annullata";
+"__GTS_STRING_CORRECT__" = "Inserisci il tipo corretto";
+"__GTS_STRING_LOGIN_FAIL__" = "Il tuo accesso è scaduto, effettua nuovamente l'accesso per continuare.";
+"__GTS_STRING_ERROR__" = "Errore";
+"__GTS_STRING_SET_ACCOUNT__" = "Imposta il tuo account Game Center nelle Impostazioni, quindi riavvia il gioco.";
+"__GTS_STRING_CANCELLED__" = "Annullato";
+"__GTS_STRING_PRO_ERROR__" = "Errore durante il processo";
+"__GTS_STRING_TRY_AGAIN__" = "Errore, per favore riprova";
+"__UC_UPDATE_MES__" = "Update Reminder:";
+"__UC_UPDATE_LIJI__" = "Update Now";
+"__CS_TEXT_ERROR__" = "Errore di testo";
+"__GTS_UC_NO_ALWAYS_REMIND__" = "Non mostrare di nuovo per i prossimi 7 giorni";
+
+"__GTS_PAY_ERROR_MESSAGE_CANCEL__" = "Acquisto annullato";
+"__GTS_PAY_ERROR_MESSAGE_SKU_INVALID__" = "ID prodotto non valido";
+"__GTS_PAY_ERROR_MESSAGE_CLIENT_NO_ALLOWED__" = "Acquisto non consentito";
+"__GTS_PAY_ERROR_MESSAGE_DEVICE_NO_ALLOWED__" = "Pagamenti non consentiti su questo dispositivo";
+"__GTS_PAY_ERROR_MESSAGE_SKU_NO_AVALIABLE__" = "Prodotto non disponibile nella tua regione";
+"__GTS_PAY_ERROR_MESSAGE_NOT_NETWORK__" = "Connessione di rete fallita";
+"__GTS_PAY_ERROR_MESSAGE_USER_NOT_ALLOWED__" = "Consenti l'accesso ai servizi cloud";
+"__GTS_PAY_ERROR_MESSAGE_USER_PRIVACY__" = "Accetta l'informativa sulla privacy di Apple";

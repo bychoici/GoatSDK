@@ -1,0 +1,37 @@
+/*
+  Localizable.strings
+
+  Created by choici o on 2021/3/27.
+  德语
+*/
+
+"__UC_STRING_OOPS__" = "Ups! Ein unbekannter Fehler ist aufgetreten, bitte kontaktiere unseren Kundendienst.";
+"__GTS_STRING_ALERT__" = "Warnung";
+"__GTS_STRING_CONFRIM__" = "Bestätige";
+"__GTS_STRING_INPUT__" = "Eingabe";
+"__GTS_STRING_CANCEL__" = "Abbrechen";
+"__GTS_STRING_OK__" = "OK";
+"__GTS_STRING_ORDER_MSG__" = "Sie haben keine ausstehende Bestellung Bitte bestätigen Sie Ihre Bestellung.";
+"__GTS_STRING_SHARE_SUCC__" = "Teilen erfolgreich";
+"__GTS_STRING_SHARE_FAIL__" = "Teilen fehlgeschlagen";
+"__GTS_STRING_SHARE_CANCEL__" = "Teilen abgebrochen";
+"__GTS_STRING_CORRECT__" = "Geben Sie den korrekten Typ ein";
+"__GTS_STRING_LOGIN_FAIL__" = "Ihr Anmeldungsstatus ist abgelaufen, bitte erneut anmelden.";
+"__GTS_STRING_ERROR__" = "Fehler";
+"__GTS_STRING_SET_ACCOUNT__" = "Bitte legen Sie ihr Konto für Game Center in den Einstellungen fest. Starten Sie das Spiel danach erneut.";
+"__GTS_STRING_CANCELLED__" = "Abgebrochen";
+"__GTS_STRING_PRO_ERROR__" = "Verarbeitungsfehler";
+"__GTS_STRING_TRY_AGAIN__" = "Fehlgeschlagen, bitte versuchen Sie es erneut.";
+"__UC_UPDATE_MES__" = "Aktualisierungs-Erinnerung:";
+"__UC_UPDATE_LIJI__" = "Jetzt Aktualisieren";
+"__CS_TEXT_ERROR__" = "Textfehler";
+"__GTS_UC_NO_ALWAYS_REMIND__" = "Nicht mehr zeigen für die nächsten 7 Tage";
+
+"__GTS_PAY_ERROR_MESSAGE_CANCEL__" = "Kauf abgebrochen";
+"__GTS_PAY_ERROR_MESSAGE_SKU_INVALID__" = "Ungültige Produkt-ID";
+"__GTS_PAY_ERROR_MESSAGE_CLIENT_NO_ALLOWED__" = "Kauf nicht erlaubt";
+"__GTS_PAY_ERROR_MESSAGE_DEVICE_NO_ALLOWED__" = "Zahlungen auf diesem Gerät nicht erlaubt";
+"__GTS_PAY_ERROR_MESSAGE_SKU_NO_AVALIABLE__" = "Produkt in Ihrer Region nicht verfügbar";
+"__GTS_PAY_ERROR_MESSAGE_NOT_NETWORK__" = "Netzwerkverbindung fehlgeschlagen";
+"__GTS_PAY_ERROR_MESSAGE_USER_NOT_ALLOWED__" = "Bitte erlauben Sie Zugriff auf Cloud-Dienste";
+"__GTS_PAY_ERROR_MESSAGE_USER_PRIVACY__" = "Bitte akzeptieren Sie Apples Datenschutzrichtlinie";

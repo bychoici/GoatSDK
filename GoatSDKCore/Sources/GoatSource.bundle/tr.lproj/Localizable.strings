@@ -1,0 +1,38 @@
+/*
+  Localizable.strings
+
+  Created by choici o on 2021/3/27.
+  土耳其 TURKISH
+*/
+
+
+"__UC_STRING_OOPS__" = "Oh! Bilinmeyen bir hata oluştu, lütfen müşteri servisiyle iletişime geçin.";
+"__GTS_STRING_ALERT__" = "Uyarı";
+"__GTS_STRING_CONFRIM__" = "Onayla";
+"__GTS_STRING_INPUT__" = "Giriş";
+"__GTS_STRING_CANCEL__" = "İptal";
+"__GTS_STRING_OK__" = "Tamam";
+"__GTS_STRING_ORDER_MSG__" = "Şu anda bekleyen bir siparişin yok. Lütfen siparişini onayla.";
+"__GTS_STRING_SHARE_SUCC__" = "Paylaşım Başarılı";
+"__GTS_STRING_SHARE_FAIL__" = "Paylaşım Hatası";
+"__GTS_STRING_SHARE_CANCEL__" = "Paylaşım İptal Edildi";
+"__GTS_STRING_CORRECT__" = "Doğru türü gir";
+"__GTS_STRING_LOGIN_FAIL__" = "Giriş durumunun süresi doldu, lütfen devam etmek için yeniden giriş yap.";
+"__GTS_STRING_ERROR__" = "Hata";
+"__GTS_STRING_SET_ACCOUNT__" = "Lütfen Ayarlar'daki Game Center hesabını ayarla ve ardından oyunu yeniden başlat.";
+"__GTS_STRING_CANCELLED__" = "İptal Edildi";
+"__GTS_STRING_PRO_ERROR__" = "İşlem Hatası";
+"__GTS_STRING_TRY_AGAIN__" = "Başarısız, Lütfen Tekrar Dene";
+"__UC_UPDATE_MES__" = "Yükseltme Hatırlatıcı:";
+"__UC_UPDATE_LIJI__" = "Şimdi Yükselt";
+"__CS_TEXT_ERROR__" = "Metin Hatası";
+"__GTS_UC_NO_ALWAYS_REMIND__" = "7 gün boyunca tekrar gösterme";
+
+"__GTS_PAY_ERROR_MESSAGE_CANCEL__" = "Satın alma iptal edildi";
+"__GTS_PAY_ERROR_MESSAGE_SKU_INVALID__" = "Geçersiz ürün kimliği";
+"__GTS_PAY_ERROR_MESSAGE_CLIENT_NO_ALLOWED__" = "Satın almaya izin verilmiyor";
+"__GTS_PAY_ERROR_MESSAGE_DEVICE_NO_ALLOWED__" = "Bu cihazda ödemelere izin verilmiyor";
+"__GTS_PAY_ERROR_MESSAGE_SKU_NO_AVALIABLE__" = "Ürün bölgenizde mevcut değil";
+"__GTS_PAY_ERROR_MESSAGE_NOT_NETWORK__" = "Ağ bağlantısı başarısız oldu";
+"__GTS_PAY_ERROR_MESSAGE_USER_NOT_ALLOWED__" = "Lütfen bulut hizmetlerine erişime izin verin";
+"__GTS_PAY_ERROR_MESSAGE_USER_PRIVACY__" = "Lütfen Apple'ın gizlilik politikasını kabul edin";

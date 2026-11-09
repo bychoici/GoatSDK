@@ -1,0 +1,39 @@
+﻿/*
+  Localizable.strings
+
+  Created by choici o on 2021/3/27.
+  法语
+*/
+
+"__UC_STRING_OOPS__" = "Oups ! Une erreur inconnue s'est produite, veuillez contacter notre service clientèle.";
+"__GTS_STRING_ALERT__" = "Alerte";
+"__GTS_STRING_CONFRIM__" = "Confirmer";
+"__GTS_STRING_INPUT__" = "Entrée";
+"__GTS_STRING_CANCEL__" = "Annuler";
+"__GTS_STRING_OK__" = "OK";
+"__GTS_STRING_ORDER_MSG__" = "Vous n'avez pas de commande en attente maintenant. Veuillez confirmer votre commande.";
+"__GTS_STRING_SHARE_SUCC__" = "Partage Réussi";
+"__GTS_STRING_SHARE_FAIL__" = "Partage Échoué";
+"__GTS_STRING_SHARE_CANCEL__" = "Partage annulé";
+"__GTS_STRING_CORRECT__" = "Entrez le type correct";
+"__GTS_STRING_LOGIN_FAIL__" = "Votre statut de connexion a expiré, veuillez vous reconnecter pour continuer.";
+"__GTS_STRING_ERROR__" = "Erreur";
+"__GTS_STRING_SET_ACCOUNT__" = "Veuillez activer Game Center dans les réglages du système.";
+"__GTS_STRING_CANCELLED__" = "Annulé";
+"__GTS_STRING_PRO_ERROR__" = "Erreur de Processus";
+"__GTS_STRING_TRY_AGAIN__" = "Échec, Veuillez Réessayer";
+"__UC_UPDATE_MES__" = "Rappel de la Mise à Jour:";
+"__UC_UPDATE_LIJI__" = "Télécharger Maintenant";
+"__CS_TEXT_ERROR__" = "Erreur de texte";
+"__GTS_UC_NO_ALWAYS_REMIND__" = "Ne plus afficher pendant les 7 prochains jours";
+
+"__GTS_PAY_ERROR_MESSAGE_CANCEL__" = "Achat annulé";
+"__GTS_PAY_ERROR_MESSAGE_SKU_INVALID__" = "ID de produit invalide";
+"__GTS_PAY_ERROR_MESSAGE_CLIENT_NO_ALLOWED__" = "Achat non autorisé";
+"__GTS_PAY_ERROR_MESSAGE_DEVICE_NO_ALLOWED__" = "Paiements non autorisés sur cet appareil";
+"__GTS_PAY_ERROR_MESSAGE_SKU_NO_AVALIABLE__" = "Produit non disponible dans votre région";
+"__GTS_PAY_ERROR_MESSAGE_NOT_NETWORK__" = "Échec de la connexion réseau";
+"__GTS_PAY_ERROR_MESSAGE_USER_NOT_ALLOWED__" = "Autorisez l'accès aux services cloud";
+"__GTS_PAY_ERROR_MESSAGE_USER_PRIVACY__" = "Veuillez accepter la politique de confidentialité d'Apple";
+
+"__GTS_PAY_ERROR_MESSAGE_APPLE_PRODUCT_NOT_FOUND__" = "Aucun produit d'achat intégré n'a été trouvé pour le compte Apple connecté. Veuillez changer de compte ou réessayer plus tard.";
