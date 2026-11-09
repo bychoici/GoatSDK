@@ -95,6 +95,7 @@ source sdk-upload.env
 ## 设计说明
 
 - **Goat 自有二进制**（`*SdkManager.xcframework`、`GoatSDK.xcframework` / `GoatBasic.xcframework`）位于 [`Artifacts/`](Artifacts/)，由 `release-module.sh` → `export-xcframework.sh` 写入 `GOAT_LIB`，再经 `prepare-artifacts.sh` 打成 `Artifacts/**/*.xcframework.zip`。
+- **只发 Core** 时 `prepare-artifacts` 仅刷新 **GoatSDKCore**（不要求 `GOAT_LIB/appsflyer` 等目录已有 xcframework）。全量：`GOAT_SPM_PREPARE_SCOPE=all ./Scripts/prepare-artifacts.sh`。
 - **只发 XCFramework**：Artifactory zip 与 CocoaPods `vendored_frameworks` 均使用 **`.xcframework`**；不再在 zip 根目录放置独立的 **`.framework`**（Archive 过程中的 `.framework` 仅为 Xcode 中间产物）。
 - **第三方 SDK**：Firebase、Facebook、AppsFlyer、AppLovin MAX（及 mediation）走官方 SPM；**TikTok** 与 **Naver / VK** 随插件 zip **binaryTarget** vendoring（避免与 AppLovin Pangle 的 `TikTokBusinessSDK` SPM 模块重名冲突）。
 - **Yandex mediation**：CocoaPods 使用 adapter `8.6.0.0`，AppLovin SPM 若尚未发布对应 tag，当前 pin 为 `8.5.0.1`（见 `Versions.json` notes）。

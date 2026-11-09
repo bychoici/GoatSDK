@@ -2,10 +2,11 @@
 # Export xcframework(s) → pack zip → optional Artifactory upload → refresh SPM Artifacts.
 #
 # Usage:
-#   ./release-module.sh <ModuleKey> <Version> [--upload] [--skip-spm] [--publish-git] [--force-upload]
+#   ./release-module.sh <ModuleKey> <Version> [--upload] [--skip-spm] [--publish-git] [--force-upload] [--force-publish-git]
 #
-# --publish-git   validate + git commit/tag/push in spm repo (partners need the tag; local-only can omit)
-# --force-upload  skip Artifactory duplicate check (default: refuse if artifact URL already returns 200)
+# --publish-git         validate + git commit/tag/push in spm repo (partners need the tag; local-only can omit)
+# --force-upload        skip Artifactory duplicate check (default: refuse if artifact URL already returns 200)
+# --force-publish-git   overwrite existing local/remote git tag (same version); use only for internal hotfix
 #
 # ModuleKey: sdk-ios | GoatSDK | GoatBasic | MaxSdkManager | AppsFlyerSdkManager | …
 #   (see Scripts/release-manifest.json)
@@ -35,6 +36,7 @@ DO_UPLOAD=0
 DO_SPM=1
 DO_PUBLISH_GIT=0
 FORCE_UPLOAD=0
+FORCE_PUBLISH_GIT=0
 
 while [[ $# -gt 0 ]]; do
   case "$1" in
@@ -42,6 +44,7 @@ while [[ $# -gt 0 ]]; do
     --skip-spm) DO_SPM=0; shift ;;
     --publish-git) DO_PUBLISH_GIT=1; shift ;;
     --force-upload) FORCE_UPLOAD=1; shift ;;
+    --force-publish-git) FORCE_PUBLISH_GIT=1; DO_PUBLISH_GIT=1; shift ;;
     -h|--help)
       sed -n '2,20p' "$0"
       exit 0
@@ -105,15 +108,17 @@ fi
 
 if [[ "$DO_PUBLISH_GIT" -eq 1 ]]; then
   [[ -d "$SPM/.git" ]] || { echo "error: $SPM is not a git repo" >&2; exit 1; }
-  if git -C "$SPM" rev-parse "$GIT_TAG" >/dev/null 2>&1; then
-    echo "error: spm 本地 git tag '$GIT_TAG' 已存在，禁止 --publish-git" >&2
+  if [[ "$FORCE_PUBLISH_GIT" -eq 1 ]]; then
+  echo "warning: --force-publish-git will move tag '$GIT_TAG' to the new commit (partners may need Reset Package Cache)" >&2
+  elif git -C "$SPM" rev-parse "$GIT_TAG" >/dev/null 2>&1; then
+    echo "error: spm 本地 git tag '$GIT_TAG' 已存在，禁止 --publish-git（改用新版本号或 --force-publish-git）" >&2
     exit 1
-  fi
-  if git -C "$SPM" ls-remote --tags "$GIT_REMOTE" "refs/tags/${GIT_TAG}" 2>/dev/null | grep -q .; then
-    echo "error: spm 远程 $GIT_REMOTE 已有 tag '$GIT_TAG'，禁止发布" >&2
+  elif git -C "$SPM" ls-remote --tags "$GIT_REMOTE" "refs/tags/${GIT_TAG}" 2>/dev/null | grep -q .; then
+    echo "error: spm 远程 $GIT_REMOTE 已有 tag '$GIT_TAG'，禁止发布（改用新版本号或 --force-publish-git）" >&2
     exit 1
+  else
+    echo "Git: tag $GIT_TAG 尚未存在于 $GIT_REMOTE"
   fi
-  echo "Git: tag $GIT_TAG 尚未存在于 $GIT_REMOTE"
 fi
 
 DEST="$GOAT_LIB/$LIB_DIR"
@@ -121,7 +126,7 @@ mkdir -p "$DEST"
 
 if [[ "$PRESERVE" != "True" ]]; then
   rm -rf "$DEST/device" "$DEST/simulator"
-  find "$DEST" -maxdepth 1 -name '*.xcframework' -exec rm -rf {} +
+  find "$DEST" -maxdepth 1 \( -name '*.xcframework' -o -name '*.framework' \) -exec rm -rf {} +
 fi
 
 echo "==> Building xcframework(s) for $MODULE_KEY → $DEST"
@@ -181,7 +186,7 @@ if key == "GoatSDKCore":
 json.dump(data, open(path, "w"), indent=2, ensure_ascii=False)
 print(f"Versions.json: {key} -> {ver}")
 PY
-  "$SCRIPT_DIR/prepare-artifacts.sh"
+  GOAT_SPM_PREPARE_SCOPE="${SPM_KEY:-all}" "$SCRIPT_DIR/prepare-artifacts.sh"
   if [[ "$DO_PUBLISH_GIT" -eq 1 ]]; then
     "$SCRIPT_DIR/validate.sh"
   else
@@ -193,8 +198,8 @@ if [[ "$DO_PUBLISH_GIT" -eq 1 ]]; then
   GIT_BRANCH="${GOAT_SPM_GIT_BRANCH:-}"
   GIT_MSG="${GOAT_SPM_GIT_MESSAGE:-Release ${SPM_KEY:-$MODULE_KEY} $GIT_TAG}"
 
-  if git -C "$SPM" rev-parse "$GIT_TAG" >/dev/null 2>&1; then
-    echo "error: git tag '$GIT_TAG' already exists in spm repo (use a new version or GOAT_SPM_GIT_TAG)" >&2
+  if [[ "$FORCE_PUBLISH_GIT" -eq 0 ]] && git -C "$SPM" rev-parse "$GIT_TAG" >/dev/null 2>&1; then
+    echo "error: git tag '$GIT_TAG' already exists in spm repo (use a new version or --force-publish-git)" >&2
     exit 1
   fi
 
@@ -205,7 +210,11 @@ if [[ "$DO_PUBLISH_GIT" -eq 1 ]]; then
   else
     git -C "$SPM" commit -m "$GIT_MSG"
   fi
-  git -C "$SPM" tag "$GIT_TAG"
+  if [[ "$FORCE_PUBLISH_GIT" -eq 1 ]]; then
+    git -C "$SPM" tag -f "$GIT_TAG"
+  else
+    git -C "$SPM" tag "$GIT_TAG"
+  fi
 
   if [[ -z "$GIT_BRANCH" ]]; then
     GIT_BRANCH="$(git -C "$SPM" rev-parse --abbrev-ref HEAD)"
@@ -215,7 +224,12 @@ if [[ "$DO_PUBLISH_GIT" -eq 1 ]]; then
     exit 1
   fi
 
-  git -C "$SPM" push "$GIT_REMOTE" "$GIT_BRANCH" --tags
+  git -C "$SPM" push "$GIT_REMOTE" "$GIT_BRANCH"
+  if [[ "$FORCE_PUBLISH_GIT" -eq 1 ]]; then
+    git -C "$SPM" push --force "$GIT_REMOTE" "refs/tags/${GIT_TAG}"
+  else
+    git -C "$SPM" push "$GIT_REMOTE" "refs/tags/${GIT_TAG}"
+  fi
   echo "  Git: pushed $GIT_REMOTE/$GIT_BRANCH and tag $GIT_TAG"
 fi
 

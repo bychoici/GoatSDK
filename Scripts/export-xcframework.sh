@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Build one iOS framework (device + simulator) and emit .xcframework under a lib directory.
+# Archive device + simulator slices and emit Product.xcframework (no standalone .framework in output dir).
 set -euo pipefail
 
 usage() {
