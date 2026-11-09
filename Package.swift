@@ -8,14 +8,14 @@ let package = Package(
     name: "GoatSDK",
     platforms: [.iOS(.v15)],
     products: [
-        .library(name: "GoatSDKCore", targets: ["GoatSDKCoreProduct"]),
-        .library(name: "GoatPluginApplovin", targets: ["GoatPluginApplovinProduct"]),
-        .library(name: "GoatPluginAppsflyer", targets: ["GoatPluginAppsflyerProduct"]),
-        .library(name: "GoatPluginFacebook", targets: ["GoatPluginFacebookProduct"]),
-        .library(name: "GoatPluginFirebase", targets: ["GoatPluginFirebaseProduct"]),
-        .library(name: "GoatPluginNaver", targets: ["GoatPluginNaverProduct"]),
-        .library(name: "GoatPluginTiktok", targets: ["GoatPluginTiktokProduct"]),
-        .library(name: "GoatPluginVK", targets: ["GoatPluginVKProduct"]),
+        .library(name: "GoatSDKCore", targets: ["GoatSDKCore"]),
+        .library(name: "GoatPluginApplovin", targets: ["GoatPluginApplovin"]),
+        .library(name: "GoatPluginAppsflyer", targets: ["GoatPluginAppsflyer"]),
+        .library(name: "GoatPluginFacebook", targets: ["GoatPluginFacebook"]),
+        .library(name: "GoatPluginFirebase", targets: ["GoatPluginFirebase"]),
+        .library(name: "GoatPluginNaver", targets: ["GoatPluginNaver"]),
+        .library(name: "GoatPluginTiktok", targets: ["GoatPluginTiktok"]),
+        .library(name: "GoatPluginVK", targets: ["GoatPluginVK"]),
     ],
     dependencies: [
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", exact: "13.6.4"),
@@ -207,45 +207,5 @@ let package = Package(
             path: "GoatSDKPlugins/Sources/GoatPluginApplovin"
         ),
 
-        .target(
-            name: "GoatSDKCoreProduct",
-            dependencies: ["GoatSDKCore"],
-            path: "Sources/GoatSDKCoreProduct"
-        ),
-        .target(
-            name: "GoatPluginApplovinProduct",
-            dependencies: ["GoatSDKCore", "GoatPluginApplovin"],
-            path: "Sources/GoatPluginApplovinProduct"
-        ),
-        .target(
-            name: "GoatPluginAppsflyerProduct",
-            dependencies: ["GoatSDKCore", "GoatPluginAppsflyer"],
-            path: "Sources/GoatPluginAppsflyerProduct"
-        ),
-        .target(
-            name: "GoatPluginFacebookProduct",
-            dependencies: ["GoatSDKCore", "GoatPluginFacebook"],
-            path: "Sources/GoatPluginFacebookProduct"
-        ),
-        .target(
-            name: "GoatPluginFirebaseProduct",
-            dependencies: ["GoatSDKCore", "GoatPluginFirebase"],
-            path: "Sources/GoatPluginFirebaseProduct"
-        ),
-        .target(
-            name: "GoatPluginNaverProduct",
-            dependencies: ["GoatSDKCore", "GoatPluginNaver"],
-            path: "Sources/GoatPluginNaverProduct"
-        ),
-        .target(
-            name: "GoatPluginTiktokProduct",
-            dependencies: ["GoatSDKCore", "GoatPluginTiktok"],
-            path: "Sources/GoatPluginTiktokProduct"
-        ),
-        .target(
-            name: "GoatPluginVKProduct",
-            dependencies: ["GoatSDKCore", "GoatPluginVK"],
-            path: "Sources/GoatPluginVKProduct"
-        ),
     ]
 )

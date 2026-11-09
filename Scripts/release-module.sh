@@ -187,7 +187,12 @@ json.dump(data, open(path, "w"), indent=2, ensure_ascii=False)
 print(f"Versions.json: {key} -> {ver}")
 PY
   GOAT_SPM_PREPARE_SCOPE="${SPM_KEY:-all}" "$SCRIPT_DIR/prepare-artifacts.sh"
-  if [[ "$DO_PUBLISH_GIT" -eq 1 ]]; then
+fi
+
+if [[ "$DO_SPM" -eq 1 && -n "${SPM_KEY:-}" ]]; then
+  if [[ "$DO_PUBLISH_GIT" -eq 1 && -f "$SPM/Package.swift" ]]; then
+    (cd "$SPM" && swift package resolve)
+  elif [[ "$DO_PUBLISH_GIT" -eq 1 ]]; then
     "$SCRIPT_DIR/validate.sh"
   else
     "$SCRIPT_DIR/validate.sh" 2>/dev/null || echo "(validate: run ./Scripts/validate.sh when network is stable)"

@@ -9,6 +9,7 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 SPM="$(cd "$(dirname "$0")/.." && pwd)"
 LIB="$ROOT"
+IOS_GB="${IOS_GB:-$HOME/Desktop/Project/ios_gb}"
 ART="$SPM/Artifacts"
 SCOPE="${GOAT_SPM_PREPARE_SCOPE:-all}"
 
@@ -40,14 +41,39 @@ zip_optional_xcfw() {
   fi
 }
 
+GOAT_SPM_ASSETS="$IOS_GB/example-ios-objc/GOAT_LIB/Goat"
+
 sync_core_sources() {
   local CORE_SRC="$SPM/GoatSDKCore/Sources/GoatSDKCore"
+  local BUNDLE_SRC="$GOAT_SPM_ASSETS/GoatSource.bundle"
+  local EMPTY_SRC="$GOAT_SPM_ASSETS/SDKEmpty.swift"
   mkdir -p "$CORE_SRC"
-  require_dir "$LIB/GoatSDK"
+
+  [[ -d "$BUNDLE_SRC" ]] || {
+    echo "error: missing $BUNDLE_SRC" >&2
+    exit 1
+  }
+  [[ -f "$EMPTY_SRC" ]] || {
+    echo "error: missing $EMPTY_SRC" >&2
+    exit 1
+  }
+
   rm -rf "$CORE_SRC/GoatSource.bundle"
-  ditto "$LIB/GoatSDK/GoatSource.bundle" "$CORE_SRC/GoatSource.bundle"
-  cp "$LIB/GoatSDK/SDKEmpty.swift" "$CORE_SRC/"
-  [[ -f "$LIB/GoatSDK/PrivacyInfo.xcprivacy" ]] && cp "$LIB/GoatSDK/PrivacyInfo.xcprivacy" "$CORE_SRC/"
+  ditto "$BUNDLE_SRC" "$CORE_SRC/GoatSource.bundle"
+  cp "$EMPTY_SRC" "$CORE_SRC/SDKEmpty.swift"
+
+  if [[ -f "$LIB/GoatSDK/PrivacyInfo.xcprivacy" ]]; then
+    cp "$LIB/GoatSDK/PrivacyInfo.xcprivacy" "$CORE_SRC/"
+  elif [[ -f "$CORE_SRC/PrivacyInfo.xcprivacy" ]]; then
+    :
+  else
+  echo "warning: PrivacyInfo.xcprivacy missing; add to GoatSDK zip for App Store privacy manifest" >&2
+  fi
+
+  # 清理历史误放在 GoatSDKCore/Sources/ 根目录的重复资源
+  rm -f "$SPM/GoatSDKCore/Sources/SDKEmpty.swift" 2>/dev/null || true
+  rm -rf "$SPM/GoatSDKCore/Sources/GoatSource.bundle" 2>/dev/null || true
+  rm -f "$SPM/GoatSDKCore/Sources/PrivacyInfo.xcprivacy" 2>/dev/null || true
 }
 
 sync_vk_bundles() {

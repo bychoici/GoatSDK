@@ -10,8 +10,8 @@
       { "scheme": "GoatSDK", "project": "GoatSDK/GoatSDK.xcodeproj", "product": "GoatSDK" }
     ],
     "extras": [
-      { "from": "example-ios-objc/GOAT_LIB/Goat/SDKEmpty.swift", "to": "SDKEmpty.swift" },
-      { "from": "example-ios-objc/GOAT_LIB/Goat/GoatSource.bundle", "to": "GoatSource.bundle" }
+      { "from": "example-ios-objc/GOAT_LIB/Goat/GoatSource.bundle", "to": "GoatSource.bundle" },
+      { "from": "example-ios-objc/GOAT_LIB/Goat/SDKEmpty.swift", "to": "SDKEmpty.swift" }
     ]
   },
   "GoatSDK": {
