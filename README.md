@@ -36,8 +36,8 @@
 
 1. Xcode → **File → Add Package Dependencies…**
 2. 填写本 Git 仓库 URL（由 Goat Games 提供）
-3. 仅 Core：Package Directory = **`GoatSDKCore`**；要插件：用仓库根目录默认 `Package.swift`
-4. 版本选择 **Exact** `5.10.0`（或最新 tag）
+3. 仅 Core：Package Directory = **`GoatSDKCore`**；要全部插件：**仓库根目录**（单一 `Package.swift`，不要用会触发 `path:` 子包解析的旧 tag）
+4. 版本选择 **Exact Version** `5.10.0`（与 Git tag 一致；不要用 Up to Next Major 做首次接入）
 5. 为 App Target 勾选需要的 **Product**（至少包含 `GoatSDKCore`）
 6. 在 Target → **Build Settings → Other Linker Flags** 添加 `-ObjC`
 
@@ -82,7 +82,7 @@ source sdk-upload.env
 
 带 **`--upload`** 时会在 **构建前** 用 HTTP HEAD 检查 Artifactory 是否已有  
 `…/sdk/<artifactId>/<version>/<artifactId>-<version>.zip`（**200 则报错退出**）。  
-**`--publish-git`** 会同样提前检查本地/远程 **git tag**。紧急覆盖上传用 **`--force-upload`**（慎用）。
+**`--publish-git`** 会同样提前检查本地/远程 **git tag**。同版本热修：**`--force-publish-git`**（覆盖 tag，需通知合作方 Reset Package Cache）；Artifactory 同版本：**`--force-upload`**（慎用）。
 
 ### Git tag（对外 SPM 才需要；本地调试可省略）
 
@@ -94,11 +94,8 @@ source sdk-upload.env
 
 ## 设计说明
 
-- **Goat 自有二进制**（`*SdkManager.framework`、`GoatSDK` / `GoatBasic`）位于 [`Artifacts/`](Artifacts/)，由脚本从 `GOAT_LIB` 解压目录生成，布局与 Artifactory 的 `sdk-ios-*.zip` / `plugin-ios-*.zip` 一致。
-- **统一 XCFramework**：SPM 只认 zip 根目录下的 **一个 `.xcframework`**（见各 `Package.swift` 的 `binaryTarget`）。`prepare-artifacts.sh` 会把你放在 `GOAT_LIB` 里的产物统一打成 `Artifacts/**/*.xcframework.zip`，**与 SPM 一步对齐**，无需再维护 `.framework.zip`。
-  - 已是 **`.xcframework`**（如 TikTok / Naver / VKCaptcha）：直接 zip。
-  - **真机 + 模拟器** 两个 `.framework`：放到同一目录下的 `device/`、`simulator/`，脚本用 `xcodebuild -create-xcframework` 合并（见 `Scripts/build-xcframeworks-from-xcode.sh`）。
-  - 仅 **真机单 slice** `.framework`（当前 `GoatSDK.zip`）：脚本会包一层最小 xcframework（与原先 CocoaPods 一致；模拟器需按上一步补 slice）。
+- **Goat 自有二进制**（`*SdkManager.xcframework`、`GoatSDK.xcframework` / `GoatBasic.xcframework`）位于 [`Artifacts/`](Artifacts/)，由 `release-module.sh` → `export-xcframework.sh` 写入 `GOAT_LIB`，再经 `prepare-artifacts.sh` 打成 `Artifacts/**/*.xcframework.zip`。
+- **只发 XCFramework**：Artifactory zip 与 CocoaPods `vendored_frameworks` 均使用 **`.xcframework`**；不再在 zip 根目录放置独立的 **`.framework`**（Archive 过程中的 `.framework` 仅为 Xcode 中间产物）。
 - **第三方 SDK**：Firebase、Facebook、AppsFlyer、AppLovin MAX（及 mediation）走官方 SPM；**TikTok** 与 **Naver / VK** 随插件 zip **binaryTarget** vendoring（避免与 AppLovin Pangle 的 `TikTokBusinessSDK` SPM 模块重名冲突）。
 - **Yandex mediation**：CocoaPods 使用 adapter `8.6.0.0`，AppLovin SPM 若尚未发布对应 tag，当前 pin 为 `8.5.0.1`（见 `Versions.json` notes）。
 
