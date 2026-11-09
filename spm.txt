@@ -1,8 +1,8 @@
 Goat SDK — Swift Package Manager 发版说明
 ========================================
 
-目录：与 ../cocoapods 并列，迁移自以下 podspec：
-  GoatSDKCore, GoatPluginApplovin, GoatPluginAppsflyer, GoatPluginFacebook,
+目录：Goat iOS SDK 的 SPM 发版仓（仅 Git tag + Artifacts，不再走 CocoaPods trunk）。
+  Products：GoatSDKCore, GoatPluginApplovin, GoatPluginAppsflyer, GoatPluginFacebook,
   GoatPluginFirebase, GoatPluginNaver, GoatPluginTiktok, GoatPluginVK
 
 1. 一键导出 xcframework + 上传 + 更新 SPM（推荐）
@@ -13,6 +13,12 @@ Goat SDK — Swift Package Manager 发版说明
    ./release-module.sh MaxSdkManager 2.8 --upload
    ./release-module.sh FirebaseSdkManager 1.19 --upload
    ModuleKey 列表见 release-manifest.json
+
+   GOAT_LIB 插件目录（../appsflyer、../facebook…）只能是解压/编出的 **xcframework 暂存区**，
+   禁止把整个 ios_gb 仓库放进 GOAT_LIB/appsflyer（脚本会拒绝含 .git 的 libDir）。
+
+   插件发版加 --publish-git：只 push spm 的 main + 更新 Artifacts，**不会**打 1.12 这类插件号 tag；
+   对外 tag 仅在 sdk-ios（GoatSDKCore）时等于 Core 版本。需要 tag 时：export GOAT_SPM_GIT_TAG=5.10.6
 
    （若 GOAT_LIB/spm 不是 git 仓库而要用 --publish-git：clone 远端 spm 到某路径后
     export GOAT_SPM_ROOT=/path/to/spm-clone）
@@ -25,26 +31,19 @@ Goat SDK — Swift Package Manager 发版说明
    ./Scripts/validate.sh
    （Core 单独：cd GoatSDKCore && swift package resolve）
 
-4. 发布（替代 pod trunk push）
-   git add -A && git commit -m "Release GoatSDK SPM 5.10.0"
-   git tag 5.10.0
-   git push origin main --tags
+4. 对外 Git tag（一般由 release-module.sh sdk-ios --publish-git 完成）
+   合作方 Exact Version = packageReleaseTag（如 5.10.5），不是各插件单独版本号。
 
 5. 合作伙伴集成（Xcode）
    File → Add Package Dependencies → 本仓库 Git URL
    Dependency Rule：Exact Version 5.10.0（与 Versions.json packageReleaseTag 一致）
    按需勾选 Product：GoatSDKCore、GoatPluginFirebase …
 
-6. CocoaPods 对照
-   pod 'GoatSDKCore','5.10.0'     → Product GoatSDKCore
-   pod 'GoatPluginFirebase','1.19' → Product GoatPluginFirebase
-
-7. 宿主工程 Build Settings（与 podspec xcconfig 一致）
+6. 宿主工程 Build Settings
    Other Linker Flags 增加：-ObjC
    GoatSDKCore 建议 weak link：AdSupport, AdServices, CoreTelephony, StoreKit,
    AppTrackingTransparency, SwiftUI, WebKit（可在 Xcode → General → Frameworks 设为 Optional）
 
-8. Artifactory 远程二进制（可选）
-   Artifacts/checksums.txt 已生成各 zip 的 checksum；
-   可将 Artifacts 上传到 repo.goatgames.com 后，把 Package.swift 中
-   path: 改为 url: + checksum:（与 GoatSDKCore.podspec 的 :http 路径并列维护）。
+7. Artifactory（插件 / Core zip，供内网或非 Git 分发场景）
+   release-module.sh --upload 上传；SPM 默认使用 Git 仓内 Artifacts/*.xcframework.zip。
+   checksums.txt 供将来改为 url + checksum 的 binaryTarget 时使用。

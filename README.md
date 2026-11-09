@@ -1,11 +1,11 @@
 # Goat Games iOS SDK (Swift Package Manager)
 
-单 **Git 仓库**分发，与 [`../cocoapods`](../cocoapods) 中 CocoaPods 规格对应。合作方只需跟踪 **一个 Exact Version tag**（与 Core 发版号一致）。
+单 **Git 仓库 + Exact tag** 对外分发（**仅 SPM**，不再维护 CocoaPods trunk）。合作方跟踪 **`packageReleaseTag`**（与 Core 发版号一致）。
 
 ## Products
 
-| Product | 原 CocoaPods | 当前版本 |
-|---------|--------------|----------|
+| Product | 模块版本字段（`Versions.json`） | 当前版本 |
+|---------|------------------------------|----------|
 | `GoatSDKCore` | `GoatSDKCore` | 5.10.0 |
 | `GoatPluginApplovin` | `GoatPluginApplovin` | 2.8 |
 | `GoatPluginAppsflyer` | `GoatPluginAppsflyer` | 1.10 |
@@ -70,5 +70,5 @@ source sdk-upload.env
 ## 设计说明
 
 - Goat 二进制经 `export-xcframework.sh` → `GOAT_LIB` → `prepare-artifacts.sh` → `Artifacts/`。
-- 第三方：Naver / VK 走官方 Git SPM；**TikTok** 使用 Artifacts 内 `TikTokBusinessSDK.xcframework.zip`（1.6.1，与 pod 对齐），勿使用官方 `tiktok-business-ios-sdk` Git 包（与 AppLovin Pangle 的 `AdsGlobalPackage` SPM target 重名会导致解析失败）。若同时接 Applovin + TikTok，注意 Pangle 可能另带一份 TikTok，需按业务评估是否同时启用两插件。
-- 与 CocoaPods 并行维护；对外推荐 **单仓 + 单 tag**。
+- 第三方：Naver / VK 走官方 Git SPM；**TikTok** 使用 Artifacts 内 `TikTokBusinessSDK.xcframework.zip`（1.6.1），勿使用官方 `tiktok-business-ios-sdk` Git 包（与 AppLovin Pangle 的 `AdsGlobalPackage` SPM target 重名会导致解析失败）。若同时接 Applovin + TikTok，注意 Pangle 可能另带一份 TikTok，需按业务评估是否同时启用两插件。
+- 插件模块版本见 `Versions.json` 的 `podspecVersion` 字段（历史字段名，表示 SPM/Artifactory 模块号，与 CocoaPods 无关）。

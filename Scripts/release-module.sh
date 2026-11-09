@@ -4,7 +4,8 @@
 # Usage:
 #   ./release-module.sh <ModuleKey> <Version> [--upload] [--skip-spm] [--publish-git] [--force-upload] [--force-publish-git]
 #
-# --publish-git         validate + git commit/tag/push in spm repo (partners need the tag; local-only can omit)
+# --publish-git         validate + git commit (+ push). Package git tag only for sdk-ios / GoatSDKCore
+#                       unless GOAT_SPM_GIT_TAG is set (plugin releases default: push branch, no tag)
 # --force-upload        skip Artifactory duplicate check (default: refuse if artifact URL already returns 200)
 # --force-publish-git   overwrite existing local/remote git tag (same version); use only for internal hotfix
 #
@@ -98,8 +99,21 @@ UPLOAD_ZIP="$(echo "$CFG" | python3 -c "import json,sys; print(json.load(sys.std
 SPM_KEY="$(echo "$CFG" | python3 -c "import json,sys; print(json.load(sys.stdin).get('spmVersionKey',''))")"
 PRESERVE="$(echo "$CFG" | python3 -c "import json,sys; print(json.load(sys.stdin).get('preserveLibDir', False))")"
 
-GIT_TAG="${GOAT_SPM_GIT_TAG:-$VERSION}"
 GIT_REMOTE="${GOAT_SPM_GIT_REMOTE:-origin}"
+PUBLISH_GIT_TAG=0
+GIT_TAG=""
+
+if [[ "$DO_PUBLISH_GIT" -eq 1 ]]; then
+  if [[ "$SPM_KEY" == "GoatSDKCore" ]]; then
+    GIT_TAG="${GOAT_SPM_GIT_TAG:-$VERSION}"
+    PUBLISH_GIT_TAG=1
+  elif [[ -n "${GOAT_SPM_GIT_TAG:-}" ]]; then
+    GIT_TAG="$GOAT_SPM_GIT_TAG"
+    PUBLISH_GIT_TAG=1
+  else
+    echo "==> Plugin release: spm will commit/push branch only (no package tag; partners use packageReleaseTag from sdk-ios)" >&2
+  fi
+fi
 
 if [[ "$DO_UPLOAD" -eq 1 && "$FORCE_UPLOAD" -eq 0 ]]; then
   echo "==> Checking Artifactory for existing $ARTIFACT_ID $VERSION"
@@ -108,21 +122,29 @@ fi
 
 if [[ "$DO_PUBLISH_GIT" -eq 1 ]]; then
   [[ -d "$SPM/.git" ]] || { echo "error: $SPM is not a git repo" >&2; exit 1; }
-  if [[ "$FORCE_PUBLISH_GIT" -eq 1 ]]; then
-  echo "warning: --force-publish-git will move tag '$GIT_TAG' to the new commit (partners may need Reset Package Cache)" >&2
-  elif git -C "$SPM" rev-parse "$GIT_TAG" >/dev/null 2>&1; then
-    echo "error: spm 本地 git tag '$GIT_TAG' 已存在，禁止 --publish-git（改用新版本号或 --force-publish-git）" >&2
-    exit 1
-  elif git -C "$SPM" ls-remote --tags "$GIT_REMOTE" "refs/tags/${GIT_TAG}" 2>/dev/null | grep -q .; then
-    echo "error: spm 远程 $GIT_REMOTE 已有 tag '$GIT_TAG'，禁止发布（改用新版本号或 --force-publish-git）" >&2
-    exit 1
-  else
-    echo "Git: tag $GIT_TAG 尚未存在于 $GIT_REMOTE"
+  if [[ "$PUBLISH_GIT_TAG" -eq 1 ]]; then
+    if [[ "$FORCE_PUBLISH_GIT" -eq 1 ]]; then
+      echo "warning: --force-publish-git will move tag '$GIT_TAG' to the new commit (partners may need Reset Package Cache)" >&2
+    elif git -C "$SPM" rev-parse "$GIT_TAG" >/dev/null 2>&1; then
+      echo "error: spm 本地 git tag '$GIT_TAG' 已存在，禁止 --publish-git（改用新版本号或 --force-publish-git）" >&2
+      exit 1
+    elif git -C "$SPM" ls-remote --tags "$GIT_REMOTE" "refs/tags/${GIT_TAG}" 2>/dev/null | grep -q .; then
+      echo "error: spm 远程 $GIT_REMOTE 已有 tag '$GIT_TAG'，禁止发布（改用新版本号或 --force-publish-git）" >&2
+      exit 1
+    else
+      echo "Git: tag $GIT_TAG 尚未存在于 $GIT_REMOTE"
+    fi
   fi
 fi
 
 DEST="$GOAT_LIB/$LIB_DIR"
 mkdir -p "$DEST"
+
+if [[ -d "$DEST/.git" ]]; then
+  echo "error: $DEST is a git checkout — libDir must be a release staging folder only (e.g. GOAT_LIB/appsflyer with *.xcframework), not the ios_gb repo" >&2
+  echo "  Move the repo elsewhere and restore $DEST from a plugin zip or release-module.sh build output." >&2
+  exit 1
+fi
 
 if [[ "$PRESERVE" != "True" ]]; then
   rm -rf "$DEST/device" "$DEST/simulator"
@@ -201,24 +223,34 @@ fi
 
 if [[ "$DO_PUBLISH_GIT" -eq 1 ]]; then
   GIT_BRANCH="${GOAT_SPM_GIT_BRANCH:-}"
-  GIT_MSG="${GOAT_SPM_GIT_MESSAGE:-Release ${SPM_KEY:-$MODULE_KEY} $GIT_TAG}"
+  if [[ "$PUBLISH_GIT_TAG" -eq 1 ]]; then
+    GIT_MSG="${GOAT_SPM_GIT_MESSAGE:-Release ${SPM_KEY:-$MODULE_KEY} $GIT_TAG}"
+  else
+    GIT_MSG="${GOAT_SPM_GIT_MESSAGE:-Update ${SPM_KEY:-$MODULE_KEY} module $VERSION (Artifacts)}"
+  fi
 
-  if [[ "$FORCE_PUBLISH_GIT" -eq 0 ]] && git -C "$SPM" rev-parse "$GIT_TAG" >/dev/null 2>&1; then
+  if [[ "$PUBLISH_GIT_TAG" -eq 1 && "$FORCE_PUBLISH_GIT" -eq 0 ]] && git -C "$SPM" rev-parse "$GIT_TAG" >/dev/null 2>&1; then
     echo "error: git tag '$GIT_TAG' already exists in spm repo (use a new version or --force-publish-git)" >&2
     exit 1
   fi
 
-  echo "==> Publishing spm git ($GIT_REMOTE, tag $GIT_TAG)"
+  if [[ "$PUBLISH_GIT_TAG" -eq 1 ]]; then
+    echo "==> Publishing spm git ($GIT_REMOTE, tag $GIT_TAG)"
+  else
+    echo "==> Publishing spm git ($GIT_REMOTE, branch only — no tag)"
+  fi
   git -C "$SPM" add -A
   if git -C "$SPM" diff --staged --quiet; then
     echo "warning: no staged changes in spm; skipping commit" >&2
   else
     git -C "$SPM" commit -m "$GIT_MSG"
   fi
-  if [[ "$FORCE_PUBLISH_GIT" -eq 1 ]]; then
-    git -C "$SPM" tag -f "$GIT_TAG"
-  else
-    git -C "$SPM" tag "$GIT_TAG"
+  if [[ "$PUBLISH_GIT_TAG" -eq 1 ]]; then
+    if [[ "$FORCE_PUBLISH_GIT" -eq 1 ]]; then
+      git -C "$SPM" tag -f "$GIT_TAG"
+    else
+      git -C "$SPM" tag "$GIT_TAG"
+    fi
   fi
 
   if [[ -z "$GIT_BRANCH" ]]; then
@@ -230,12 +262,16 @@ if [[ "$DO_PUBLISH_GIT" -eq 1 ]]; then
   fi
 
   git -C "$SPM" push "$GIT_REMOTE" "$GIT_BRANCH"
-  if [[ "$FORCE_PUBLISH_GIT" -eq 1 ]]; then
-    git -C "$SPM" push --force "$GIT_REMOTE" "refs/tags/${GIT_TAG}"
+  if [[ "$PUBLISH_GIT_TAG" -eq 1 ]]; then
+    if [[ "$FORCE_PUBLISH_GIT" -eq 1 ]]; then
+      git -C "$SPM" push --force "$GIT_REMOTE" "refs/tags/${GIT_TAG}"
+    else
+      git -C "$SPM" push "$GIT_REMOTE" "refs/tags/${GIT_TAG}"
+    fi
+    echo "  Git: pushed $GIT_REMOTE/$GIT_BRANCH and tag $GIT_TAG"
   else
-    git -C "$SPM" push "$GIT_REMOTE" "refs/tags/${GIT_TAG}"
+    echo "  Git: pushed $GIT_REMOTE/$GIT_BRANCH (no tag)"
   fi
-  echo "  Git: pushed $GIT_REMOTE/$GIT_BRANCH and tag $GIT_TAG"
 fi
 
 echo "Done: $MODULE_KEY $VERSION"
