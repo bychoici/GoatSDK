@@ -86,8 +86,14 @@ prepare_goatsdkcore() {
 
 prepare_appsflyer() {
   mkdir -p "$ART/GoatPluginAppsflyer"
-  require_dir "$LIB/appsflyer"
-  pack_xcframework_zip "$ART/GoatPluginAppsflyer" "AppsFlyerSdkManager" "$LIB/appsflyer"
+  local STAGE="$SPM/.release-staging/appsflyer"
+  if [[ -d "$STAGE/AppsFlyerSdkManager.xcframework" ]]; then
+    pack_xcframework_zip "$ART/GoatPluginAppsflyer" "AppsFlyerSdkManager" "$STAGE"
+  elif [[ -d "$LIB/dist/appsflyer/AppsFlyerSdkManager.xcframework" ]]; then
+    pack_xcframework_zip "$ART/GoatPluginAppsflyer" "AppsFlyerSdkManager" "$LIB/dist/appsflyer"
+  else
+    pack_xcframework_zip "$ART/GoatPluginAppsflyer" "AppsFlyerSdkManager" "$LIB/appsflyer"
+  fi
 }
 
 prepare_facebook() {

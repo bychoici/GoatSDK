@@ -137,14 +137,46 @@ if [[ "$DO_PUBLISH_GIT" -eq 1 ]]; then
   fi
 fi
 
-DEST="$GOAT_LIB/$LIB_DIR"
+if [[ "$SPM_KEY" == "GoatSDKCore" ]]; then
+  DEST="$GOAT_LIB/$LIB_DIR"
+else
+  PLUGIN_STAGING="${GOAT_PLUGIN_STAGING:-$SPM/.release-staging}"
+  DEST="$PLUGIN_STAGING/$LIB_DIR"
+fi
 mkdir -p "$DEST"
 
-if [[ -d "$DEST/.git" ]]; then
-  echo "error: $DEST is a git checkout — libDir must be a release staging folder only (e.g. GOAT_LIB/appsflyer with *.xcframework), not the ios_gb repo" >&2
-  echo "  Move the repo elsewhere and restore $DEST from a plugin zip or release-module.sh build output." >&2
+RESOLVED_IOS_GB="$(cd "$IOS_GB" && pwd)"
+RESOLVED_DEST="$(cd "$DEST" && pwd)"
+if [[ "$RESOLVED_IOS_GB" == "$RESOLVED_DEST" ]] || [[ "$RESOLVED_DEST" == "$RESOLVED_IOS_GB"/* ]]; then
+  echo "error: staging DEST ($RESOLVED_DEST) must not be inside IOS_GB ($RESOLVED_IOS_GB)" >&2
   exit 1
 fi
+if [[ -n "${GOAT_LIB:-}" ]] && [[ "$(cd "$GOAT_LIB" && pwd)" == "$RESOLVED_IOS_GB" ]]; then
+  echo "error: GOAT_LIB must not point at the ios_gb repo (currently $GOAT_LIB)" >&2
+  echo "  Use GOAT_LIB=$HOME/Desktop/GOAT_LIB and IOS_GB=$HOME/Desktop/Project/ios_gb" >&2
+  exit 1
+fi
+
+assert_clean_lib_dir() {
+  local d="$1"
+  local marker
+  for marker in .git Podfile Podfile.lock GoatSpace.xcworkspace Pods; do
+    if [[ -e "$d/$marker" ]]; then
+      echo "error: $d is not a plugin staging folder (found $marker — ios_gb must not be copied here)" >&2
+      echo "  Fix: mv $d ${d}.bak && mkdir -p $d && re-run release-module.sh" >&2
+      exit 1
+    fi
+  done
+  if [[ -d "$d/GoatBasic" || -d "$d/GoatSDK" ]]; then
+    echo "error: $d contains GoatBasic/GoatSDK source trees — use GOAT_LIB/$LIB_DIR for *.xcframework staging only" >&2
+    exit 1
+  fi
+}
+if [[ "$PRESERVE" != "True" && "$SPM_KEY" != "GoatSDKCore" ]]; then
+  echo "==> Clearing plugin staging $DEST"
+  find "$DEST" -mindepth 1 -maxdepth 1 -exec rm -rf {} +
+fi
+assert_clean_lib_dir "$DEST"
 
 if [[ "$PRESERVE" != "True" ]]; then
   rm -rf "$DEST/device" "$DEST/simulator"
@@ -166,7 +198,7 @@ EOF
 done
 
 EXTRA_COUNT="$(echo "$CFG" | python3 -c "import json,sys; print(len(json.load(sys.stdin).get('extras', [])))")"
-for i in $(seq 0 $((EXTRA_COUNT - 1))); do
+for ((i = 0; i < EXTRA_COUNT; i++)); do
   read -r FROM TO <<EOF
 $(echo "$CFG" | python3 -c "import json,sys; e=json.load(sys.stdin).get('extras',[])[$i]; print(e['from'], e['to'])")
 EOF
@@ -176,13 +208,49 @@ EOF
   ditto "$SRC" "$DEST/$TO"
 done
 
-echo "==> Packing $GOAT_LIB/$UPLOAD_ZIP"
-STAGE="$(mktemp -d)"
-trap 'rm -rf "$STAGE"' EXIT
-mkdir -p "$STAGE/$ZIP_PREFIX"
-ditto "$DEST" "$STAGE/$ZIP_PREFIX"
-rm -f "$GOAT_LIB/$UPLOAD_ZIP"
-(cd "$STAGE" && zip -r -q "$GOAT_LIB/$UPLOAD_ZIP" "$ZIP_PREFIX" -x "*.DS_Store")
+if [[ "$DO_UPLOAD" -eq 1 ]]; then
+  UPLOAD_EXTRA_COUNT="$(echo "$CFG" | python3 -c "import json,sys; print(len(json.load(sys.stdin).get('uploadExtras', [])))")"
+  for ((i = 0; i < UPLOAD_EXTRA_COUNT; i++)); do
+    read -r FROM TO <<EOF
+$(echo "$CFG" | python3 -c "import json,sys; e=json.load(sys.stdin).get('uploadExtras',[])[$i]; print(e['from'], e['to'])")
+EOF
+    SRC="$IOS_GB/$FROM"
+    [[ -e "$SRC" ]] || {
+      echo "error: uploadExtra missing (required for Artifactory zip): $SRC" >&2
+      exit 1
+    }
+    echo "==> Staging for upload zip: $TO"
+    rm -rf "$DEST/$TO"
+    ditto "$SRC" "$DEST/$TO"
+  done
+fi
+
+if [[ "$DO_UPLOAD" -eq 1 ]]; then
+  echo "==> Packing $GOAT_LIB/$UPLOAD_ZIP"
+  STAGE="$(mktemp -d)"
+  trap 'rm -rf "$STAGE"' EXIT
+  mkdir -p "$STAGE/$ZIP_PREFIX"
+  ZIP_INCLUDES=()
+  while IFS= read -r line; do
+    [[ -n "$line" ]] && ZIP_INCLUDES+=("$line")
+  done < <(echo "$CFG" | python3 -c "import json,sys; print('\n'.join(json.load(sys.stdin).get('zipIncludes') or []))")
+  if [[ ${#ZIP_INCLUDES[@]} -gt 0 ]]; then
+    for name in "${ZIP_INCLUDES[@]}"; do
+      [[ -e "$DEST/$name" ]] || {
+        echo "error: zipIncludes entry missing under $DEST: $name" >&2
+        exit 1
+      }
+      echo "  zip include: $name"
+      ditto "$DEST/$name" "$STAGE/$ZIP_PREFIX/$name"
+    done
+  else
+    ditto "$DEST" "$STAGE/$ZIP_PREFIX"
+  fi
+  rm -f "$GOAT_LIB/$UPLOAD_ZIP"
+  (cd "$STAGE" && zip -r -q "$GOAT_LIB/$UPLOAD_ZIP" "$ZIP_PREFIX" -x "*.DS_Store")
+else
+  echo "==> Skipping $UPLOAD_ZIP (add --upload to build Artifactory zip; avoids packing a polluted staging dir)"
+fi
 
 if [[ "$DO_UPLOAD" -eq 1 ]]; then
   : "${GOAT_UPLOAD_USER:?set GOAT_UPLOAD_USER}"
@@ -276,5 +344,9 @@ fi
 
 echo "Done: $MODULE_KEY $VERSION"
 echo "  Local lib:  $DEST"
-echo "  Upload zip: $GOAT_LIB/$UPLOAD_ZIP"
+if [[ "$DO_UPLOAD" -eq 1 ]]; then
+  echo "  Upload zip: $GOAT_LIB/$UPLOAD_ZIP"
+else
+  echo "  Upload zip: (not built; use --upload)"
+fi
 echo "  Artifactory path: com/goatgames/sdk/$ARTIFACT_ID/$VERSION/${ARTIFACT_ID}-${VERSION}.zip"

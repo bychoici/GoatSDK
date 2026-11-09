@@ -14,8 +14,9 @@ Goat SDK — Swift Package Manager 发版说明
    ./release-module.sh FirebaseSdkManager 1.19 --upload
    ModuleKey 列表见 release-manifest.json
 
-   GOAT_LIB 插件目录（../appsflyer、../facebook…）只能是解压/编出的 **xcframework 暂存区**，
-   禁止把整个 ios_gb 仓库放进 GOAT_LIB/appsflyer（脚本会拒绝含 .git 的 libDir）。
+   插件编译暂存：spm/.release-staging/<libDir>（不进 GOAT_LIB，避免与误放的 ios_gb 混用）。
+   GOAT_LIB/appsflyer 不要再放工程源码；IOS_GB=Project/ios_gb，GOAT_LIB=Desktop/GOAT_LIB。
+   不带 --upload 时不打 appsflyer.zip；带 --upload 按 zipIncludes 只打 xcframework + AppsFlyer/。
 
    插件发版加 --publish-git：只 push spm 的 main + 更新 Artifacts，**不会**打 1.12 这类插件号 tag；
    对外 tag 仅在 sdk-ios（GoatSDKCore）时等于 Core 版本。需要 tag 时：export GOAT_SPM_GIT_TAG=5.10.6
@@ -46,4 +47,7 @@ Goat SDK — Swift Package Manager 发版说明
 
 7. Artifactory（插件 / Core zip，供内网或非 Git 分发场景）
    release-module.sh --upload 上传；SPM 默认使用 Git 仓内 Artifacts/*.xcframework.zip。
+   plugin-ios-appsflyer：带 --upload 时会在打 zip 前把整个
+   example-ios-objc/GOAT_LIB/AppsFlyer 目录拷到 GOAT_LIB/appsflyer/AppsFlyer/，
+   与 AppsFlyerSdkManager.xcframework 一并上传。
    checksums.txt 供将来改为 url + checksum 的 binaryTarget 时使用。

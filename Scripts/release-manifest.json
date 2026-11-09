@@ -30,6 +30,16 @@
     "zipPrefix": "appsflyer",
     "builds": [
       { "scheme": "AppsFlyerSdkManager", "project": "AppsFlyerSdkManager/AppsFlyerSdkManager.xcodeproj", "product": "AppsFlyerSdkManager" }
+    ],
+    "uploadExtras": [
+      {
+        "from": "example-ios-objc/GOAT_LIB/AppsFlyer",
+        "to": "AppsFlyer"
+      }
+    ],
+    "zipIncludes": [
+      "AppsFlyerSdkManager.xcframework",
+      "AppsFlyer"
     ]
   },
   "FacebookSdkManager": {

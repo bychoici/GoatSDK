@@ -5,3 +5,4 @@ __MACOSX/
 Package.resolved
 *.xcuserstate
 Scripts/sdk-upload.env
+.release-staging/
