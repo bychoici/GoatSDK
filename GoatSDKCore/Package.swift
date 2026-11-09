@@ -21,7 +21,11 @@ let package = Package(
         .target(
             name: "GoatSDKCore",
             dependencies: ["GoatSDKBinary", "GoatBasicBinary"],
-            resources: [.copy("GoatSource.bundle")],
+            path: "Sources/GoatSDKCore",
+            resources: [
+                .copy("GoatSource.bundle"),
+                .copy("PrivacyInfo.xcprivacy"),
+            ],
             linkerSettings: [
                 .linkedLibrary("c++"),
                 .linkedLibrary("sqlite3"),

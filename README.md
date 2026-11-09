@@ -32,6 +32,33 @@
 
 **仅要 Core 时**：Xcode 添加 Package 时在 **Package Directory** 填 `GoatSDKCore`（仓库 URL 不变）。
 
+### Core 与插件拆分（三种集成方式）
+
+| 方式 | Package Directory | 拉取的第三方 SPM | 适用场景 |
+|------|-------------------|------------------|----------|
+| **A. 聚合** | 仓库根目录 | 仅勾选插件时解析对应依赖 | 与 CocoaPods「按需 Pod」最接近；插件 Product 已依赖 `GoatSDKCore` |
+| **B. 仅 Core** | `GoatSDKCore` | 无 | 登录/支付等不走插件渠道 |
+| **C. 仅插件** | `GoatSDKPlugins` | 仅勾选插件时解析 | 不想要根目录大清单，但每个插件 target 已 `depends on GoatSDKCore`（同仓 `../GoatSDKCore`） |
+
+规则：
+
+- App Target 至少链接 **`GoatSDKCore`**；选任意 **`GoatPlugin*`** 时会自动带上 Core（无需再手动加一遍）。
+- 版本请用 **Exact Version**，与 Git **tag** 一致。
+
+### `GoatSource.bundle` 与 `SDKEmpty.swift`
+
+CocoaPods 时代资源在 App **mainBundle**；xcframework **不会**把 bundle 打进框架里，因此 SPM 单独处理：
+
+| 文件 | 作用 |
+|------|------|
+| **`GoatSource.bundle`** | 由 `prepare-artifacts.sh` 从 `GOAT_LIB/GoatSDK/` 同步到 `GoatSDKCore/Sources/GoatSDKCore/`，在 `GoatSDKCore` target 上 `resources: [.copy(...)]` 打进 App |
+| **`SDKEmpty.swift`** | 与 Pod 时代相同的占位 Swift 源，让聚合 target 非空、便于链接资源；**无需**在宿主 App 中引用 |
+| **`PrivacyInfo.xcprivacy`** | 同上目录，随 Core resources 一并打进 App |
+
+`GoatBasic` 通过 `BasicFileManager bc_resourceBundleNamed:` 在 **mainBundle → 各 bundle → 各 framework** 中查找 `GoatSource.bundle`，兼容 CocoaPods 与 SPM。
+
+发版 Core 后请确认 tag 内存在 `GoatSDKCore/Sources/GoatSDKCore/GoatSource.bundle` 与 `SDKEmpty.swift`。
+
 ## 集成（合作伙伴）
 
 1. Xcode → **File → Add Package Dependencies…**

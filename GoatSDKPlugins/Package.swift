@@ -39,6 +39,7 @@ let package = Package(
         .target(
             name: "GoatPluginAppsflyer",
             dependencies: [
+                .product(name: "GoatSDKCore", package: "GoatSDKCore"),
                 "AppsFlyerSdkManagerBinary",
                 .product(name: "AppsFlyerLib", package: "AppsFlyerFramework"),
             ]
@@ -51,6 +52,7 @@ let package = Package(
         .target(
             name: "GoatPluginFacebook",
             dependencies: [
+                .product(name: "GoatSDKCore", package: "GoatSDKCore"),
                 "FacebookSdkManagerBinary",
                 .product(name: "FacebookCore", package: "facebook-ios-sdk"),
                 .product(name: "FacebookLogin", package: "facebook-ios-sdk"),
@@ -65,6 +67,7 @@ let package = Package(
         .target(
             name: "GoatPluginFirebase",
             dependencies: [
+                .product(name: "GoatSDKCore", package: "GoatSDKCore"),
                 "FirebaseSdkManagerBinary",
                 .product(name: "FirebaseAnalytics", package: "firebase-ios-sdk"),
                 .product(name: "FirebaseAuth", package: "firebase-ios-sdk"),
@@ -86,6 +89,7 @@ let package = Package(
         .target(
             name: "GoatPluginTiktok",
             dependencies: [
+                .product(name: "GoatSDKCore", package: "GoatSDKCore"),
                 "TiktokSdkManagerBinary",
                 "TikTokBusinessSDKBinary",
             ],
@@ -108,6 +112,7 @@ let package = Package(
         .target(
             name: "GoatPluginNaver",
             dependencies: [
+                .product(name: "GoatSDKCore", package: "GoatSDKCore"),
                 "NaverSdkManagerBinary",
                 "NidThirdPartyLoginBinary",
                 "NidCoreBinary",
@@ -134,6 +139,7 @@ let package = Package(
         .target(
             name: "GoatPluginVK",
             dependencies: [
+                .product(name: "GoatSDKCore", package: "GoatSDKCore"),
                 "VKSdkManagerBinary",
                 "VKIDBinary",
                 "VKIDCoreBinary",
@@ -154,6 +160,7 @@ let package = Package(
         .target(
             name: "GoatPluginApplovin",
             dependencies: [
+                .product(name: "GoatSDKCore", package: "GoatSDKCore"),
                 "MaxSdkManagerBinary",
                 .product(name: "AppLovinSDK", package: "AppLovin-MAX-Swift-Package"),
                 .product(name: "AppLovinMediationGoogleAdapter", package: "AppLovin-MAX-Swift-Package-Google"),
