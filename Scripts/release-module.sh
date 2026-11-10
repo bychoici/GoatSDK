@@ -145,6 +145,12 @@ else
 fi
 mkdir -p "$DEST"
 
+echo "==> Paths"
+echo "    IOS_GB=$IOS_GB"
+echo "    GOAT_LIB=$GOAT_LIB"
+echo "    SPM=$SPM"
+echo "    DEST=$DEST"
+
 RESOLVED_IOS_GB="$(cd "$IOS_GB" && pwd)"
 RESOLVED_DEST="$(cd "$DEST" && pwd)"
 if [[ "$RESOLVED_IOS_GB" == "$RESOLVED_DEST" ]] || [[ "$RESOLVED_DEST" == "$RESOLVED_IOS_GB"/* ]]; then
