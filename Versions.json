@@ -1,31 +1,31 @@
 {
-  "packageReleaseTag": "5.10.6",
+  "packageReleaseTag": "5.10.7",
   "modules": {
     "GoatSDKCore": {
-      "podspecVersion": "5.10.6",
-      "artifactoryZip": "sdk-ios-5.10.6.zip",
+      "podspecVersion": "5.10.7",
+      "artifactoryZip": "sdk-ios-5.10.7.zip",
       "localEquivalent": "../GoatSDK.zip"
     },
     "GoatPluginApplovin": {
-      "podspecVersion": "2.8"
+      "podspecVersion": "2.10.0"
     },
     "GoatPluginAppsflyer": {
-      "podspecVersion": "1.12"
+      "podspecVersion": "1.12.0"
     },
     "GoatPluginFacebook": {
-      "podspecVersion": "1.9"
+      "podspecVersion": "1.10.0"
     },
     "GoatPluginFirebase": {
-      "podspecVersion": "1.19"
+      "podspecVersion": "1.21.0"
     },
     "GoatPluginNaver": {
-      "podspecVersion": "1.0.2"
+      "podspecVersion": "1.1.0"
     },
     "GoatPluginTiktok": {
-      "podspecVersion": "1.2"
+      "podspecVersion": "1.2.0"
     },
     "GoatPluginVK": {
-      "podspecVersion": "1.4"
+      "podspecVersion": "1.6.0"
     }
   },
   "notes": {
