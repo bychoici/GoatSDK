@@ -11,7 +11,7 @@
 ## 集成步骤
 
 1. Xcode → **File → Add Package Dependencies…** → 本仓库 URL  
-2. **Dependency Rule**：**Exact Version** = [`Versions.json`](Versions.json) 中的 `packageReleaseTag`（当前 `5.10.7`）  
+2. **Dependency Rule**：**Exact Version** = [`Versions.json`](Versions.json) 中的 `packageReleaseTag`（与 Core 二进制内 `GOAT_SDK_VERSION` 一致，见 `Versions.json`）  
 3. App Target → Frameworks → 勾选 `GoatSDKCore` 及需要的 `GoatPlugin*`  
 4. **Build Settings → Other Linker Flags**：`-ObjC`
 5. **Build Settings**（Unity / 非 SPM 工程）：`ENABLE_BITCODE` = NO；`Runpath Search Paths` 含 `@executable_path/Frameworks` 与 `/usr/lib/swift`；**Enable Modules** = YES；Swift 5。  
