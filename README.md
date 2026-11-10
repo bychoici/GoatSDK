@@ -1,74 +1,36 @@
 # Goat Games iOS SDK (Swift Package Manager)
 
-单 **Git 仓库 + Exact tag** 对外分发（**仅 SPM**，不再维护 CocoaPods trunk）。合作方跟踪 **`packageReleaseTag`**（与 Core 发版号一致）。
-
-## Products
-
-| Product | 模块版本字段（`Versions.json`） | 当前版本 |
-|---------|------------------------------|----------|
-| `GoatSDKCore` | `GoatSDKCore` | 5.10.0 |
-| `GoatPluginApplovin` | `GoatPluginApplovin` | 2.8 |
-| `GoatPluginAppsflyer` | `GoatPluginAppsflyer` | 1.10 |
-| `GoatPluginFacebook` | `GoatPluginFacebook` | 1.9 |
-| `GoatPluginFirebase` | `GoatPluginFirebase` | 1.19 |
-| `GoatPluginNaver` | `GoatPluginNaver` | 1.0.2 |
-| `GoatPluginTiktok` | `GoatPluginTiktok` | 1.2 |
-| `GoatPluginVK` | `GoatPluginVK` | 1.4 |
-
-版本明细见 [`Versions.json`](Versions.json)。
+单 Git 仓库 + **Exact tag** 分发（SPM）。对外版本号 = [`Versions.json`](Versions.json) 中的 **`packageReleaseTag`**（与 Core 发版号一致）。
 
 ## 要求
 
 - iOS 15.0+
-- Xcode 16+（Firebase iOS SDK 12.x 的 SPM 需要 Swift tools 6.0）
+- Xcode 16+（推荐与发版方一致的最新稳定版）
 
-## 仓库结构
+## Products
 
-| 路径 | 用途 |
-|------|------|
-| 根目录 `Package.swift` | **推荐**：一次 Add Package，按需勾选 Product |
-| [`GoatSDKCore/`](GoatSDKCore/) | 可选：Package Directory = `GoatSDKCore`，仅解析 Core |
-| [`GoatSDKPlugins/`](GoatSDKPlugins/) | 可选：子目录插件清单（同仓，非独立 Git） |
-| [`Artifacts/`](Artifacts/) | Goat 二进制 `*.xcframework.zip` |
-| [`GoatSDKCore/Sources/GoatSDKCore/`](GoatSDKCore/Sources/GoatSDKCore/) | `GoatSource.bundle`、`SDKEmpty.swift`（SPM 资源） |
+按需勾选：`GoatSDKCore`、`GoatPluginAppsflyer`、`GoatPluginFacebook`、`GoatPluginFirebase`、`GoatPluginTiktok`、`GoatPluginVK`、`GoatPluginNaver`、`GoatPluginApplovin`。
 
-## 集成（合作伙伴）
+各模块构建版本与第三方 SPM 依赖说明见 [`Versions.json`](Versions.json)（`modules` 与 `notes`）。
 
-1. Xcode → **File → Add Package Dependencies…**
-2. 填写本仓库 **根 URL**（单一 Git 仓库）
-3. **Exact Version** = 对外 tag（与 `Versions.json` → `packageReleaseTag` / Core 版本一致）
-4. App Target 勾选 **`GoatSDKCore`** + 需要的 **`GoatPlugin*`**
-5. **Other Linker Flags** 添加 **`-ObjC`**
+## 集成步骤
 
-只链 Core 即可开发；加插件时再勾选对应 Product，插件 target 会传递依赖 `GoatSDKCore`。
+1. Xcode → **File → Add Package Dependencies…** → 本仓库 URL  
+2. **Dependency Rule**：**Exact Version** = `packageReleaseTag`（例如 `5.10.6`）  
+3. App Target → Frameworks → 勾选 `GoatSDKCore` 及需要的 `GoatPlugin*`  
+4. **Build Settings → Other Linker Flags**：`-ObjC`  
+5. 可选 weak link（General → Frameworks）：AdSupport、AdServices、CoreTelephony、StoreKit、AppTrackingTransparency、SwiftUI、WebKit  
 
-### `GoatSource.bundle` / `SDKEmpty.swift`
+仅链 `GoatSDKCore` 即可开发；接入某渠道时再添加对应 `GoatPlugin*`。
 
-源文件固定为 ios_gb 工程内：
+## 资源
 
-- `example-ios-objc/GOAT_LIB/Goat/GoatSource.bundle`
-- `example-ios-objc/GOAT_LIB/Goat/SDKEmpty.swift`
+`GoatSource.bundle` 由 `GoatSDKCore` target 打入 App，无需在宿主工程手工拷贝 bundle。
 
-`sdk-ios` 发版会复制到 `GOAT_LIB/GoatSDK/`（Artifactory zip）；`prepare-artifacts.sh` 再同步到 `GoatSDKCore/Sources/GoatSDKCore/`，由 SPM `resources` 打入 App。
+## 仍使用 Framework / 内网 zip 的客户
 
-## 发版（内部）
+通过 Artifactory 获取 `sdk-ios` 与各 `plugin-ios-*` 包，解压后按包内目录链接 `*SdkManager.xcframework` 与附带的第三方目录。布局与 Goat 官方 demo 中 `GOAT_LIB` 一致。
 
-```bash
-cd spm/Scripts
-source sdk-upload.env
+---
 
-./release-module.sh sdk-ios 5.10.2 --upload --publish-git   # Core + 资源 + tag
-./release-module.sh FirebaseSdkManager 1.19 --upload        # 单插件 Artifacts
-```
-
-- `prepare-artifacts.sh` 从上述 `GOAT_LIB/Goat/` 同步资源；`validate.sh` 检查 bundle 目录存在。
-
-环境变量：`IOS_GB`、`GOAT_LIB`、`GOAT_SPM_ROOT`（`--publish-git` 时可选指向 clone 根目录）。
-
-详见 [`spm.txt`](spm.txt)。
-
-## 设计说明
-
-- Goat 二进制经 `export-xcframework.sh` → `GOAT_LIB` → `prepare-artifacts.sh` → `Artifacts/`。
-- 第三方：Naver / VK 走官方 Git SPM；**TikTok** 使用 Artifacts 内 `TikTokBusinessSDK.xcframework.zip`（1.6.1），勿使用官方 `tiktok-business-ios-sdk` Git 包（与 AppLovin Pangle 的 `AdsGlobalPackage` SPM target 重名会导致解析失败）。若同时接 Applovin + TikTok，注意 Pangle 可能另带一份 TikTok，需按业务评估是否同时启用两插件。
-- 插件模块版本见 `Versions.json` 的 `podspecVersion` 字段（历史字段名，表示 SPM/Artifactory 模块号，与 CocoaPods 无关）。
+**内部发版与日常维护**：[`Scripts/MAINTENANCE.md`](Scripts/MAINTENANCE.md)
