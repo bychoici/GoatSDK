@@ -3,7 +3,7 @@ import PackageDescription
 
 // Single root manifest for remote Git (tagged releases). Do not use .package(path:) here —
 // nested local packages are "unstable" when resolving from a version tag.
-// Core-only: add this repo with package directory `GoatSDKCore` (see README).
+// Remote integration: add this repo URL at the repository root (single Package.swift).
 let package = Package(
     name: "GoatSDK",
     platforms: [.iOS(.v15)],
@@ -48,16 +48,24 @@ let package = Package(
         .target(
             name: "GoatSDKCore",
             dependencies: ["GoatSDKBinary", "GoatBasicBinary"],
-            path: "GoatSDKCore/Sources/GoatSDKCore",
+            path: "Sources/GoatSDKCore",
             resources: [
                 .copy("GoatSource.bundle"),
                 .copy("PrivacyInfo.xcprivacy"),
             ],
             linkerSettings: [
                 .linkedLibrary("c++"),
+                .linkedLibrary("compression"),
                 .linkedLibrary("sqlite3"),
                 .linkedLibrary("z"),
-                .linkedLibrary("compression"),
+                .linkedFramework("Accelerate"),
+                .linkedFramework("AdServices"),
+                .linkedFramework("AdSupport"),
+                .linkedFramework("AppTrackingTransparency"),
+                .linkedFramework("DeviceCheck"),
+                .linkedFramework("StoreKit"),
+                .linkedFramework("SwiftUI"),
+                .linkedFramework("WebKit"),
             ]
         ),
 
@@ -72,7 +80,7 @@ let package = Package(
                 "AppsFlyerSdkManagerBinary",
                 .product(name: "AppsFlyerLib", package: "AppsFlyerFramework"),
             ],
-            path: "GoatSDKPlugins/Sources/GoatPluginAppsflyer"
+            path: "Sources/GoatPluginAppsflyer"
         ),
 
         .binaryTarget(
@@ -88,7 +96,7 @@ let package = Package(
                 .product(name: "FacebookLogin", package: "facebook-ios-sdk"),
                 .product(name: "FacebookShare", package: "facebook-ios-sdk"),
             ],
-            path: "GoatSDKPlugins/Sources/GoatPluginFacebook"
+            path: "Sources/GoatPluginFacebook"
         ),
 
         .binaryTarget(
@@ -107,7 +115,7 @@ let package = Package(
                 .product(name: "FirebaseRemoteConfig", package: "firebase-ios-sdk"),
                 .product(name: "GoogleSignIn", package: "GoogleSignIn-iOS"),
             ],
-            path: "GoatSDKPlugins/Sources/GoatPluginFirebase"
+            path: "Sources/GoatPluginFirebase"
         ),
 
         .binaryTarget(
@@ -125,7 +133,7 @@ let package = Package(
                 "TiktokSdkManagerBinary",
                 "TikTokBusinessSDKBinary",
             ],
-            path: "GoatSDKPlugins/Sources/GoatPluginTiktok",
+            path: "Sources/GoatPluginTiktok",
             linkerSettings: [.linkedLibrary("c++")]
         ),
 
@@ -140,7 +148,7 @@ let package = Package(
                 "NaverSdkManagerBinary",
                 .product(name: "NidThirdPartyLogin", package: "naveridlogin-sdk-ios-swift"),
             ],
-            path: "GoatSDKPlugins/Sources/GoatPluginNaver"
+            path: "Sources/GoatPluginNaver"
         ),
 
         .binaryTarget(
@@ -154,7 +162,7 @@ let package = Package(
                 "VKSdkManagerBinary",
                 .product(name: "VKID", package: "vkid-ios-sdk"),
             ],
-            path: "GoatSDKPlugins/Sources/GoatPluginVK",
+            path: "Sources/GoatPluginVK",
             sources: ["Module.swift"]
         ),
 
@@ -179,7 +187,7 @@ let package = Package(
                 .product(name: "AppLovinMediationVungleAdapter", package: "AppLovin-MAX-Swift-Package-Liftoff"),
                 .product(name: "AppLovinMediationChartboostAdapter", package: "AppLovin-MAX-Swift-Package-Chartboost"),
             ],
-            path: "GoatSDKPlugins/Sources/GoatPluginApplovin"
+            path: "Sources/GoatPluginApplovin"
         ),
 
     ]
