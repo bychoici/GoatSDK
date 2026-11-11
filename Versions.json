@@ -1,9 +1,9 @@
 {
-  "packageReleaseTag": "5.10.13",
+  "packageReleaseTag": "5.10.14",
   "modules": {
     "GoatSDKCore": {
-      "podspecVersion": "5.10.13",
-      "artifactoryZip": "sdk-ios-5.10.13.zip",
+      "podspecVersion": "5.10.14",
+      "artifactoryZip": "sdk-ios-5.10.14.zip",
       "localEquivalent": "../GoatSDK.zip"
     },
     "GoatPluginApplovin": {
@@ -19,7 +19,7 @@
       "podspecVersion": "1.21.0"
     },
     "GoatPluginNaver": {
-      "podspecVersion": "1.2.1"
+      "podspecVersion": "1.2.2"
     },
     "GoatPluginTiktok": {
       "podspecVersion": "1.2.0"
