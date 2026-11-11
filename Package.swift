@@ -34,7 +34,7 @@ let package = Package(
         .package(url: "https://github.com/firebase/firebase-ios-sdk", exact: "13.1.0"),
         .package(url: "https://github.com/google/GoogleSignIn-iOS", exact: "10.1.0"),
         .package(url: "https://github.com/naver/naveridlogin-sdk-ios-swift", exact: "5.1.0"),
-        .package(url: "https://github.com/VKCOM/vkid-ios-sdk.git", exact: "2.9.5"),
+        .package(url: "https://github.com/VKCOM/vkid-ios-sdk.git", exact: "3.0.0"),
     ],
     targets: [
         .binaryTarget(

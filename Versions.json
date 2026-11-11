@@ -1,9 +1,9 @@
 {
-  "packageReleaseTag": "5.10.10",
+  "packageReleaseTag": "5.10.11",
   "modules": {
     "GoatSDKCore": {
-      "podspecVersion": "5.10.10",
-      "artifactoryZip": "sdk-ios-5.10.10.zip",
+      "podspecVersion": "5.10.11",
+      "artifactoryZip": "sdk-ios-5.10.11.zip",
       "localEquivalent": "../GoatSDK.zip"
     },
     "GoatPluginApplovin": {
@@ -25,7 +25,7 @@
       "podspecVersion": "1.2.0"
     },
     "GoatPluginVK": {
-      "podspecVersion": "1.6.0"
+      "podspecVersion": "1.7.0"
     }
   },
   "notes": {
@@ -34,6 +34,6 @@
     "GoatPluginAppsflyerSPM": "AppsFlyerFramework 7.0.4",
     "GoatPluginTiktokSPM": "TikTokBusinessSDK 1.6.1 vendored xcframework in Artifacts/GoatPluginTiktok",
     "GoatPluginNaverSPM": "NidThirdPartyLogin 5.1.0 via naveridlogin-sdk-ios-swift",
-    "GoatPluginVKSPM": "VKID 2.9.5 via vkid-ios-sdk (Captcha 随官方包传递依赖)"
+    "GoatPluginVKSPM": "VKID 3.0.0 via vkid-ios-sdk（VKCaptchaSDK 随官方包传递依赖）"
   }
 }
