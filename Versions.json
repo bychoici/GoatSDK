@@ -1,9 +1,9 @@
 {
-  "packageReleaseTag": "5.10.11",
+  "packageReleaseTag": "5.10.12",
   "modules": {
     "GoatSDKCore": {
-      "podspecVersion": "5.10.11",
-      "artifactoryZip": "sdk-ios-5.10.11.zip",
+      "podspecVersion": "5.10.12",
+      "artifactoryZip": "sdk-ios-5.10.12.zip",
       "localEquivalent": "../GoatSDK.zip"
     },
     "GoatPluginApplovin": {
@@ -19,7 +19,7 @@
       "podspecVersion": "1.21.0"
     },
     "GoatPluginNaver": {
-      "podspecVersion": "1.1.0"
+      "podspecVersion": "1.2.0"
     },
     "GoatPluginTiktok": {
       "podspecVersion": "1.2.0"
@@ -33,7 +33,7 @@
     "GoatPluginFirebaseSPM": "firebase-ios-sdk 13.1.0 + GoogleSignIn-iOS 10.1.0 (required for gtm-session-fetcher / app-check alignment)",
     "GoatPluginAppsflyerSPM": "AppsFlyerFramework 7.0.4",
     "GoatPluginTiktokSPM": "TikTokBusinessSDK 1.6.1 vendored xcframework in Artifacts/GoatPluginTiktok",
-    "GoatPluginNaverSPM": "NidThirdPartyLogin 5.1.0 via naveridlogin-sdk-ios-swift",
+    "GoatPluginNaverSPM": "Nid 5.1.0 vendored in Artifacts/GoatPluginNaver（与 GOAT_LIB/naver 一致；勿仅用 Git product，否则 NaverSdkManager @rpath 无法 Embed）",
     "GoatPluginVKSPM": "VKID 3.0.0 via vkid-ios-sdk（VKCaptchaSDK 随官方包传递依赖）"
   }
 }
