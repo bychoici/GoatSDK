@@ -33,7 +33,6 @@ let package = Package(
         .package(url: "https://github.com/facebook/facebook-ios-sdk", exact: "17.0.0"),
         .package(url: "https://github.com/firebase/firebase-ios-sdk", exact: "13.1.0"),
         .package(url: "https://github.com/google/GoogleSignIn-iOS", exact: "10.1.0"),
-        .package(url: "https://github.com/naver/naveridlogin-sdk-ios-swift", exact: "5.1.0"),
         .package(url: "https://github.com/VKCOM/vkid-ios-sdk.git", exact: "3.0.0"),
     ],
     targets: [
@@ -141,12 +140,21 @@ let package = Package(
             name: "NaverSdkManagerBinary",
             path: "Artifacts/GoatPluginNaver/NaverSdkManager.xcframework.zip"
         ),
+        .binaryTarget(
+            name: "NidThirdPartyLoginBinary",
+            path: "Artifacts/GoatPluginNaver/NidThirdPartyLogin.xcframework.zip"
+        ),
+        .binaryTarget(
+            name: "NidCoreBinary",
+            path: "Artifacts/GoatPluginNaver/NidCore.xcframework.zip"
+        ),
         .target(
             name: "GoatPluginNaver",
             dependencies: [
                 "GoatSDKCore",
                 "NaverSdkManagerBinary",
-                .product(name: "NidThirdPartyLogin", package: "naveridlogin-sdk-ios-swift"),
+                "NidThirdPartyLoginBinary",
+                "NidCoreBinary",
             ],
             path: "Sources/GoatPluginNaver"
         ),
@@ -162,8 +170,7 @@ let package = Package(
                 "VKSdkManagerBinary",
                 .product(name: "VKID", package: "vkid-ios-sdk"),
             ],
-            path: "Sources/GoatPluginVK",
-            sources: ["Module.swift"]
+            path: "Sources/GoatPluginVK"
         ),
 
         .binaryTarget(
