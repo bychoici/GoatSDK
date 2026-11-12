@@ -1,9 +1,9 @@
 {
-  "packageReleaseTag": "5.10.18",
+  "packageReleaseTag": "5.10.19",
   "modules": {
     "GoatSDKCore": {
-      "podspecVersion": "5.10.18",
-      "artifactoryZip": "sdk-ios-5.10.18.zip",
+      "podspecVersion": "5.10.19",
+      "artifactoryZip": "sdk-ios-5.10.19.zip",
       "localEquivalent": "../GoatSDK.zip"
     },
     "GoatPluginApplovin": {
