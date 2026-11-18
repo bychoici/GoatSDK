@@ -7,7 +7,7 @@
       "localEquivalent": "../GoatSDK.zip"
     },
     "GoatPluginApplovin": {
-      "podspecVersion": "2.10.0"
+      "podspecVersion": "2.10.1"
     },
     "GoatPluginAppsflyer": {
       "podspecVersion": "1.12.0"
@@ -29,7 +29,8 @@
     }
   },
   "notes": {
-    "GoatPluginApplovinYandexAdapter": "Internal Yandex adapter ref 8.6.0.0; AppLovin SPM pin 8050001.0.0 — bump Package.swift when AppLovin publishes 8.6.0.0.",
+    "GoatPluginApplovinSPM": "GoatPluginApplovin 固定含 AppLovinSDK（与 MaxSdkManager 不可解耦）。各网络 = GoatPluginApplovinMediation*（须基于 Core）；全量 = GoatPluginApplovinMediationAll。Adapter/AppLovin 版本 pin 见 Package.swift。",
+    "GoatPluginApplovinYandexAdapter": "GOAT_LIB / max.zip: AppLovinMediationYandexAdapter 8.6.0.0 + YandexMobileAds 8.6.0；SPM pin 8060000.0.0（官方 git tag，与 GOAT_LIB 一致）。",
     "GoatPluginFirebaseSPM": "firebase-ios-sdk 13.1.0 + GoogleSignIn-iOS 10.1.0 (required for gtm-session-fetcher / app-check alignment)",
     "GoatPluginAppsflyerSPM": "AppsFlyerFramework 7.0.4",
     "GoatPluginTiktokSPM": "TikTokBusinessSDK 1.6.1 vendored xcframework in Artifacts/GoatPluginTiktok",
