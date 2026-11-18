@@ -10,6 +10,17 @@ let package = Package(
     products: [
         .library(name: "GoatSDKCore", targets: ["GoatSDKCore"]),
         .library(name: "GoatPluginApplovin", targets: ["GoatPluginApplovin"]),
+        .library(name: "GoatPluginApplovinMediationGoogle", targets: ["GoatPluginApplovinMediationGoogle"]),
+        .library(name: "GoatPluginApplovinMediationMeta", targets: ["GoatPluginApplovinMediationMeta"]),
+        .library(name: "GoatPluginApplovinMediationMintegral", targets: ["GoatPluginApplovinMediationMintegral"]),
+        .library(name: "GoatPluginApplovinMediationPangle", targets: ["GoatPluginApplovinMediationPangle"]),
+        .library(name: "GoatPluginApplovinMediationUnityAds", targets: ["GoatPluginApplovinMediationUnityAds"]),
+        .library(name: "GoatPluginApplovinMediationBidMachine", targets: ["GoatPluginApplovinMediationBidMachine"]),
+        .library(name: "GoatPluginApplovinMediationMoloco", targets: ["GoatPluginApplovinMediationMoloco"]),
+        .library(name: "GoatPluginApplovinMediationYandex", targets: ["GoatPluginApplovinMediationYandex"]),
+        .library(name: "GoatPluginApplovinMediationLiftoff", targets: ["GoatPluginApplovinMediationLiftoff"]),
+        .library(name: "GoatPluginApplovinMediationChartboost", targets: ["GoatPluginApplovinMediationChartboost"]),
+        .library(name: "GoatPluginApplovinMediationAll", targets: ["GoatPluginApplovinMediationAll"]),
         .library(name: "GoatPluginAppsflyer", targets: ["GoatPluginAppsflyer"]),
         .library(name: "GoatPluginFacebook", targets: ["GoatPluginFacebook"]),
         .library(name: "GoatPluginFirebase", targets: ["GoatPluginFirebase"]),
@@ -26,7 +37,7 @@ let package = Package(
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-UnityAds.git", exact: "4210000.0.0"),
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-BidMachine.git", exact: "308020000.0.0"),
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-Moloco.git", exact: "4110100.0.0"),
-        .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-Yandex.git", exact: "8050001.0.0"),
+        .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-Yandex.git", exact: "8060000.0.0"),
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-Liftoff.git", exact: "7070601.0.0"),
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-Chartboost.git", exact: "9130000.0.0"),
         .package(url: "https://github.com/AppsFlyerSDK/AppsFlyerFramework.git", exact: "7.0.4"),
@@ -183,18 +194,117 @@ let package = Package(
                 "GoatSDKCore",
                 "MaxSdkManagerBinary",
                 .product(name: "AppLovinSDK", package: "AppLovin-MAX-Swift-Package"),
-                .product(name: "AppLovinMediationGoogleAdapter", package: "AppLovin-MAX-Swift-Package-Google"),
-                .product(name: "AppLovinMediationFacebookAdapter", package: "AppLovin-MAX-Swift-Package-Meta"),
-                .product(name: "AppLovinMediationMintegralAdapter", package: "AppLovin-MAX-Swift-Package-Mintegral"),
-                .product(name: "AppLovinMediationByteDanceAdapter", package: "AppLovin-MAX-Swift-Package-Pangle"),
-                .product(name: "AppLovinMediationUnityAdsAdapter", package: "AppLovin-MAX-Swift-Package-UnityAds"),
-                .product(name: "AppLovinMediationBidMachineAdapter", package: "AppLovin-MAX-Swift-Package-BidMachine"),
-                .product(name: "AppLovinMediationMolocoAdapter", package: "AppLovin-MAX-Swift-Package-Moloco"),
-                .product(name: "AppLovinMediationYandexAdapter", package: "AppLovin-MAX-Swift-Package-Yandex"),
-                .product(name: "AppLovinMediationVungleAdapter", package: "AppLovin-MAX-Swift-Package-Liftoff"),
-                .product(name: "AppLovinMediationChartboostAdapter", package: "AppLovin-MAX-Swift-Package-Chartboost"),
             ],
             path: "Sources/GoatPluginApplovin"
+        ),
+
+        .target(
+            name: "GoatPluginApplovinMediationGoogle",
+            dependencies: [
+                "GoatPluginApplovin",
+                .product(name: "AppLovinSDK", package: "AppLovin-MAX-Swift-Package"),
+                .product(name: "AppLovinMediationGoogleAdapter", package: "AppLovin-MAX-Swift-Package-Google"),
+            ],
+            path: "Sources/GoatPluginApplovinMediationGoogle"
+        ),
+        .target(
+            name: "GoatPluginApplovinMediationMeta",
+            dependencies: [
+                "GoatPluginApplovin",
+                .product(name: "AppLovinSDK", package: "AppLovin-MAX-Swift-Package"),
+                .product(name: "AppLovinMediationFacebookAdapter", package: "AppLovin-MAX-Swift-Package-Meta"),
+            ],
+            path: "Sources/GoatPluginApplovinMediationMeta"
+        ),
+        .target(
+            name: "GoatPluginApplovinMediationMintegral",
+            dependencies: [
+                "GoatPluginApplovin",
+                .product(name: "AppLovinSDK", package: "AppLovin-MAX-Swift-Package"),
+                .product(name: "AppLovinMediationMintegralAdapter", package: "AppLovin-MAX-Swift-Package-Mintegral"),
+            ],
+            path: "Sources/GoatPluginApplovinMediationMintegral"
+        ),
+        .target(
+            name: "GoatPluginApplovinMediationPangle",
+            dependencies: [
+                "GoatPluginApplovin",
+                .product(name: "AppLovinSDK", package: "AppLovin-MAX-Swift-Package"),
+                .product(name: "AppLovinMediationByteDanceAdapter", package: "AppLovin-MAX-Swift-Package-Pangle"),
+            ],
+            path: "Sources/GoatPluginApplovinMediationPangle"
+        ),
+        .target(
+            name: "GoatPluginApplovinMediationUnityAds",
+            dependencies: [
+                "GoatPluginApplovin",
+                .product(name: "AppLovinSDK", package: "AppLovin-MAX-Swift-Package"),
+                .product(name: "AppLovinMediationUnityAdsAdapter", package: "AppLovin-MAX-Swift-Package-UnityAds"),
+            ],
+            path: "Sources/GoatPluginApplovinMediationUnityAds"
+        ),
+        .target(
+            name: "GoatPluginApplovinMediationBidMachine",
+            dependencies: [
+                "GoatPluginApplovin",
+                .product(name: "AppLovinSDK", package: "AppLovin-MAX-Swift-Package"),
+                .product(name: "AppLovinMediationBidMachineAdapter", package: "AppLovin-MAX-Swift-Package-BidMachine"),
+            ],
+            path: "Sources/GoatPluginApplovinMediationBidMachine"
+        ),
+        .target(
+            name: "GoatPluginApplovinMediationMoloco",
+            dependencies: [
+                "GoatPluginApplovin",
+                .product(name: "AppLovinSDK", package: "AppLovin-MAX-Swift-Package"),
+                .product(name: "AppLovinMediationMolocoAdapter", package: "AppLovin-MAX-Swift-Package-Moloco"),
+            ],
+            path: "Sources/GoatPluginApplovinMediationMoloco"
+        ),
+        .target(
+            name: "GoatPluginApplovinMediationYandex",
+            dependencies: [
+                "GoatPluginApplovin",
+                .product(name: "AppLovinSDK", package: "AppLovin-MAX-Swift-Package"),
+                .product(name: "AppLovinMediationYandexAdapter", package: "AppLovin-MAX-Swift-Package-Yandex"),
+            ],
+            path: "Sources/GoatPluginApplovinMediationYandex"
+        ),
+        .target(
+            name: "GoatPluginApplovinMediationLiftoff",
+            dependencies: [
+                "GoatPluginApplovin",
+                .product(name: "AppLovinSDK", package: "AppLovin-MAX-Swift-Package"),
+                .product(name: "AppLovinMediationVungleAdapter", package: "AppLovin-MAX-Swift-Package-Liftoff"),
+            ],
+            path: "Sources/GoatPluginApplovinMediationLiftoff"
+        ),
+        .target(
+            name: "GoatPluginApplovinMediationChartboost",
+            dependencies: [
+                "GoatPluginApplovin",
+                .product(name: "AppLovinSDK", package: "AppLovin-MAX-Swift-Package"),
+                .product(name: "AppLovinMediationChartboostAdapter", package: "AppLovin-MAX-Swift-Package-Chartboost"),
+            ],
+            path: "Sources/GoatPluginApplovinMediationChartboost"
+        ),
+        .target(
+            name: "GoatPluginApplovinMediationAll",
+            dependencies: [
+                "GoatPluginApplovin",
+                .product(name: "AppLovinSDK", package: "AppLovin-MAX-Swift-Package"),
+                "GoatPluginApplovinMediationGoogle",
+                "GoatPluginApplovinMediationMeta",
+                "GoatPluginApplovinMediationMintegral",
+                "GoatPluginApplovinMediationPangle",
+                "GoatPluginApplovinMediationUnityAds",
+                "GoatPluginApplovinMediationBidMachine",
+                "GoatPluginApplovinMediationMoloco",
+                "GoatPluginApplovinMediationYandex",
+                "GoatPluginApplovinMediationLiftoff",
+                "GoatPluginApplovinMediationChartboost",
+            ],
+            path: "Sources/GoatPluginApplovinMediationAll"
         ),
 
     ]
