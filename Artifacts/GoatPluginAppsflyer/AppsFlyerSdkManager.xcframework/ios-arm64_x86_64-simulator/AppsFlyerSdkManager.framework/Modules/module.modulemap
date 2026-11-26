@@ -1,0 +1,6 @@
+framework module AppsFlyerSdkManager {
+  umbrella header "AppsFlyerSdkManager.h"
+  export *
+
+  module * { export * }
+}
