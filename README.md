@@ -6,7 +6,7 @@
 必须添加：`GoatSDKCore`、
 按需添加：`GoatPluginAppsflyer`、`GoatPluginFacebook`、`GoatPluginFirebase`、`GoatPluginTiktok`、`GoatPluginVK`、`GoatPluginNaver`、`GoatPluginApplovin`。
 
-**AppLovin MAX**：必须先添加 `GoatPluginApplovin`（**默认捆绑** `MaxSdkManager` + **AppLovinSDK**，二者 **不可解耦**，勿单独链官方 `AppLovinSDK` 或仅链 Manager）。mediation 广告源按需再添加 `GoatPluginApplovinMediation*`；迁移期可用 `GoatPluginApplovinMediationAll`（同样依赖上述 Core，不可跳过）。
+**AppLovin MAX**：必须先添加 `GoatPluginApplovin`（**默认捆绑** `MaxSdkManager` + **AppLovinSDK** + **Google / Chartboost / Liftoff** adapter，Core 与 MAX 不可解耦）。其余 mediation（Meta、Mintegral、Pangle 等）按需添加 `GoatPluginApplovinMediation*`；迁移期可用 `GoatPluginApplovinMediationAll`（不含已默认捆绑的三家网络）。
 
 各模块构建版本与第三方 SPM 依赖说明见 [`Versions.json`](Versions.json)（`modules` 与 `notes`）。
 

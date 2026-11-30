@@ -194,17 +194,16 @@ let package = Package(
                 "GoatSDKCore",
                 "MaxSdkManagerBinary",
                 .product(name: "AppLovinSDK", package: "AppLovin-MAX-Swift-Package"),
+                .product(name: "AppLovinMediationGoogleAdapter", package: "AppLovin-MAX-Swift-Package-Google"),
+                .product(name: "AppLovinMediationChartboostAdapter", package: "AppLovin-MAX-Swift-Package-Chartboost"),
+                .product(name: "AppLovinMediationVungleAdapter", package: "AppLovin-MAX-Swift-Package-Liftoff"),
             ],
             path: "Sources/GoatPluginApplovin"
         ),
 
         .target(
             name: "GoatPluginApplovinMediationGoogle",
-            dependencies: [
-                "GoatPluginApplovin",
-                .product(name: "AppLovinSDK", package: "AppLovin-MAX-Swift-Package"),
-                .product(name: "AppLovinMediationGoogleAdapter", package: "AppLovin-MAX-Swift-Package-Google"),
-            ],
+            dependencies: ["GoatPluginApplovin"],
             path: "Sources/GoatPluginApplovinMediationGoogle"
         ),
         .target(
@@ -272,28 +271,18 @@ let package = Package(
         ),
         .target(
             name: "GoatPluginApplovinMediationLiftoff",
-            dependencies: [
-                "GoatPluginApplovin",
-                .product(name: "AppLovinSDK", package: "AppLovin-MAX-Swift-Package"),
-                .product(name: "AppLovinMediationVungleAdapter", package: "AppLovin-MAX-Swift-Package-Liftoff"),
-            ],
+            dependencies: ["GoatPluginApplovin"],
             path: "Sources/GoatPluginApplovinMediationLiftoff"
         ),
         .target(
             name: "GoatPluginApplovinMediationChartboost",
-            dependencies: [
-                "GoatPluginApplovin",
-                .product(name: "AppLovinSDK", package: "AppLovin-MAX-Swift-Package"),
-                .product(name: "AppLovinMediationChartboostAdapter", package: "AppLovin-MAX-Swift-Package-Chartboost"),
-            ],
+            dependencies: ["GoatPluginApplovin"],
             path: "Sources/GoatPluginApplovinMediationChartboost"
         ),
         .target(
             name: "GoatPluginApplovinMediationAll",
             dependencies: [
                 "GoatPluginApplovin",
-                .product(name: "AppLovinSDK", package: "AppLovin-MAX-Swift-Package"),
-                "GoatPluginApplovinMediationGoogle",
                 "GoatPluginApplovinMediationMeta",
                 "GoatPluginApplovinMediationMintegral",
                 "GoatPluginApplovinMediationPangle",
@@ -301,8 +290,6 @@ let package = Package(
                 "GoatPluginApplovinMediationBidMachine",
                 "GoatPluginApplovinMediationMoloco",
                 "GoatPluginApplovinMediationYandex",
-                "GoatPluginApplovinMediationLiftoff",
-                "GoatPluginApplovinMediationChartboost",
             ],
             path: "Sources/GoatPluginApplovinMediationAll"
         ),

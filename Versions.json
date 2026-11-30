@@ -1,9 +1,9 @@
 {
-  "packageReleaseTag": "5.12.4",
+  "packageReleaseTag": "5.12.5",
   "modules": {
     "GoatSDKCore": {
-      "podspecVersion": "5.12.4",
-      "artifactoryZip": "sdk-ios-5.12.4.zip",
+      "podspecVersion": "5.12.5",
+      "artifactoryZip": "sdk-ios-5.12.5.zip",
       "localEquivalent": "../GoatSDK.zip"
     },
     "GoatPluginApplovin": {
@@ -29,7 +29,7 @@
     }
   },
   "notes": {
-    "GoatPluginApplovinSPM": "GoatPluginApplovin 固定含 AppLovinSDK（与 MaxSdkManager 不可解耦）。各网络 = GoatPluginApplovinMediation*（须基于 Core）；全量 = GoatPluginApplovinMediationAll。Adapter/AppLovin 版本 pin 见 Package.swift。",
+    "GoatPluginApplovinSPM": "GoatPluginApplovin 固定含 AppLovinSDK + Google/Chartboost/Liftoff adapter（与 MaxSdkManager 不可解耦）。其余网络 = GoatPluginApplovinMediation*；可选全量 = GoatPluginApplovinMediationAll（仅额外网络）。版本 pin 见 Package.swift。",
     "GoatPluginApplovinYandexAdapter": "GOAT_LIB / max.zip: AppLovinMediationYandexAdapter 8.6.0.0 + YandexMobileAds 8.6.0；SPM pin 8060000.0.0（官方 git tag，与 GOAT_LIB 一致）。",
     "GoatPluginFirebaseSPM": "firebase-ios-sdk 13.1.0 + GoogleSignIn-iOS 10.1.0 (required for gtm-session-fetcher / app-check alignment)",
     "GoatPluginAppsflyerSPM": "AppsFlyerFramework 7.0.4",
