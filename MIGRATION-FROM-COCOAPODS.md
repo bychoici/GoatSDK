@@ -39,13 +39,13 @@
 ## 三、迁移前准备
 
 1. 记录当前 `Podfile` 里所有 `Goat*` 与第三方 pod 及版本。
-2. 确认 Mac 能访问 **GitLab**（内网/VPN）：
+2. 确认本机可访问公网 GitHub：
 
    ```bash
    git ls-remote https://github.com/bychoici/GoatSDK.git
    ```
 
-3. 公网 GitHub 无需 GitLab 账号；若 Xcode 解析慢，可检查网络或代理。
+3. 若 Xcode 解析慢，可检查网络或代理。
 4. 对齐目标版本：SPM 使用 **`Versions.json` → `packageReleaseTag`**（Core），插件能力以同文件 `modules.*.podspecVersion` / `notes` 为准。
 
 ---
@@ -164,7 +164,7 @@ Unity / 混合工程：同上，并确保 **Swift 5**、Modules 开启。
 
 ### 1. “Please make sure it is a package collection URL”
 
-进了 **Package Collection** 入口；应使用 **Add Package Dependencies**，填 **Git 仓库 URL**，并保证 GitLab 已登录/VPN。
+进了 **Package Collection** 入口；应使用 **Add Package Dependencies**，填 **Git 仓库 URL**（`https://github.com/bychoici/GoatSDK.git`）。
 
 ### 2. 大量 duplicate symbol
 
