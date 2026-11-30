@@ -10,9 +10,15 @@
 
 各模块构建版本与第三方 SPM 依赖说明见 [`Versions.json`](Versions.json)（`modules` 与 `notes`）。
 
+## 仓库地址（SPM）
+
+```text
+https://github.com/bychoici/GoatSDK.git
+```
+
 ## 集成步骤
 
-1. Xcode → **File → Add Package Dependencies…** → 本仓库 URL  
+1. Xcode → **File → Add Package Dependencies…** → 上列 URL  
 2. **Dependency Rule**：**Exact Version** = [`Versions.json`](Versions.json) 中的 `packageReleaseTag`（与 Core 二进制内 `GOAT_SDK_VERSION` 一致，见 `Versions.json`）  
 3. App Target → Frameworks → 勾选 `GoatSDKCore` 及需要的 `GoatPlugin*`  
 4. **Build Settings → Other Linker Flags**：`-ObjC`
