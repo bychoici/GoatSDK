@@ -1,0 +1,22 @@
+{
+  "plugin": "GoatPluginAppsflyer",
+  "managerProduct": "AppsFlyerSdkManager",
+  "vendorScanRoot": "example-ios-objc/GOAT_LIB/AppsFlyer",
+  "maxLayout": false,
+  "vendorStaging": "xcframework-directory",
+  "entries": [
+    {
+      "kind": "manager",
+      "basename": "AppsFlyerSdkManager",
+      "target": "AppsFlyerSdkManagerBinary",
+      "zip": "AppsFlyerSdkManager.xcframework.zip"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppsFlyerLib",
+      "target": "AppsFlyerLibVendorBinary",
+      "artifact": "AppsFlyerLib.xcframework",
+      "relativePath": "AppsFlyerLib.xcframework"
+    }
+  ]
+}

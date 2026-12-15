@@ -1,0 +1,29 @@
+{
+  "plugin": "GoatPluginNaver",
+  "managerProduct": "NaverSdkManager",
+  "vendorScanRoot": "example-ios-objc/GOAT_LIB/Naver",
+  "maxLayout": false,
+  "vendorStaging": "xcframework-directory",
+  "entries": [
+    {
+      "kind": "manager",
+      "basename": "NaverSdkManager",
+      "target": "NaverSdkManagerBinary",
+      "zip": "NaverSdkManager.xcframework.zip"
+    },
+    {
+      "kind": "vendor",
+      "basename": "NidCore",
+      "target": "NidCoreVendorBinary",
+      "artifact": "NidCore.xcframework",
+      "relativePath": "NidCore.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "NidThirdPartyLogin",
+      "target": "NidThirdPartyLoginVendorBinary",
+      "artifact": "NidThirdPartyLogin.xcframework",
+      "relativePath": "NidThirdPartyLogin.xcframework"
+    }
+  ]
+}

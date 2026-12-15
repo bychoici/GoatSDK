@@ -1,0 +1,1750 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.1.2 effective-5.10 (swiftlang-6.1.2.1.2 clang-1700.0.13.5)
+// swift-module-flags: -target x86_64-apple-ios12.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name BidMachine
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -interface-compiler-version 6.1.2
+import AVFoundation
+import AVKit
+import AdAttributionKit
+import AdSupport
+import AppTrackingTransparency
+@_exported import BidMachine
+import CoreGraphics
+import CoreImage
+import CoreLocation
+import CoreTelephony
+import CryptoKit
+import Dispatch
+import Foundation
+import OMSDK_Appodeal
+import SQLite3
+import StoreKit
+import Swift
+import UIKit.UIApplication
+import UIKit.UIImage
+import UIKit
+import UIKit.UIScreen
+import UIKit.UIView
+import WebKit.WKWebView
+import WebKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+import libxml2
+import os.log
+import os
+@objc public protocol BidMachineAdProtocol {
+  @objc var rendererConfiguration: BidMachine.BidMachineRendererConfiguration { get }
+  @objc var auctionInfo: any BidMachine.BidMachineAuctionResponseProtocol { get }
+  @objc var auctionRequest: BidMachine.BidMachineAuctionRequest { get }
+  @objc var controller: UIKit.UIViewController? { get set }
+  @objc var delegate: (any BidMachine.BidMachineAdDelegate)? { get set }
+  @objc var canShow: Swift.Bool { get }
+  @objc func loadAd()
+}
+@objc public protocol BidMachineAdDelegate {
+  @objc func didLoadAd(_ ad: any BidMachine.BidMachineAdProtocol)
+  @objc func didFailLoadAd(_ ad: any BidMachine.BidMachineAdProtocol, _ error: any Swift.Error)
+  @objc optional func didPresentAd(_ ad: any BidMachine.BidMachineAdProtocol)
+  @objc optional func didFailPresentAd(_ ad: any BidMachine.BidMachineAdProtocol, _ error: any Swift.Error)
+  @objc optional func didDismissAd(_ ad: any BidMachine.BidMachineAdProtocol)
+  @objc optional func willPresentScreen(_ ad: any BidMachine.BidMachineAdProtocol)
+  @objc optional func didDismissScreen(_ ad: any BidMachine.BidMachineAdProtocol)
+  @objc optional func didPresentPartialScreen(_ ad: any BidMachine.BidMachineAdProtocol)
+  @objc optional func didDismissPartialScreen(_ ad: any BidMachine.BidMachineAdProtocol)
+  @objc optional func didUserInteraction(_ ad: any BidMachine.BidMachineAdProtocol)
+  @objc optional func didExpired(_ ad: any BidMachine.BidMachineAdProtocol)
+  @objc optional func didTrackImpression(_ ad: any BidMachine.BidMachineAdProtocol)
+  @objc optional func didTrackInteraction(_ ad: any BidMachine.BidMachineAdProtocol)
+  @objc optional func didReceiveReward(_ ad: any BidMachine.BidMachineAdProtocol)
+}
+@objc public protocol BidMachineNativeAdRendering {
+  @objc var titleLabel: UIKit.UILabel? { get }
+  @objc var callToActionLabel: UIKit.UILabel? { get }
+  @objc var descriptionLabel: UIKit.UILabel? { get }
+  @objc var iconView: UIKit.UIImageView? { get }
+  @objc var mediaContainerView: UIKit.UIView? { get }
+  @objc var adChoiceView: UIKit.UIView? { get }
+}
+@objc public enum BidMachineNativeAdRenderingAssetType : Swift.Int, Swift.CaseIterable {
+  case titleLabel
+  case callToActionLabel
+  case descriptionLabel
+  case iconView
+  case mediaContainerView
+  case adChoiceView
+  public init?(rawValue: Swift.Int)
+  public typealias AllCases = [BidMachine.BidMachineNativeAdRenderingAssetType]
+  public typealias RawValue = Swift.Int
+  nonisolated public static var allCases: [BidMachine.BidMachineNativeAdRenderingAssetType] {
+    get
+  }
+  public var rawValue: Swift.Int {
+    get
+  }
+}
+@_hasMissingDesignatedInitializers @objc @_Concurrency.MainActor @preconcurrency final public class BidMachineBanner : UIKit.UIView, BidMachine.BidMachineAdProtocol {
+  @objc @_Concurrency.MainActor @preconcurrency final public let adSize: BidMachine.BidMachineBannerSize
+  @_Concurrency.MainActor @preconcurrency @objc weak final public var delegate: (any BidMachine.BidMachineAdDelegate)?
+  @_Concurrency.MainActor @preconcurrency @objc final public var rendererConfiguration: BidMachine.BidMachineRendererConfiguration {
+    @objc get
+  }
+  @_Concurrency.MainActor @preconcurrency @objc final public var auctionRequest: BidMachine.BidMachineAuctionRequest {
+    @objc get
+  }
+  @_Concurrency.MainActor @preconcurrency @objc final public var canShow: Swift.Bool {
+    @objc get
+  }
+  @_Concurrency.MainActor @preconcurrency @objc final public var auctionInfo: any BidMachine.BidMachineAuctionResponseProtocol {
+    @objc get
+  }
+  @_Concurrency.MainActor @preconcurrency @objc weak final public var controller: UIKit.UIViewController? {
+    @objc get
+    @objc set
+  }
+  @objc deinit
+  @_Concurrency.MainActor @preconcurrency @objc override final public func didMoveToSuperview()
+  @_Concurrency.MainActor @preconcurrency @objc final public func loadAd()
+}
+@_hasMissingDesignatedInitializers @objc public class BidMachineBannerSize : ObjectiveC.NSObject {
+  @objc final public let width: Swift.UInt32
+  @objc final public let height: Swift.UInt32
+  @objc final public let cgSize: CoreFoundation.CGSize
+  @objc override dynamic public var hash: Swift.Int {
+    @objc get
+  }
+  @objc override dynamic public func isEqual(_ object: Any?) -> Swift.Bool
+  @objc deinit
+}
+extension BidMachine.BidMachineBannerSize {
+  @objc public static var banner: BidMachine.BidMachineBannerSize {
+    @objc get
+  }
+  @objc public static var leaderboard: BidMachine.BidMachineBannerSize {
+    @objc get
+  }
+  @objc public static var mrec: BidMachine.BidMachineBannerSize {
+    @objc get
+  }
+  @objc public static func adaptive(width: Swift.UInt32, maxHeight: Swift.UInt32 = 0) -> BidMachine.BidMachineBannerSize
+}
+extension BidMachine.BidMachineBannerSize {
+  @objc public static func getMaxAdaptiveHeight(width: Swift.UInt32) -> Swift.UInt32
+}
+extension BidMachine.BidMachineBannerSize {
+  @objc override dynamic public var description: Swift.String {
+    @objc get
+  }
+}
+@_hasMissingDesignatedInitializers @objc final public class BidMachineInterstitial : ObjectiveC.NSObject, BidMachine.BidMachineAdProtocol {
+  @objc weak final public var delegate: (any BidMachine.BidMachineAdDelegate)?
+  @objc final public var rendererConfiguration: BidMachine.BidMachineRendererConfiguration {
+    @objc get
+  }
+  @objc final public var auctionRequest: BidMachine.BidMachineAuctionRequest {
+    @objc get
+  }
+  @objc final public var canShow: Swift.Bool {
+    @objc get
+  }
+  @objc final public var auctionInfo: any BidMachine.BidMachineAuctionResponseProtocol {
+    @objc get
+  }
+  @objc weak final public var controller: UIKit.UIViewController? {
+    @objc get
+    @objc set
+  }
+  @objc deinit
+  @objc final public func loadAd()
+  @objc final public func presentAd()
+}
+@_hasMissingDesignatedInitializers @objc final public class BidMachineNative : ObjectiveC.NSObject, BidMachine.BidMachineAdProtocol {
+  @objc weak final public var delegate: (any BidMachine.BidMachineAdDelegate)?
+  @objc final public var rendererConfiguration: BidMachine.BidMachineRendererConfiguration {
+    @objc get
+  }
+  @objc final public var auctionRequest: BidMachine.BidMachineAuctionRequest {
+    @objc get
+  }
+  @objc final public var canShow: Swift.Bool {
+    @objc get
+  }
+  @objc final public var auctionInfo: any BidMachine.BidMachineAuctionResponseProtocol {
+    @objc get
+  }
+  @objc weak final public var controller: UIKit.UIViewController? {
+    @objc get
+    @objc set
+  }
+  @objc deinit
+  @objc final public func loadAd()
+  @objc final public func presentAd(_ container: UIKit.UIView, _ renderingAd: any BidMachine.BidMachineNativeAdRendering) throws
+  @objc final public func registerDefaultAssetsForInteraction()
+  @objc final public func registerAssetsForInteraction(_ assets: [BidMachine.BidMachineNativeAdRenderingAssetType.RawValue])
+  @objc final public var title: Swift.String? {
+    @objc get
+  }
+  @objc final public var body: Swift.String? {
+    @objc get
+  }
+  @objc final public var cta: Swift.String? {
+    @objc get
+  }
+  @objc final public var icon: Swift.String? {
+    @objc get
+  }
+  @objc final public var main: Swift.String? {
+    @objc get
+  }
+  @objc final public var isVideo: Swift.Bool {
+    @objc get
+  }
+  @objc final public func unregisterView()
+  @available(*, deprecated, message: "This method is deprecated")
+  @objc final public func trackContainerAdded()
+  @available(*, deprecated, message: "This method is deprecated")
+  @objc final public func trackImpression()
+  @available(*, deprecated, message: "This method is deprecated")
+  @objc final public func trackClick()
+}
+@_hasMissingDesignatedInitializers @objc final public class BidMachineRewarded : ObjectiveC.NSObject, BidMachine.BidMachineAdProtocol {
+  @objc weak final public var delegate: (any BidMachine.BidMachineAdDelegate)?
+  @objc final public var rendererConfiguration: BidMachine.BidMachineRendererConfiguration {
+    @objc get
+  }
+  @objc final public var auctionRequest: BidMachine.BidMachineAuctionRequest {
+    @objc get
+  }
+  @objc final public var canShow: Swift.Bool {
+    @objc get
+  }
+  @objc final public var auctionInfo: any BidMachine.BidMachineAuctionResponseProtocol {
+    @objc get
+  }
+  @objc weak final public var controller: UIKit.UIViewController? {
+    @objc get
+    @objc set
+  }
+  @objc deinit
+  @objc final public func loadAd()
+  @objc final public func presentAd()
+}
+public struct ApiDefines {
+  public static let version: Swift.String
+  public static let sdkName: Swift.String
+}
+public typealias BidMachineAuctionRequestBuilderBlock = (any BidMachine.BidMachineAuctionRequestBuilderProtocol) -> Swift.Void
+@objc public protocol BidMachineAuctionRequestBuilderProtocol {
+  @objc @discardableResult
+  func withPayload(_ payload: Swift.String) -> Self
+  @objc @discardableResult
+  func withUnitConfigurations(_ configurations: [BidMachine.BidMachineBiddingUnitConfiguration]) -> Self
+  @objc @discardableResult
+  func appendPriceFloor(_ price: Swift.Double, _ name: Swift.String) -> Self
+}
+@_hasMissingDesignatedInitializers @objc final public class BidMachineAuctionRequest : ObjectiveC.NSObject {
+  final public var payload: Swift.String? {
+    get
+  }
+  final public var priceFloors: [any BidMachine.BidMachinePriceFloorProtocol] {
+    get
+  }
+  final public var unitsConfigurations: [BidMachine.BidMachineBiddingUnitConfiguration] {
+    get
+  }
+  final public let placement: BidMachine.BidMachinePlacement
+  @objc deinit
+}
+@objc public protocol BidMachineAuctionResponseProtocol {
+  @objc var bidId: Swift.String { get }
+  @objc var creativeId: Swift.String? { get }
+  @objc var dealId: Swift.String? { get }
+  @objc var cId: Swift.String? { get }
+  @objc var demandSource: Swift.String { get }
+  @objc var price: Swift.Double { get }
+  @objc var customParams: [Swift.String : Any] { get }
+  @objc var customExtras: [Swift.String : Any] { get }
+}
+@objc public protocol BidMachinePriceFloorProtocol {
+  @objc var price: Swift.Double { get }
+  @objc var name: Swift.String { get }
+}
+@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc final public class BidMachineRendererConfiguration : ObjectiveC.NSObject {
+  @objc final public var extras: [Swift.String : Any]
+  @objc deinit
+}
+public typealias BidMachineBiddingAdapterBlock = (Swift.Result<any BidMachine.BidMachineBiddingAdapter, BidMachine.BidMachineError>) -> Swift.Void
+public typealias BidMachineBiddingInfoBlock = (Swift.Result<BidMachine.BidMachineExtras, BidMachine.BidMachineError>) -> Swift.Void
+public typealias BidMachineBiddingInitBlock = (Swift.Result<Swift.Void, BidMachine.BidMachineError>) -> Swift.Void
+public protocol BidMachineBiddingNetwork : AnyObject {
+  var adapterName: Swift.String { get }
+  var adapterVersion: Swift.String { get }
+  var networkVersion: Swift.String { get }
+  init()
+  func adapterProvider(unit: BidMachine.BidMachineModel.BiddingUnitConfiguration) throws -> any BidMachine.BidMachineBiddingAdapterProvider
+  func initialize(network: BidMachine.BidMachineModel.BiddingNetworkConfiguration, environment: BidMachine.BidMachineModel.Context, completion: @escaping BidMachine.BidMachineBiddingInitBlock)
+}
+public protocol BidMachineBiddingAdapter {
+  var coordinator: BidMachine.BidMachineAdapterCoordinator { get }
+  func load()
+  func present(with configuration: BidMachine.BidMachineModel.RendererConfiguration)
+  func invalidate()
+}
+public protocol BidMachineBiddingAdapterProvider {
+  func biddingInfo(environment: BidMachine.BidMachineModel.Context, completion: @escaping BidMachine.BidMachineBiddingInfoBlock)
+  func adapter(coordinator: BidMachine.BidMachineAdapterCoordinator, completion: @escaping BidMachine.BidMachineBiddingAdapterBlock)
+  func notifyMediationWin(price: Swift.Double)
+  func notifyMediationLoss(price: Swift.Double, network: Swift.String)
+}
+@_hasMissingDesignatedInitializers final public class BidMachineAdapterCoordinator {
+  @BidMachine.BidMachineObservable @_projectedValueProperty($metadata) final public var metadata: BidMachine.BidMachineExtras {
+    get
+    set
+    _modify
+  }
+  final public var $metadata: BidMachine.BidMachineObservable<BidMachine.BidMachineExtras> {
+    get
+  }
+  final public let creative: BidMachine.BidMachineModel.AuctionCreative
+  final public let eventBus: BidMachine.BidMachineEventBus
+  final public let resource: BidMachine.BidMachineAdapterCoordinator.Resources
+  @objc deinit
+}
+extension BidMachine.BidMachineAdapterCoordinator {
+  @_hasMissingDesignatedInitializers final public class Resources {
+    final public let native: BidMachine.BidMachineAdapterCoordinator.Native
+    weak final public var container: UIKit.UIView?
+    weak final public var controller: UIKit.UIViewController?
+    @objc deinit
+  }
+  @_hasMissingDesignatedInitializers final public class Native {
+    final public let title: BidMachine.BidMachineAdapterCoordinator.NativeAsset<Swift.String, UIKit.UILabel>
+    final public let description: BidMachine.BidMachineAdapterCoordinator.NativeAsset<Swift.String, UIKit.UILabel>
+    final public let callToAction: BidMachine.BidMachineAdapterCoordinator.NativeAsset<Swift.String, UIKit.UILabel>
+    final public let icon: BidMachine.BidMachineAdapterCoordinator.NativeAsset<Swift.String, UIKit.UIImageView>
+    final public let image: BidMachine.BidMachineAdapterCoordinator.NativeAsset<Swift.String, UIKit.UIView>
+    final public let adChoice: BidMachine.BidMachineAdapterCoordinator.NativeAsset<Swift.String, UIKit.UIView>
+    final public let video: BidMachine.BidMachineAdapterCoordinator.NativeAsset<Swift.Bool, UIKit.UIView>
+    @objc deinit
+  }
+  @_hasMissingDesignatedInitializers final public class NativeAsset<TValue, TContainer> where TContainer : UIKit.UIView {
+    final public var value: TValue? {
+      get
+    }
+    weak final public var container: TContainer? {
+      get
+    }
+    final public var isUserInteractionEnabled: Swift.Bool {
+      get
+    }
+    final public func updateValue(_ value: TValue?)
+    @objc deinit
+  }
+}
+@objc final public class BidMachineBiddingNetworkConfiguraton : ObjectiveC.NSObject {
+  @objc final public let name: Swift.String
+  @objc final public let params: [Swift.String : Any]?
+  @objc final public let extras: [Swift.String : Any]?
+  @objc(initWithName:params:extras:) public init(_ name: Swift.String, _ params: [Swift.String : Any]?, _ extras: [Swift.String : Any]?)
+  @objc deinit
+}
+@objc final public class BidMachineBiddingUnitConfiguration : ObjectiveC.NSObject {
+  @objc final public let name: Swift.String
+  @objc final public let format: BidMachine.PlacementFormat
+  @objc final public let params: [Swift.String : Any]?
+  @objc final public let extras: [Swift.String : Any]?
+  @objc(initWithName:format:params:extras:) public init(_ name: Swift.String, _ format: BidMachine.PlacementFormat, _ params: [Swift.String : Any]? = nil, _ extras: [Swift.String : Any]? = nil)
+  @objc deinit
+}
+public struct BidMachineEvent {
+}
+extension BidMachine.BidMachineEvent {
+  public static func didLoaded(payload: (any Swift.Decodable & Swift.Encodable)? = nil, error: BidMachine.BidMachineError? = nil) -> BidMachine.BidMachineEvent
+  public static func didPresent(payload: (any Swift.Decodable & Swift.Encodable)? = nil, error: BidMachine.BidMachineError? = nil) -> BidMachine.BidMachineEvent
+  public static func didClick(payload: (any Swift.Decodable & Swift.Encodable)? = nil, error: BidMachine.BidMachineError? = nil) -> BidMachine.BidMachineEvent
+  public static func didEngagedClick(payload: (any Swift.Decodable & Swift.Encodable)? = nil) -> BidMachine.BidMachineEvent
+  public static func didImpression(payload: (any Swift.Decodable & Swift.Encodable)? = nil, error: BidMachine.BidMachineError? = nil) -> BidMachine.BidMachineEvent
+  public static func didDismiss(payload: (any Swift.Decodable & Swift.Encodable)? = nil, error: BidMachine.BidMachineError? = nil) -> BidMachine.BidMachineEvent
+  public static func willDismiss(payload: (any Swift.Decodable & Swift.Encodable)? = nil, error: BidMachine.BidMachineError? = nil) -> BidMachine.BidMachineEvent
+  public static func willPresentScreen(payload: (any Swift.Decodable & Swift.Encodable)? = nil, error: BidMachine.BidMachineError? = nil) -> BidMachine.BidMachineEvent
+  public static func didDismissScreen(payload: (any Swift.Decodable & Swift.Encodable)? = nil, error: BidMachine.BidMachineError? = nil) -> BidMachine.BidMachineEvent
+  public static func didExpire(payload: (any Swift.Decodable & Swift.Encodable)? = nil, error: BidMachine.BidMachineError? = nil) -> BidMachine.BidMachineEvent
+  public static func didReward(payload: (any Swift.Decodable & Swift.Encodable)? = nil, error: BidMachine.BidMachineError? = nil) -> BidMachine.BidMachineEvent
+}
+@_hasMissingDesignatedInitializers final public class BidMachineEventBus {
+  final public func publish(_ event: BidMachine.BidMachineEvent)
+  @objc deinit
+}
+@_hasMissingDesignatedInitializers @objc(BidMachineAdFormat) final public class AdFormat : ObjectiveC.NSObject {
+  @objc override final public var hash: Swift.Int {
+    @objc get
+  }
+  @objc override final public func isEqual(_ object: Any?) -> Swift.Bool
+  @objc deinit
+}
+extension BidMachine.AdFormat {
+  @objc public static var unknown: BidMachine.AdFormat {
+    @objc get
+  }
+  @objc public static var banner320x50: BidMachine.AdFormat {
+    @objc get
+  }
+  @objc public static var banner728x90: BidMachine.AdFormat {
+    @objc get
+  }
+  @objc public static var banner300x250: BidMachine.AdFormat {
+    @objc get
+  }
+  @objc public static func bannerAdaptive(width: Swift.UInt32, maxHeight: Swift.UInt32 = 0) -> BidMachine.AdFormat
+  @objc public static var interstitial: BidMachine.AdFormat {
+    @objc get
+  }
+  @objc public static var interstitialStatic: BidMachine.AdFormat {
+    @objc get
+  }
+  @objc public static var interstitialVideo: BidMachine.AdFormat {
+    @objc get
+  }
+  @objc public static var rewarded: BidMachine.AdFormat {
+    @objc get
+  }
+  @objc public static var rewardedStatic: BidMachine.AdFormat {
+    @objc get
+  }
+  @objc public static var rewardedVideo: BidMachine.AdFormat {
+    @objc get
+  }
+  @objc public static var native: BidMachine.AdFormat {
+    @objc get
+  }
+  @objc public static var nativeIcon: BidMachine.AdFormat {
+    @objc get
+  }
+  @objc public static var nativeImage: BidMachine.AdFormat {
+    @objc get
+  }
+  @objc public static var nativeVideo: BidMachine.AdFormat {
+    @objc get
+  }
+  @objc public static var nativeIconAndVideo: BidMachine.AdFormat {
+    @objc get
+  }
+  @objc public static var nativeIconAndImage: BidMachine.AdFormat {
+    @objc get
+  }
+  @objc public static var nativeImageAndVideo: BidMachine.AdFormat {
+    @objc get
+  }
+}
+public typealias BidMachinePlacementBuilderBlock = (any BidMachine.BidMachinePlacementBuilderProtocol) -> Swift.Void
+@objc public protocol BidMachinePlacementBuilderProtocol {
+  @objc @discardableResult
+  func withPlacementId(_ placementId: Swift.String) -> Self
+  @objc @discardableResult
+  func withCustomParameters(_ params: [Swift.String : Any]) -> Self
+}
+@_hasMissingDesignatedInitializers @objc final public class BidMachinePlacement : ObjectiveC.NSObject {
+  @available(*, deprecated, message: "Deprecated since 3.5.0. Will be removed in future releases.")
+  @objc final public var format: BidMachine.PlacementFormat {
+    get
+  }
+  @objc final public var adFormat: BidMachine.AdFormat {
+    get
+  }
+  @objc final public var placementId: Swift.String? {
+    get
+  }
+  @objc final public var customParameters: [Swift.String : Any] {
+    get
+  }
+  final public let type: BidMachine.PlacementType
+  @objc deinit
+}
+extension BidMachine.PlacementType {
+  public var adFormat: BidMachine.AdFormat {
+    get
+  }
+}
+public protocol PlacementTraits {
+  var isVideo: Swift.Bool { get }
+  var isStatic: Swift.Bool { get }
+  var isInterstitial: Swift.Bool { get }
+  var isBanner: Swift.Bool { get }
+  var isRewarded: Swift.Bool { get }
+  var isNative: Swift.Bool { get }
+  var isFullScreen: Swift.Bool { get }
+  var size: CoreFoundation.CGSize { get }
+}
+public enum PlacementType : Swift.Hashable {
+  case banner(_: BidMachine.BidMachineBannerSize)
+  case native(_: Swift.Bool, _: Swift.Bool, _: Swift.Bool)
+  case rewarded(_: Swift.Bool, _: Swift.Bool)
+  case interstitial(_: Swift.Bool, _: Swift.Bool)
+  public static func == (lhs: BidMachine.PlacementType, rhs: BidMachine.PlacementType) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+extension BidMachine.PlacementType {
+  public var name: Swift.String {
+    get
+  }
+}
+extension BidMachine.PlacementType : BidMachine.PlacementTraits {
+  public var isVideo: Swift.Bool {
+    get
+  }
+  public var isStatic: Swift.Bool {
+    get
+  }
+  public var isInterstitial: Swift.Bool {
+    get
+  }
+  public var isBanner: Swift.Bool {
+    get
+  }
+  public var isRewarded: Swift.Bool {
+    get
+  }
+  public var isNative: Swift.Bool {
+    get
+  }
+  public var size: CoreFoundation.CGSize {
+    get
+  }
+  public var isFullScreen: Swift.Bool {
+    get
+  }
+}
+@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc final public class BidMachineSdk : ObjectiveC.NSObject {
+  @objc public static let shared: BidMachine.BidMachineSdk
+  @objc public static let sdkVersion: Swift.String
+  @objc public static let sdkName: Swift.String
+  @objc deinit
+}
+@objc extension BidMachine.BidMachineSdk {
+  @objc final public func initializeSdk(_ sourceId: Swift.String)
+  @objc @available(*, deprecated, message: "Use `token(placement:completion:)` instead.")
+  final public func token(with format: BidMachine.PlacementFormat, completion: @escaping (Swift.String?) -> Swift.Void)
+  @objc final public func token(placement: BidMachine.BidMachinePlacement, completion: @escaping (Swift.String?) -> Swift.Void)
+}
+@objc extension BidMachine.BidMachineSdk {
+  @objc final public func extrasValue(by key: Swift.String) -> Any?
+}
+extension BidMachine.BidMachineSdk {
+  final public func installFeature(_ name: Swift.String, _ value: Any?)
+}
+extension BidMachine.BidMachineSdk : BidMachine.BidMachineInfoProtocol {
+  @objc final public var isInitialized: Swift.Bool {
+    @objc get
+  }
+  @objc final public var publisherInfo: any BidMachine.BidMachinePublisherInfoProtocol {
+    @objc get
+  }
+  @objc final public var targetingInfo: any BidMachine.BidMachineTargetingInfoProtocol {
+    @objc get
+  }
+  @objc final public var regulationInfo: any BidMachine.BidMachineRegulationInfoProtocol {
+    @objc get
+  }
+  @objc final public var biddingInfo: any BidMachine.BidMachineBiddingInfoProtocol {
+    @objc get
+  }
+  @objc final public func populate(_ builderBlock: (any BidMachine.BidMachineInfoBuilderProtocol) -> Swift.Void)
+  @discardableResult
+  @objc final public func withTestMode(_ test: Swift.Bool) -> Self
+  @discardableResult
+  @objc final public func withLoggingMode(_ logging: Swift.Bool) -> Self
+  @discardableResult
+  @objc final public func withBidLoggingMode(_ logging: Swift.Bool) -> Self
+  @discardableResult
+  @objc final public func withEventLoggingMode(_ logging: Swift.Bool) -> Self
+  @discardableResult
+  @objc final public func withSanitizerLoggingMode(_ logging: Swift.Bool) -> Self
+  @discardableResult
+  @objc final public func withSSP(_ ssp: Swift.String) -> Self
+  @discardableResult
+  @objc final public func withAdaptersTestMode(_ test: Swift.Bool) -> Self
+  @discardableResult
+  @objc final public func withAdaptersLoggingMode(_ logging: Swift.Bool) -> Self
+  @discardableResult
+  @objc final public func withCOPPA(_ coppa: Swift.Bool) -> Self
+  @discardableResult
+  @objc final public func withGDPRZone(_ gdpr: Swift.Bool) -> Self
+  @discardableResult
+  @objc final public func withGDPRConsent(_ consent: Swift.Bool) -> Self
+  @discardableResult
+  @objc final public func withNonPersonalized(_ nonPersonalized: Swift.Bool) -> Self
+  @discardableResult
+  @objc final public func withUSPrivacyString(_ privacy: Swift.String) -> Self
+  @discardableResult
+  @objc final public func withGPP(_ gpp: Swift.String, _ sid: [Swift.UInt32]) -> Self
+  @discardableResult
+  @objc final public func withPubId(_ id: Swift.String) -> Self
+  @discardableResult
+  @objc final public func withPubName(_ name: Swift.String) -> Self
+  @discardableResult
+  @objc final public func withPubDomain(_ domain: Swift.String) -> Self
+  @discardableResult
+  @objc final public func withPubCategories(_ cat: [Swift.String]) -> Self
+  @discardableResult
+  @objc final public func withUserId(_ id: Swift.String) -> Self
+  @discardableResult
+  @objc final public func withUserGender(_ gender: BidMachine.UserGender) -> Self
+  @discardableResult
+  @objc final public func withUserYOB(_ yob: Swift.UInt32) -> Self
+  @discardableResult
+  @objc final public func withCountry(_ country: Swift.String) -> Self
+  @discardableResult
+  @objc final public func withCity(_ city: Swift.String) -> Self
+  @discardableResult
+  @objc final public func withZip(_ zip: Swift.String) -> Self
+  @discardableResult
+  @objc final public func withLocation(_ loc: CoreLocation.CLLocation) -> Self
+  @discardableResult
+  @objc final public func withKeywords(_ keywords: Swift.String) -> Self
+  @discardableResult
+  @objc final public func withBlockedApps(_ bapp: [Swift.String]) -> Self
+  @discardableResult
+  @objc final public func withBlockedCategories(_ bcat: [Swift.String]) -> Self
+  @discardableResult
+  @objc final public func withBlockedAdvertisers(_ badv: [Swift.String]) -> Self
+  @discardableResult
+  @objc final public func withStoreURL(_ url: Swift.String) -> Self
+  @discardableResult
+  @objc final public func withStoreId(_ id: Swift.String) -> Self
+  @discardableResult
+  @objc final public func withStoreCategory(_ cat: Swift.String) -> Self
+  @discardableResult
+  @objc final public func withStoreSubCategories(_ subcat: [Swift.String]) -> Self
+  @discardableResult
+  @objc final public func withPaid(_ paid: Swift.Bool) -> Self
+  @discardableResult
+  @objc final public func withFrameworkName(_ name: BidMachine.FrameworkName) -> Self
+  @discardableResult
+  @objc final public func appendExternalId(_ sourceId: Swift.String, _ sourceValue: Swift.String) -> Self
+}
+@objc extension BidMachine.BidMachineSdk {
+  @objc(notifyMediationWin:) final public func notifyMediationWin(_ ad: any BidMachine.BidMachineAdProtocol)
+  @objc(notifyMediationLoss:ecpm:ad:) final public func notifyMediationLoss(_ winner: Swift.String, _ ecpm: Swift.Double, _ ad: any BidMachine.BidMachineAdProtocol)
+}
+@objc extension BidMachine.BidMachineSdk {
+  @nonobjc final public func ad<U>(adType: U.Type, request: BidMachine.BidMachineAuctionRequest? = nil, completion: @escaping (U?, (any Swift.Error)?) -> Swift.Void) where U : BidMachine.BidMachineAdProtocol
+  @objc final public func ad(request: BidMachine.BidMachineAuctionRequest?, completion: @escaping ((any BidMachine.BidMachineAdProtocol)?, (any Swift.Error)?) -> Swift.Void)
+  @objc final public func interstitial(request: BidMachine.BidMachineAuctionRequest? = nil, completion: @escaping (BidMachine.BidMachineInterstitial?, (any Swift.Error)?) -> Swift.Void)
+  @objc final public func rewarded(request: BidMachine.BidMachineAuctionRequest? = nil, completion: @escaping (BidMachine.BidMachineRewarded?, (any Swift.Error)?) -> Swift.Void)
+  @objc final public func banner(request: BidMachine.BidMachineAuctionRequest? = nil, completion: @escaping (BidMachine.BidMachineBanner?, (any Swift.Error)?) -> Swift.Void)
+  @objc final public func native(request: BidMachine.BidMachineAuctionRequest? = nil, completion: @escaping (BidMachine.BidMachineNative?, (any Swift.Error)?) -> Swift.Void)
+}
+@objc extension BidMachine.BidMachineSdk {
+  @objc final public func registerNetworks(_ configurations: [BidMachine.BidMachineBiddingNetworkConfiguraton])
+}
+@objc(BidMachineUserGender) public enum UserGender : Swift.Int {
+  case unknown = 0
+  case male = 1
+  case female = 2
+  public init?(rawValue: Swift.Int)
+  public typealias RawValue = Swift.Int
+  public var rawValue: Swift.Int {
+    get
+  }
+}
+@objc(BidMachineFrameworkName) public enum FrameworkName : Swift.Int {
+  case unknown = 0
+  case native = 1
+  case unity = 2
+  public init?(rawValue: Swift.Int)
+  public typealias RawValue = Swift.Int
+  public var rawValue: Swift.Int {
+    get
+  }
+}
+@objc public protocol BidMachineInfoProtocol {
+  @objc var isInitialized: Swift.Bool { get }
+  @objc @available(*, deprecated)
+  var publisherInfo: any BidMachine.BidMachinePublisherInfoProtocol { get }
+  @objc @available(*, deprecated)
+  var targetingInfo: any BidMachine.BidMachineTargetingInfoProtocol { get }
+  @objc @available(*, deprecated)
+  var regulationInfo: any BidMachine.BidMachineRegulationInfoProtocol { get }
+  @objc @available(*, deprecated)
+  var biddingInfo: any BidMachine.BidMachineBiddingInfoProtocol { get }
+  @objc @available(*, deprecated)
+  func populate(_ builderBlock: (any BidMachine.BidMachineInfoBuilderProtocol) -> Swift.Void)
+  @objc @discardableResult
+  func withTestMode(_ test: Swift.Bool) -> Self
+  @objc @discardableResult
+  func withLoggingMode(_ logging: Swift.Bool) -> Self
+  @objc @discardableResult
+  func withBidLoggingMode(_ logging: Swift.Bool) -> Self
+  @objc @discardableResult
+  func withEventLoggingMode(_ logging: Swift.Bool) -> Self
+  @objc @discardableResult
+  func withSanitizerLoggingMode(_ logging: Swift.Bool) -> Self
+  @objc @discardableResult
+  func withAdaptersTestMode(_ test: Swift.Bool) -> Self
+  @objc @discardableResult
+  func withAdaptersLoggingMode(_ logging: Swift.Bool) -> Self
+  @objc @discardableResult
+  func withSSP(_ ssp: Swift.String) -> Self
+  @objc @discardableResult
+  func withCOPPA(_ coppa: Swift.Bool) -> Self
+  @objc @discardableResult
+  func withGDPRZone(_ gdpr: Swift.Bool) -> Self
+  @objc @discardableResult
+  func withGDPRConsent(_ consent: Swift.Bool) -> Self
+  @objc @discardableResult
+  func withUSPrivacyString(_ privacy: Swift.String) -> Self
+  @objc @discardableResult
+  func withGPP(_ gpp: Swift.String, _ sid: [Swift.UInt32]) -> Self
+  @objc @discardableResult
+  func withNonPersonalized(_ nonPersonalized: Swift.Bool) -> Self
+  @objc @discardableResult
+  func withPubId(_ id: Swift.String) -> Self
+  @objc @discardableResult
+  func withPubName(_ name: Swift.String) -> Self
+  @objc @discardableResult
+  func withPubDomain(_ domain: Swift.String) -> Self
+  @objc @discardableResult
+  func withPubCategories(_ cat: [Swift.String]) -> Self
+  @objc @discardableResult
+  func withUserId(_ id: Swift.String) -> Self
+  @objc @discardableResult
+  func withUserGender(_ gender: BidMachine.UserGender) -> Self
+  @objc @discardableResult
+  func withUserYOB(_ yob: Swift.UInt32) -> Self
+  @objc @discardableResult
+  func withCountry(_ country: Swift.String) -> Self
+  @objc @discardableResult
+  func withCity(_ city: Swift.String) -> Self
+  @objc @discardableResult
+  func withZip(_ zip: Swift.String) -> Self
+  @objc @discardableResult
+  func withLocation(_ loc: CoreLocation.CLLocation) -> Self
+  @objc @discardableResult
+  func withKeywords(_ keywords: Swift.String) -> Self
+  @objc @discardableResult
+  func withBlockedApps(_ bapp: [Swift.String]) -> Self
+  @objc @discardableResult
+  func withBlockedCategories(_ bcat: [Swift.String]) -> Self
+  @objc @discardableResult
+  func withBlockedAdvertisers(_ badv: [Swift.String]) -> Self
+  @objc @discardableResult
+  func withStoreURL(_ url: Swift.String) -> Self
+  @objc @discardableResult
+  func withStoreId(_ id: Swift.String) -> Self
+  @objc @discardableResult
+  func withStoreCategory(_ cat: Swift.String) -> Self
+  @objc @discardableResult
+  func withStoreSubCategories(_ subcat: [Swift.String]) -> Self
+  @objc @discardableResult
+  func withPaid(_ paid: Swift.Bool) -> Self
+  @objc @discardableResult
+  func withFrameworkName(_ name: BidMachine.FrameworkName) -> Self
+  @objc @discardableResult
+  func appendExternalId(_ sourceId: Swift.String, _ sourceValue: Swift.String) -> Self
+}
+@objc extension BidMachine.BidMachineSdk {
+  @objc final public func placement(_ adFormat: BidMachine.AdFormat, builder: BidMachine.BidMachinePlacementBuilderBlock? = nil) throws -> BidMachine.BidMachinePlacement
+}
+@objc extension BidMachine.BidMachineSdk {
+  @objc final public func auctionRequest(placement: BidMachine.BidMachinePlacement, builder: BidMachine.BidMachineAuctionRequestBuilderBlock? = nil) -> BidMachine.BidMachineAuctionRequest
+}
+@objc extension BidMachine.BidMachineSdk {
+  @objc @available(*, deprecated, message: "    Deprecated since 3.5.0. Will be removed in future releases.\n    Use placement(_ adFormat:, builder:) instead")
+  final public func placement(from format: BidMachine.PlacementFormat, builder: BidMachine.BidMachinePlacementBuilderBlock? = nil) throws -> BidMachine.BidMachinePlacement
+}
+public typealias BidMachineRegulationInfoBuilderBlock = (any BidMachine.BidMachineRegulationInfoBuilderProtocol) -> Swift.Void
+public typealias BidMachineInfoBuilderBlock = (any BidMachine.BidMachineInfoBuilderProtocol) -> Swift.Void
+public typealias BidMachinePublisherInfoBuilderBlock = (any BidMachine.BidMachinePublisherInfoBuilderProtocol) -> Swift.Void
+public typealias BidMachineBiddingInfoBuilderBlock = (any BidMachine.BidMachineBiddingInfoBuilderProtocol) -> Swift.Void
+public typealias BidMachineTargetingInfoBuilderBlock = (any BidMachine.BidMachineTargetingInfoBuilderProtocol) -> Swift.Void
+@objc public protocol BidMachineRegulationZoneProtocol {
+  @objc var isZone: Swift.Bool { get }
+  @objc var isConsent: Swift.Bool { get }
+  @objc var zoneValue: Swift.String? { get }
+}
+@objc public protocol BidMachineRegulationGPPProtocol {
+  @objc var gpp: Swift.String? { get }
+  @objc var sid: [Swift.UInt32]? { get }
+}
+@objc public protocol BidMachineInfoBuilderProtocol {
+  @objc @discardableResult
+  func withTestMode(_ test: Swift.Bool) -> Self
+  @objc @discardableResult
+  func withLoggingMode(_ logging: Swift.Bool) -> Self
+  @objc @discardableResult
+  func withBidLoggingMode(_ logging: Swift.Bool) -> Self
+  @objc @discardableResult
+  func withEventLoggingMode(_ logging: Swift.Bool) -> Self
+  @objc @discardableResult
+  func withSanitizerLoggingMode(_ logging: Swift.Bool) -> Self
+  @objc @discardableResult
+  func withSSP(_ ssp: Swift.String) -> Self
+}
+@objc public protocol BidMachineRegulationInfoBuilderProtocol {
+  @objc @discardableResult
+  func withCOPPA(_ coppa: Swift.Bool) -> Self
+  @objc @discardableResult
+  func withGDPRZone(_ gdpr: Swift.Bool) -> Self
+  @objc @discardableResult
+  func withGDPRConsent(_ consent: Swift.Bool) -> Self
+  @objc @discardableResult
+  func withGDPRConsentString(_ consent: Swift.String) -> Self
+  @objc @discardableResult
+  func withUSPrivacyString(_ privacy: Swift.String) -> Self
+  @objc @discardableResult
+  func withGPP(_ gpp: Swift.String, _ sid: [Swift.UInt32]) -> Self
+}
+@objc public protocol BidMachinePublisherInfoBuilderProtocol {
+  @objc @discardableResult
+  func withId(_ id: Swift.String) -> Self
+  @objc @discardableResult
+  func withName(_ name: Swift.String) -> Self
+  @objc @discardableResult
+  func withDomain(_ domain: Swift.String) -> Self
+  @objc @discardableResult
+  func withCategories(_ cat: [Swift.String]) -> Self
+}
+@objc public protocol BidMachineBiddingInfoBuilderProtocol {
+  @objc @discardableResult
+  func withTestMode(_ test: Swift.Bool) -> Self
+  @objc @discardableResult
+  func withLoggingMode(_ logging: Swift.Bool) -> Self
+}
+@objc public protocol BidMachineTargetingInfoBuilderProtocol {
+  @objc @discardableResult
+  func withUserId(_ id: Swift.String) -> Self
+  @objc @discardableResult
+  func withUserGender(_ gender: BidMachine.UserGender) -> Self
+  @objc @discardableResult
+  func withUserYOB(_ yob: Swift.UInt32) -> Self
+  @objc @discardableResult
+  func withUserLocation(_ location: CoreLocation.CLLocation) -> Self
+  @objc @discardableResult
+  func withCountry(_ country: Swift.String) -> Self
+  @objc @discardableResult
+  func withCity(_ city: Swift.String) -> Self
+  @objc @discardableResult
+  func withZip(_ zip: Swift.String) -> Self
+  @objc @discardableResult
+  func withKeywords(_ keywords: Swift.String) -> Self
+  @objc @discardableResult
+  func withBlockedApps(_ bapp: [Swift.String]) -> Self
+  @objc @discardableResult
+  func withBlockedCategories(_ bcat: [Swift.String]) -> Self
+  @objc @discardableResult
+  func withBlockedAdvertisers(_ badv: [Swift.String]) -> Self
+  @objc @discardableResult
+  func withStoreURL(_ url: Swift.String) -> Self
+  @objc @discardableResult
+  func withStoreId(_ id: Swift.String) -> Self
+  @objc @discardableResult
+  func withStoreCategory(_ cat: Swift.String) -> Self
+  @objc @discardableResult
+  func withStoreSubCategories(_ subcat: [Swift.String]) -> Self
+  @objc @discardableResult
+  func withPaid(_ paid: Swift.Bool) -> Self
+  @objc @discardableResult
+  func withFrameworkName(_ name: BidMachine.FrameworkName) -> Self
+  @objc @discardableResult
+  func appendExternalId(_ sourceId: Swift.String, _ sourceValue: Swift.String) -> Self
+}
+@objc public protocol BidMachineRegulationInfoProtocol {
+  @objc var COPPA: Swift.Bool { get }
+  @objc var GPPZone: any BidMachine.BidMachineRegulationGPPProtocol { get }
+  @objc var CCPAZone: any BidMachine.BidMachineRegulationZoneProtocol { get }
+  @objc var GDPRZone: any BidMachine.BidMachineRegulationZoneProtocol { get }
+  @objc func populate(_ builderBlock: (any BidMachine.BidMachineRegulationInfoBuilderProtocol) -> Swift.Void)
+}
+@objc public protocol BidMachinePublisherInfoProtocol {
+  @objc var ID: Swift.String? { get }
+  @objc var name: Swift.String? { get }
+  @objc var domain: Swift.String? { get }
+  @objc var categories: [Swift.String] { get }
+  @objc func populate(_ builderBlock: (any BidMachine.BidMachinePublisherInfoBuilderProtocol) -> Swift.Void)
+}
+@objc public protocol BidMachineBiddingInfoProtocol {
+  @objc var isTestMode: Swift.Bool { get }
+  @objc var isLoggingMode: Swift.Bool { get }
+  @objc func populate(_ builderBlock: (any BidMachine.BidMachineBiddingInfoBuilderProtocol) -> Swift.Void)
+}
+@objc public protocol BidMachineTargetingInfoProtocol {
+  @objc var userId: Swift.String? { get }
+  @objc var userGender: BidMachine.UserGender { get }
+  @objc var userYOB: Swift.UInt32 { get }
+  @objc var userLocation: CoreLocation.CLLocation? { get }
+  @objc var country: Swift.String? { get }
+  @objc var city: Swift.String? { get }
+  @objc var zip: Swift.String? { get }
+  @objc var keywords: Swift.String? { get }
+  @objc var blockedApps: [Swift.String] { get }
+  @objc var blockedCategories: [Swift.String] { get }
+  @objc var blockedAdvertisers: [Swift.String] { get }
+  @objc var storeURL: Swift.String? { get }
+  @objc var storeId: Swift.String? { get }
+  @objc var storeCategory: Swift.String? { get }
+  @objc var storeSubCategories: [Swift.String] { get }
+  @objc var paid: Swift.Bool { get }
+  @objc var frameworkName: BidMachine.FrameworkName { get }
+  @objc var externalIds: [Swift.String : Swift.String] { get }
+  @objc func populate(_ builderBlock: (any BidMachine.BidMachineTargetingInfoBuilderProtocol) -> Swift.Void)
+}
+@available(*, deprecated, message: "Will be remove")
+public struct Placement : Swift.Equatable {
+  public let type: BidMachine.PlacementType
+  public init(_ type: BidMachine.PlacementType)
+  public static func == (lhs: BidMachine.Placement, rhs: BidMachine.Placement) -> Swift.Bool
+}
+@available(*, deprecated, message: "Deprecated since 3.5.0. Will be removed in future releases.")
+@objc(BidMachinePlacementFormat) public enum PlacementFormat : Swift.Int {
+  case unknown
+  case banner
+  case banner320x50
+  case banner728x90
+  case banner300x250
+  case interstitial
+  case interstitialVideo
+  case interstitialStatic
+  case rewarded
+  case rewardedVideo
+  case rewardedStatic
+  case native
+  case nativeIcon
+  case nativeImage
+  case nativeVideo
+  case nativeIconAndVideo
+  case nativeIconAndImage
+  case nativeImageAndVideo
+  public init?(rawValue: Swift.Int)
+  @available(*, deprecated, message: "Deprecated since 3.5.0. Will be removed in future releases.")
+  public typealias RawValue = Swift.Int
+  public var rawValue: Swift.Int {
+    get
+  }
+}
+extension BidMachine.PlacementFormat {
+  public func placementType() -> BidMachine.PlacementType?
+  public var name: Swift.String {
+    get
+  }
+}
+extension Foundation.NSString {
+  @available(*, deprecated, message: "Deprecated since 3.5.0. Will be removed in future releases.")
+  public func placementFormat() -> BidMachine.PlacementFormat
+}
+@objc extension Foundation.NSString {
+  @objc @available(*, deprecated, message: "Deprecated since 3.5.0. Will be removed in future releases.")
+  dynamic public var bidmachine_placement_format: BidMachine.PlacementFormat {
+    @objc get
+  }
+}
+extension BidMachine.PlacementType {
+  public var format: BidMachine.PlacementFormat {
+    get
+  }
+}
+extension BidMachine.BidMachineModel {
+  public struct AuctionCreative {
+    public var clientParams: BidMachine.BidMachineExtras {
+      get
+    }
+    public var serverParams: BidMachine.BidMachineExtras {
+      get
+    }
+  }
+}
+extension BidMachine.BidMachineModel {
+  public struct BiddingNetworkConfiguration {
+    public let name: Swift.String
+    public let params: BidMachine.BidMachineExtras
+    public let extras: BidMachine.BidMachineExtras
+  }
+  public struct BiddingUnitConfiguration {
+    public let name: Swift.String
+    public let adType: BidMachine.PlacementType
+    public let params: BidMachine.BidMachineExtras
+    public let extras: BidMachine.BidMachineExtras
+  }
+}
+extension BidMachine.BidMachineModel {
+  public struct Context {
+  }
+}
+extension BidMachine.BidMachineModel.Context {
+  public var regulation: any BidMachine.RegulationData {
+    get
+  }
+  public var biddingIsTestMode: Swift.Bool {
+    get
+  }
+  public var biddingIsLoggingMode: Swift.Bool {
+    get
+  }
+}
+public struct BidMachineExtras {
+}
+extension BidMachine.BidMachineExtras {
+  public static func empty() -> BidMachine.BidMachineExtras
+  public static func with(json: [Swift.String : Any]?) -> BidMachine.BidMachineExtras
+  public var transform: BidMachine.ExtrasModelTransformer {
+    get
+  }
+}
+public struct ExtrasModelTransformer {
+}
+extension BidMachine.ExtrasModelTransformer {
+  public var toJson: [Swift.String : Any] {
+    get
+  }
+}
+public struct BidMachineModel {
+}
+extension BidMachine.BidMachineModel {
+  public struct RendererConfiguration {
+    public let watermark: Swift.String?
+    public static func defaultConfiguration() -> BidMachine.BidMachineModel.RendererConfiguration
+  }
+}
+extension Swift.String {
+  public static func + (lhs: Swift.String, rhs: (any Swift.Error)?) -> Swift.String
+  public static func + (lhs: Swift.String, rhs: [Swift.String : (any Swift.CustomStringConvertible)?]) -> Swift.String
+  public static func + (lhs: Swift.String, rhs: Swift.Int) -> Swift.String
+  public static func + (lhs: Swift.String, rhs: [any Swift.CustomStringConvertible]) -> Swift.String
+}
+extension BidMachine.AssetInfo : Swift.CustomStringConvertible {
+  public var description: Swift.String {
+    get
+  }
+}
+public struct AssetCache {
+  public static func cache(urls: [Foundation.URL], _ completion: @escaping BidMachine.AssetCacheCompletionBlock)
+}
+public typealias AssetCacheCompletionBlock = (Swift.Result<any BidMachine.AssetFile, any Swift.Error>) -> Swift.Void
+public protocol AssetFile {
+  var url: Foundation.URL { get }
+  var info: BidMachine.AssetInfo { get }
+}
+public enum MimeType : Swift.String, Swift.Codable {
+  case png
+  case gif
+  case jpeg
+  case webp
+  case mp4
+  case avi
+  case webm
+  case octetStream
+  public init?(rawValue: Swift.String)
+  public typealias RawValue = Swift.String
+  public var rawValue: Swift.String {
+    get
+  }
+}
+public struct AssetInfo : Swift.Codable {
+  public enum Format {
+    case image
+    case video
+    public static func == (a: BidMachine.AssetInfo.Format, b: BidMachine.AssetInfo.Format) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  public let token: Swift.String
+  public let size: Swift.Int64
+  public let mime: BidMachine.MimeType
+  public let frequency: Swift.UInt
+  public let createdAt: Foundation.Date
+  public let lastUsedAt: Foundation.Date
+  public let ping: BidMachine.BidMachineTimeInterval
+  public let downloadTime: BidMachine.BidMachineTimeInterval
+  public var format: BidMachine.AssetInfo.Format {
+    get
+  }
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+infix operator >>> : AdditionPrecedence
+public protocol BidMachineConnectionTask {
+  func makeRequest(_ session: Foundation.URLSession, _ request: Foundation.URLRequest, _ completion: @escaping @Sendable (Foundation.Data?, Foundation.URLResponse?, (any Swift.Error)?) -> Swift.Void)
+}
+public protocol RegulationData {
+  var coppa: Swift.Bool? { get }
+  var gdprZone: Swift.Bool? { get }
+  var gdprConsent: Swift.Bool? { get }
+  var gdprConsentString: Swift.String? { get }
+  var ccpaString: Swift.String? { get }
+  var gppString: Swift.String? { get }
+  var gppSids: [Swift.UInt32]? { get }
+  var nonPersonalized: Swift.Bool? { get }
+}
+public struct ProtoProvider {
+  public static func auctionRequest(_ jsonUTF8Data: Foundation.Data) throws -> Foundation.Data
+  public static func auctionResponse(_ jsonUTF8Data: Foundation.Data) throws -> Foundation.Data
+  public static func sessionRequest(_ jsonUTF8Data: Foundation.Data) throws -> Foundation.Data
+  public static func sessionResponse(_ jsonUTF8Data: Foundation.Data) throws -> Foundation.Data
+  public static func waterfallContext(_ jsonUTF8Data: Foundation.Data) throws -> Foundation.Data
+  public static func waterfallRequest(_ jsonUTF8Data: Foundation.Data) throws -> Foundation.Data
+  public static func waterfallResponse(_ jsonUTF8Data: Foundation.Data) throws -> Foundation.Data
+}
+public struct AnyCodable : Swift.Codable {
+  public init<T>(_ value: T?)
+  public init(from decoder: any Swift.Decoder) throws
+  public func encode(to encoder: any Swift.Encoder) throws
+}
+extension BidMachine.AnyCodable {
+  public func value<T>(_ type: T.Type) -> T?
+}
+public struct AnyValue {
+  public init(_ wrapped: Any?)
+  public func value<T>() -> T?
+}
+public enum BidMachineEventClickBrowserType {
+  case defaultBrowser
+  case skstore
+  public var rawValue: Swift.String {
+    get
+  }
+  public static func == (a: BidMachine.BidMachineEventClickBrowserType, b: BidMachine.BidMachineEventClickBrowserType) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public struct ApiEmbeddedCryptoBase32Decoder {
+  public init()
+  public func decode(_ string: Swift.String, shouldRemovingPercentEncoding: Swift.Bool = true) throws -> Foundation.Data
+}
+extension BidMachine.ApiEmbeddedCryptoBase32Decoder {
+  public enum Error : Swift.Error {
+    case invalidEncodedString
+    case invalidEncodedStringLength
+    public static func == (a: BidMachine.ApiEmbeddedCryptoBase32Decoder.Error, b: BidMachine.ApiEmbeddedCryptoBase32Decoder.Error) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+}
+public struct BidMachineError {
+}
+extension BidMachine.BidMachineError : Foundation.LocalizedError {
+  public var errorDescription: Swift.String? {
+    get
+  }
+}
+extension BidMachine.BidMachineError : Swift.CustomStringConvertible {
+  public var description: Swift.String {
+    get
+  }
+}
+extension BidMachine.BidMachineError : Foundation.CustomNSError {
+  public static var errorDomain: Swift.String {
+    get
+  }
+  public var errorCode: Swift.Int {
+    get
+  }
+  public var wrappedError: (any Swift.Error)? {
+    get
+  }
+  public var module: Swift.String {
+    get
+  }
+}
+public protocol BidMachineErrorTypeBuilder {
+  var connection: any BidMachine.BidMachineErrorValueBuilder { get }
+  var badContent: any BidMachine.BidMachineErrorValueBuilder { get }
+  var timeout: any BidMachine.BidMachineErrorValueBuilder { get }
+  var noContent: any BidMachine.BidMachineErrorValueBuilder { get }
+  var exception: any BidMachine.BidMachineErrorValueBuilder { get }
+  var wasDestroyed: any BidMachine.BidMachineErrorValueBuilder { get }
+  var wasExpired: any BidMachine.BidMachineErrorValueBuilder { get }
+  var server: any BidMachine.BidMachineErrorValueBuilder { get }
+  var badRequest: any BidMachine.BidMachineErrorValueBuilder { get }
+  var headerBidding: any BidMachine.BidMachineErrorValueBuilder { get }
+  var interior: any BidMachine.BidMachineErrorValueBuilder { get }
+  func v2(_ code: BidMachine.BidMachineAnalyticsErrorCode) -> any BidMachine.BidMachineErrorValueBuilder
+}
+public protocol BidMachineErrorValueBuilder {
+  func withDescription(_ description: Swift.String) -> BidMachine.BidMachineError
+  func withError(_ description: Swift.String, _ error: (any Swift.Error)?) -> BidMachine.BidMachineError
+  func withExeption(_ description: Swift.String, _ error: any Swift.Error) -> BidMachine.BidMachineError
+}
+public struct ErrorProvider {
+  public static func unknown(_ name: Swift.String) -> any BidMachine.BidMachineErrorTypeBuilder
+  public static var sdk: any BidMachine.BidMachineErrorTypeBuilder {
+    get
+  }
+  public static var api: any BidMachine.BidMachineErrorTypeBuilder {
+    get
+  }
+  public static var adapter: any BidMachine.BidMachineErrorTypeBuilder {
+    get
+  }
+  public static var network: any BidMachine.BidMachineErrorTypeBuilder {
+    get
+  }
+  public static var bidding: any BidMachine.BidMachineErrorTypeBuilder {
+    get
+  }
+  public static var display: any BidMachine.BidMachineErrorTypeBuilder {
+    get
+  }
+  public static var analytics: any BidMachine.BidMachineErrorTypeBuilder {
+    get
+  }
+  public static var crypto: any BidMachine.BidMachineErrorTypeBuilder {
+    get
+  }
+  public static var event: any BidMachine.BidMachineErrorTypeBuilder {
+    get
+  }
+}
+public enum BidMachineAnalyticsErrorCode {
+  case invalid
+  case undefined
+  case monitorUndefined
+  case monitorNoContent
+  case monitorBadContent
+  case readerNoAccess
+  case readerUndefined
+  case readerNoContent
+  case readerBadContent
+  public static func == (a: BidMachine.BidMachineAnalyticsErrorCode, b: BidMachine.BidMachineAnalyticsErrorCode) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public protocol BidMachineLoggerListener {
+  var id: Swift.String { get }
+  func didReceive(level: Swift.String, name: Swift.String, message: Swift.String)
+}
+@propertyWrapper final public class BidMachineObservable<T> {
+  final public var wrappedValue: T {
+    get
+    set
+  }
+  final public var projectedValue: BidMachine.BidMachineObservable<T> {
+    get
+  }
+  public init(wrappedValue: T)
+  final public func bind(to other: BidMachine.BidMachineObservable<T>)
+  @objc deinit
+}
+extension Foundation.FileManager {
+  public func createFile(at path: Swift.String, contents: Foundation.Data?)
+  public func fileExists(at path: Swift.String) -> Swift.Bool
+  public func removeFile(at path: Swift.String)
+}
+public protocol KeyValueStorge {
+  func getValue<T>(for key: Swift.String) -> T?
+  func setValue(_ value: Any?, by key: Swift.String)
+  func removeValue(by key: Swift.String)
+}
+extension Foundation.UserDefaults : BidMachine.KeyValueStorge {
+  public func getValue<T>(for key: Swift.String) -> T?
+  public func setValue(_ value: Any?, by key: Swift.String)
+  public func removeValue(by key: Swift.String)
+}
+public struct BidMachineTime {
+}
+extension BidMachine.BidMachineTime {
+  public static func timeSince1970() -> BidMachine.BidMachineTime
+  public static func timeSince1970(_ interval: Foundation.TimeInterval) -> BidMachine.BidMachineTime
+  public var timeInterval: Foundation.TimeInterval {
+    get
+  }
+  public var interval: BidMachine.BidMachineTimeInterval {
+    get
+  }
+  public var date: Foundation.Date {
+    get
+  }
+}
+extension BidMachine.BidMachineTime : Swift.Comparable {
+  public static func < (lhs: BidMachine.BidMachineTime, rhs: BidMachine.BidMachineTime) -> Swift.Bool
+  public static func == (lhs: BidMachine.BidMachineTime, rhs: BidMachine.BidMachineTime) -> Swift.Bool
+  public static func + (lhs: BidMachine.BidMachineTime, rhs: BidMachine.BidMachineTimeInterval) -> BidMachine.BidMachineTime
+  public static func - (lhs: BidMachine.BidMachineTime, rhs: BidMachine.BidMachineTimeInterval) -> BidMachine.BidMachineTime
+  public static func - (lhs: BidMachine.BidMachineTime, rhs: BidMachine.BidMachineTime) -> BidMachine.BidMachineTimeInterval
+}
+public enum BidMachineTimeInterval : Swift.Codable {
+  case seconds(Swift.Int64)
+  case milliseconds(Swift.Int64)
+  case microseconds(Swift.Int64)
+  case nanoseconds(Swift.Int64)
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+extension BidMachine.BidMachineTimeInterval {
+  public var seconds: Swift.Int64 {
+    get
+  }
+  public var milliseconds: Swift.Int64 {
+    get
+  }
+  public var microseconds: Swift.Int64 {
+    get
+  }
+  public var nanoseconds: Swift.Int64 {
+    get
+  }
+}
+extension BidMachine.BidMachineTimeInterval : Swift.Comparable {
+  public static func < (lhs: BidMachine.BidMachineTimeInterval, rhs: BidMachine.BidMachineTimeInterval) -> Swift.Bool
+  public static func == (lhs: BidMachine.BidMachineTimeInterval, rhs: BidMachine.BidMachineTimeInterval) -> Swift.Bool
+  public static func + (lhs: BidMachine.BidMachineTimeInterval, rhs: BidMachine.BidMachineTimeInterval) -> BidMachine.BidMachineTimeInterval
+  public static func - (lhs: BidMachine.BidMachineTimeInterval, rhs: BidMachine.BidMachineTimeInterval) -> BidMachine.BidMachineTimeInterval
+}
+public struct BidMachineTimeWall {
+}
+extension BidMachine.BidMachineTimeWall {
+  public static func wall(start: Foundation.TimeInterval, finish: Foundation.TimeInterval) -> BidMachine.BidMachineTimeWall
+}
+extension BidMachine.BidMachineTimeWall {
+  public static func now() -> BidMachine.BidMachineTimeWall
+  public mutating func start()
+  public mutating func finish()
+}
+extension BidMachine.BidMachineTimeWall {
+  public var interval: BidMachine.BidMachineTimeInterval {
+    get
+  }
+  public var startTime: BidMachine.BidMachineTime {
+    get
+  }
+  public var finishTime: BidMachine.BidMachineTime {
+    get
+  }
+}
+final public class BidMachineTimer {
+  final public func start(_ interval: BidMachine.BidMachineTimeInterval, _ periodic: Swift.Bool, _ tick: @escaping (_ spendTime: BidMachine.BidMachineTimeInterval) -> Swift.Void)
+  final public func invalidate()
+  public init()
+  @objc deinit
+}
+public struct BidMachineAdapter {
+  public static var adapterVersionPath: Swift.String {
+    get
+  }
+}
+public enum OpenMeasureErrorType {
+  case generic
+  case media
+  public static func == (a: BidMachine.OpenMeasureErrorType, b: BidMachine.OpenMeasureErrorType) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public enum OpenMeasurePlayerState {
+  case normal
+  case fullscreen
+  public static func == (a: BidMachine.OpenMeasurePlayerState, b: BidMachine.OpenMeasurePlayerState) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public enum OpenMeasureEvent {
+  case impression
+  case click
+  case start(_: Swift.Float, _: Foundation.TimeInterval)
+  case firstQuartile
+  case midpoint
+  case thirdQuartile
+  case complete
+  case pause
+  case resume
+  case skipped
+  case bufferStart
+  case bufferFinish
+  case volumeChanged(_: Swift.Float)
+  case playerStateChanged(_: BidMachine.OpenMeasurePlayerState)
+}
+public enum OpenMeasureRegisterationType {
+  case registerObstructions(_: [BidMachine.OpenMeasureObstruction])
+  case unregisterObstruction(_: BidMachine.OpenMeasureObstruction)
+  case unregisterAllObstructions
+  case registerMainView(_: UIKit.UIView)
+  case unregisterMainView
+}
+public struct OpenMeasureObstruction {
+  public enum ObstructionType {
+    case media
+    case close
+    case notVisible
+    case other
+    public static func == (a: BidMachine.OpenMeasureObstruction.ObstructionType, b: BidMachine.OpenMeasureObstruction.ObstructionType) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  public init(_ view: UIKit.UIView, _ type: BidMachine.OpenMeasureObstruction.ObstructionType)
+}
+public protocol MeasureResource : Swift.Decodable, Swift.Equatable {
+  var url: Foundation.URL { get }
+  var vendorKey: Swift.String? { get }
+  var parameters: Swift.String? { get }
+}
+public protocol MeasureSessionController : AnyObject {
+  func startSession()
+  func finishSession()
+  func logError(_ type: BidMachine.OpenMeasureErrorType, _ message: Swift.String)
+  func notify(_ event: BidMachine.OpenMeasureEvent)
+  func register(_ type: BidMachine.OpenMeasureRegisterationType)
+}
+public protocol MraidMeasureSessionController : BidMachine.MeasureSessionController {
+  func prepare(webView: WebKit.WKWebView) throws
+  func prepareSession() throws
+  func loadedToMeasurement()
+}
+public protocol VastMeasureSessionController : BidMachine.MeasureSessionController {
+  func prepare(resources: [any BidMachine.MeasureResource]) throws
+  func loadedToMeasurement(isSkippable: Swift.Bool, offset: Foundation.TimeInterval, isAutoplay: Swift.Bool)
+}
+public protocol AdaptiveRenderingDelegate : AnyObject {
+  func didLoad(_ error: BidMachine.BidMachineError?)
+  func didExpired(_ error: BidMachine.BidMachineError?)
+  func didPresent(_ error: BidMachine.BidMachineError?)
+  func didImpression(_ error: BidMachine.BidMachineError?)
+  func didDismiss()
+  func willPresentScreen(_ error: BidMachine.BidMachineError?)
+  func didDismissScreen()
+  func didUserInteraction()
+  func didPresentPartialScreen(_ error: BidMachine.BidMachineError?)
+  func didDismissPartialScreen()
+}
+public protocol AdaptiveRenderingProtocol : AnyObject {
+  func load()
+  func invalidate()
+  func subscribe(delegate: any BidMachine.AdaptiveRenderingDelegate)
+  func presentFullscreen(controller: UIKit.UIViewController, configuration: BidMachine.BidMachineModel.RendererConfiguration)
+  func presentBanner(container: UIKit.UIView, controller: UIKit.UIViewController, configuration: BidMachine.BidMachineModel.RendererConfiguration)
+}
+public struct AdaptiveRenderingProvider {
+  public init(dictionary: [Swift.String : Any]) throws
+  public func rendering() -> any BidMachine.AdaptiveRenderingProtocol
+}
+@objc @_hasMissingDesignatedInitializers @objcMembers final public class BDMTextLine : ObjectiveC.NSObject {
+  @objc final public let text: Swift.String
+  @objc final public let percent: CoreFoundation.CGFloat
+  @objc final public let lineHeight: CoreFoundation.CGFloat
+  @objc deinit
+}
+@objc @objcMembers final public class BDMTextLineCalculator : ObjectiveC.NSObject {
+  @objc final public let maxPercent: CoreFoundation.CGFloat
+  @objc final public let minPercent: CoreFoundation.CGFloat
+  @objc final public let letterSpacing: CoreFoundation.CGFloat
+  @objc final public let spaceKern: CoreFoundation.CGFloat
+  @objc final public let percentStep: CoreFoundation.CGFloat
+  @objc final public let lineGapRatio: CoreFoundation.CGFloat
+  @objc final public var lineGap: CoreFoundation.CGFloat {
+    @objc get
+  }
+  @objc public init(width: CoreFoundation.CGFloat, height: CoreFoundation.CGFloat, maxPercent: CoreFoundation.CGFloat = 0.20, minPercent: CoreFoundation.CGFloat = 0.10, letterSpacing: CoreFoundation.CGFloat = -0.5, spaceKern: CoreFoundation.CGFloat = 2.0, percentStep: CoreFoundation.CGFloat = 0.01, lineGapRatio: CoreFoundation.CGFloat = 0.05)
+  @objc final public func lines(for text: Swift.String, in size: CoreFoundation.CGSize, maxLines: Swift.Int = 3) -> [BidMachine.BDMTextLine]
+  @objc deinit
+}
+@available(iOS 13.0, *)
+public protocol BidMachineDebugEngineDelegate : AnyObject {
+  @_Concurrency.MainActor func debugEngine(_ engine: BidMachine.BidMachineDebugEngine, didReceive event: BidMachine.BidMachineEvent)
+  @_Concurrency.MainActor func debugEngineDidLoadCreative(_ engine: BidMachine.BidMachineDebugEngine)
+  @_Concurrency.MainActor func debugEngineDidFailLoadCreative(_ engine: BidMachine.BidMachineDebugEngine, message: Swift.String)
+  @_Concurrency.MainActor func debugEngineDidDismissCreative(_ engine: BidMachine.BidMachineDebugEngine)
+}
+@available(iOS 13.0, *)
+extension BidMachine.BidMachineDebugEngineDelegate {
+  public func debugEngineDidLoadCreative(_ engine: BidMachine.BidMachineDebugEngine)
+  public func debugEngineDidFailLoadCreative(_ engine: BidMachine.BidMachineDebugEngine, message: Swift.String)
+  public func debugEngineDidDismissCreative(_ engine: BidMachine.BidMachineDebugEngine)
+}
+@available(iOS 13.0, *)
+@_Concurrency.MainActor final public class BidMachineDebugEngine {
+  @_Concurrency.MainActor weak final public var delegate: (any BidMachine.BidMachineDebugEngineDelegate)?
+  @_Concurrency.MainActor public init()
+  @_Concurrency.MainActor final public func setWatermark(base64: Swift.String? = nil, bidId: Swift.String? = nil, crid: Swift.String? = nil)
+  @objc deinit
+}
+@available(iOS 13.0, *)
+public enum BidMachineDebugLoadError : Swift.Error, Swift.CustomStringConvertible {
+  case nonUTF8
+  case protoDecoding(any Swift.Error)
+  public var description: Swift.String {
+    get
+  }
+}
+@available(iOS 13.0, *)
+extension BidMachine.BidMachineDebugEngine {
+  @_Concurrency.MainActor final public func load(json: Swift.String, placement: BidMachine.PlacementType) throws
+  @_Concurrency.MainActor final public func presentBanner(in container: UIKit.UIView, controller: UIKit.UIViewController)
+  @_Concurrency.MainActor final public func presentFull(controller: UIKit.UIViewController)
+  @_Concurrency.MainActor final public func cancel()
+}
+extension BidMachine.BidMachineEvent {
+  public var debugSummary: Swift.String {
+    get
+  }
+  public var debugIsError: Swift.Bool {
+    get
+  }
+}
+public protocol SQLiteEntityKey : Swift.CodingKey {
+}
+public protocol SQLiteEntity : Swift.Decodable, Swift.Encodable {
+  associatedtype T : BidMachine.SQLiteEntityKey
+}
+@objc(BDMPrivacySheetPresenterDelegate) public protocol PrivacySheetPresenterDelegate {
+  @objc func privacySheetDidFailToPresentModal(_ privacySheet: BidMachine.PrivacySheetPresenter, error: any Swift.Error)
+  @objc func privacySheetWillPresentModal(_ privacySheet: BidMachine.PrivacySheetPresenter)
+  @objc func privacySheetDidDismissModal(_ privacySheet: BidMachine.PrivacySheetPresenter)
+  @objc func privacySheetWillLeaveApplication(_ privacySheet: BidMachine.PrivacySheetPresenter)
+  @objc func privacySheetDidFailToLeaveApplication(_ privacySheet: BidMachine.PrivacySheetPresenter, error: any Swift.Error)
+}
+@_inheritsConvenienceInitializers @objc(BDMPrivacySheetPresenter) final public class PrivacySheetPresenter : ObjectiveC.NSObject {
+  public enum Error : Swift.Error {
+    case viewModelInvalidOrNotSet
+    case controllerNotSet
+    case invalidRedirectUrl
+    public static func == (a: BidMachine.PrivacySheetPresenter.Error, b: BidMachine.PrivacySheetPresenter.Error) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  @objc weak final public var delegate: (any BidMachine.PrivacySheetPresenterDelegate)?
+  @objc override dynamic public init()
+  @objc final public func set(json: [Swift.String : Any])
+  @objc final public func prepare(for rootViewController: UIKit.UIViewController?)
+  @objc final public func show()
+  @objc final public func hide()
+  @objc deinit
+}
+public protocol AAKProductParameters {
+  var compactJWS: Swift.String { get }
+}
+public enum SKANProductFidelityType : Swift.UInt64, Swift.Codable {
+  case view
+  case click
+  public init?(rawValue: Swift.UInt64)
+  public typealias RawValue = Swift.UInt64
+  public var rawValue: Swift.UInt64 {
+    get
+  }
+}
+public protocol SKANProductFidelity {
+  var fidelity: BidMachine.SKANProductFidelityType { get }
+  var signature: Swift.String { get }
+  var nonce: Foundation.UUID { get }
+  var timestamp: Swift.Double { get }
+}
+public protocol SKANProductParameters {
+  associatedtype T : BidMachine.SKANProductFidelity
+  var sourceAppStoreItemIdentifier: Swift.UInt? { get }
+  var advertisedAppStoreItemIdentifier: Swift.UInt { get }
+  var adNetworkIdentifier: Swift.String? { get }
+  var adCampaignIdentifier: Swift.UInt? { get }
+  var sourceIdentifier: Swift.UInt? { get }
+  var productPageIdentifier: Foundation.UUID? { get }
+  var nonce: Foundation.UUID? { get }
+  var timestamp: Swift.Double? { get }
+  var signature: Swift.String? { get }
+  var version: Swift.String? { get }
+  var fidelities: [Self.T] { get }
+}
+@objc extension BidMachine.ProductImpression {
+  @objc public static let itemIdentifierKey: Swift.String
+  @objc public static let adNetworkAttributionSignatureKey: Swift.String
+  @objc public static let adNetworkCampaignIdentifierKey: Swift.String
+  @objc public static let adNetworkSourceIdentifierKey: Swift.String
+  @objc public static let adNetworkIdentifierKey: Swift.String
+  @objc public static let adNetworkNonceKey: Swift.String
+  @objc public static let adNetworkTimestampKey: Swift.String
+  @objc public static let adNetworkSourceAppStoreIdentifierKey: Swift.String
+  @objc public static let adNetworkVersionKey: Swift.String
+  @objc public static let adNetworkFidelitiesKey: Swift.String
+  @objc public static let adNetworkFidelityKey: Swift.String
+  @objc public static let adAttributionCompactJWS: Swift.String
+  @objc public static var supportedSKAdNetworkVersions: [Swift.String] {
+    @objc get
+  }
+}
+public protocol ProductDelegate : AnyObject {
+  func product(_ product: BidMachine.Product, didReceive event: BidMachine.Product.Event)
+}
+@_inheritsConvenienceInitializers @objc(BDMProduct) final public class Product : ObjectiveC.NSObject {
+  weak final public var delegate: (any BidMachine.ProductDelegate)?
+  final public func prepare(with parameters: BidMachine.Product.ProductParametersType, completion: @escaping ((any Swift.Error)?) -> ())
+  @objc final public func prepare(parameters: [Swift.String : Any], completion: @escaping ((any Swift.Error)?) -> ())
+  @objc final public func beginView(on view: UIKit.UIView, controller: UIKit.UIViewController, completion: (((any Swift.Error)?) -> ())? = nil)
+  @objc final public func endView(completion: (((any Swift.Error)?) -> ())? = nil)
+  @objc final public func navigate(to destination: Foundation.URL?, resolveLinkAlways: Swift.Bool = true, delegate: (any BidMachine.ProductNavigationDelegate)? = nil)
+  @objc final public func presentOverlay(style: BidMachine.ProductOverlay.Style, from rootViewController: UIKit.UIViewController? = nil, delegate: (any BidMachine.ProductOverlayDelegate)? = nil)
+  @objc final public func hideOverlay()
+  @objc override dynamic public init()
+  @objc deinit
+}
+extension BidMachine.Product : BidMachine.ProductNavigationDelegate {
+  @objc final public func productNavigationDidFailToNavigate(_ productNavigation: BidMachine.ProductNavigation, error: any Swift.Error)
+  @objc final public func productNavigationWillPresentModal(_ productNavigation: BidMachine.ProductNavigation)
+  @objc final public func productNavigationDidDismissModal(_ productNavigation: BidMachine.ProductNavigation)
+  @objc final public func productNavigationWillLeaveApplication(_ productNavigation: BidMachine.ProductNavigation, _ url: Swift.String?)
+}
+extension BidMachine.Product : BidMachine.ProductOverlayDelegate {
+  @objc final public func overlayDidFailToLoad(_ overlay: BidMachine.ProductOverlay?, error: any Swift.Error)
+  @objc final public func overlayDidReceiveUserTap(_ overlay: BidMachine.ProductOverlay)
+  @objc final public func overlayWillStartPresentation(_ overlay: BidMachine.ProductOverlay)
+  @objc final public func overlayDidFinishDismissal(_ overlay: BidMachine.ProductOverlay)
+}
+extension BidMachine.Product {
+  public enum Error : Swift.Error {
+    case unsupportedOsVersion
+    case invalidProductParameters(reason: Swift.String)
+    case unsupportedLink
+    case invalidPresentationState
+    case wrapper(error: any Swift.Error)
+    case internalInconsistency(reason: Swift.String)
+    case storeControllerNotReady
+    case timeout
+    case unknown
+  }
+  public enum ProductParametersType {
+    case aak(any BidMachine.AAKProductParameters)
+    case skan(any BidMachine.SKANProductParameters)
+  }
+  public enum Framework {
+    case storeKit
+    case adAttrubutionKit
+    case none
+    public static func == (a: BidMachine.Product.Framework, b: BidMachine.Product.Framework) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  public enum Event {
+    case willPrepareImpression
+    case didPrepareImpression(BidMachine.Product.Framework)
+    case impressionError(BidMachine.Product.Framework, BidMachine.Product.Error)
+    case beginImpression(BidMachine.Product.Framework)
+    case endImpression(BidMachine.Product.Framework)
+    case navigationError(BidMachine.Product.Framework, BidMachine.Product.Error)
+    case navigationOpenModal(BidMachine.Product.Framework)
+    case navigationDismissModal(BidMachine.Product.Framework)
+    case navigationExternal(BidMachine.Product.Framework)
+    case overlayError(BidMachine.Product.Framework, BidMachine.Product.Error)
+    case overlayOpen(BidMachine.Product.Framework)
+    case overlayHide(BidMachine.Product.Framework)
+    case overlayTap(BidMachine.Product.Framework)
+    case deepLinkOpen(Swift.String)
+    case deepLinkError(BidMachine.Product.Error)
+  }
+}
+@objc(BDMProductImpression) final public class ProductImpression : ObjectiveC.NSObject {
+  final public var framework: BidMachine.Product.Framework {
+    get
+  }
+  public init<ProductParameters>(skanParameters: ProductParameters) throws where ProductParameters : BidMachine.SKANProductParameters
+  public init(aakParameters: any BidMachine.AAKProductParameters) throws
+  @objc public init(parameters: [Swift.String : Any]) throws
+  @objc final public func prepare(completion: @escaping ((any Swift.Error)?) -> ())
+  @objc final public func beginView(on view: UIKit.UIView, controller: UIKit.UIViewController, completion: (((any Swift.Error)?) -> ())? = nil)
+  @objc final public func endView(completion: (((any Swift.Error)?) -> ())? = nil)
+  @objc deinit
+}
+@available(iOS 13.0, *)
+extension BidMachine.ProductImpression {
+  @available(iOS 15.0, *)
+  final public func prepare() async throws
+  @available(iOS 15.0, *)
+  final public func beginView(on view: UIKit.UIView, controller: UIKit.UIViewController) async throws
+  @available(iOS 15.0, *)
+  final public func endView() async throws
+}
+@objc(BDMProductNavigationDelegate) public protocol ProductNavigationDelegate {
+  @objc func productNavigationDidFailToNavigate(_ productNavigation: BidMachine.ProductNavigation, error: any Swift.Error)
+  @objc func productNavigationWillPresentModal(_ productNavigation: BidMachine.ProductNavigation)
+  @objc func productNavigationDidDismissModal(_ productNavigation: BidMachine.ProductNavigation)
+  @objc func productNavigationWillLeaveApplication(_ productNavigation: BidMachine.ProductNavigation, _ url: Swift.String?)
+}
+@objc(BDMProductNavigation) final public class ProductNavigation : ObjectiveC.NSObject {
+  @objc weak final public var delegate: (any BidMachine.ProductNavigationDelegate)?
+  final public var framework: BidMachine.Product.Framework {
+    get
+  }
+  @objc public init(impression: BidMachine.ProductImpression? = nil)
+  @objc final public func navigate(to destination: Foundation.URL?)
+  @objc deinit
+}
+@objc(BDMProductOverlayDelegate) public protocol ProductOverlayDelegate {
+  @objc func overlayDidFailToLoad(_ overlay: BidMachine.ProductOverlay?, error: any Swift.Error)
+  @objc func overlayDidReceiveUserTap(_ overlay: BidMachine.ProductOverlay)
+  @objc func overlayWillStartPresentation(_ overlay: BidMachine.ProductOverlay)
+  @objc func overlayDidFinishDismissal(_ overlay: BidMachine.ProductOverlay)
+}
+@objc(BDMProductOverlay) final public class ProductOverlay : ObjectiveC.NSObject {
+  @objc(BDMProductOverlayStyle) public enum Style : Swift.UInt {
+    case `default` = 0
+    case custom
+    public init?(rawValue: Swift.UInt)
+    public typealias RawValue = Swift.UInt
+    public var rawValue: Swift.UInt {
+      get
+    }
+  }
+  @objc weak final public var delegate: (any BidMachine.ProductOverlayDelegate)?
+  final public var framework: BidMachine.Product.Framework {
+    get
+  }
+  @objc public init(impression: BidMachine.ProductImpression, style: BidMachine.ProductOverlay.Style = .default) throws
+  @objc final public func present(from rootViewController: UIKit.UIViewController? = nil)
+  @objc final public func hide()
+  @objc deinit
+}
+extension BidMachine.BidMachineNativeAdRenderingAssetType : Swift.Equatable {}
+extension BidMachine.BidMachineNativeAdRenderingAssetType : Swift.Hashable {}
+extension BidMachine.BidMachineNativeAdRenderingAssetType : Swift.RawRepresentable {}
+extension BidMachine.UserGender : Swift.Equatable {}
+extension BidMachine.UserGender : Swift.Hashable {}
+extension BidMachine.UserGender : Swift.RawRepresentable {}
+extension BidMachine.FrameworkName : Swift.Equatable {}
+extension BidMachine.FrameworkName : Swift.Hashable {}
+extension BidMachine.FrameworkName : Swift.RawRepresentable {}
+@available(*, deprecated, message: "Deprecated since 3.5.0. Will be removed in future releases.")
+extension BidMachine.PlacementFormat : Swift.Equatable {}
+@available(*, deprecated, message: "Deprecated since 3.5.0. Will be removed in future releases.")
+extension BidMachine.PlacementFormat : Swift.Hashable {}
+@available(*, deprecated, message: "Deprecated since 3.5.0. Will be removed in future releases.")
+extension BidMachine.PlacementFormat : Swift.RawRepresentable {}
+extension BidMachine.MimeType : Swift.Equatable {}
+extension BidMachine.MimeType : Swift.Hashable {}
+extension BidMachine.MimeType : Swift.RawRepresentable {}
+extension BidMachine.AssetInfo.Format : Swift.Equatable {}
+extension BidMachine.AssetInfo.Format : Swift.Hashable {}
+extension BidMachine.BidMachineEventClickBrowserType : Swift.Equatable {}
+extension BidMachine.BidMachineEventClickBrowserType : Swift.Hashable {}
+extension BidMachine.ApiEmbeddedCryptoBase32Decoder.Error : Swift.Equatable {}
+extension BidMachine.ApiEmbeddedCryptoBase32Decoder.Error : Swift.Hashable {}
+extension BidMachine.BidMachineAnalyticsErrorCode : Swift.Equatable {}
+extension BidMachine.BidMachineAnalyticsErrorCode : Swift.Hashable {}
+extension BidMachine.SKANProductFidelityType : Swift.Equatable {}
+extension BidMachine.SKANProductFidelityType : Swift.Hashable {}
+extension BidMachine.SKANProductFidelityType : Swift.RawRepresentable {}
+extension BidMachine.OpenMeasureObstruction.ObstructionType : Swift.Equatable {}
+extension BidMachine.OpenMeasureObstruction.ObstructionType : Swift.Hashable {}
+extension BidMachine.OpenMeasureErrorType : Swift.Equatable {}
+extension BidMachine.OpenMeasureErrorType : Swift.Hashable {}
+extension BidMachine.OpenMeasurePlayerState : Swift.Equatable {}
+extension BidMachine.OpenMeasurePlayerState : Swift.Hashable {}
+@available(iOS 13.0, *)
+extension BidMachine.BidMachineDebugEngine : Swift.Sendable {}
+extension BidMachine.PrivacySheetPresenter.Error : Swift.Equatable {}
+extension BidMachine.PrivacySheetPresenter.Error : Swift.Hashable {}
+extension BidMachine.Product.Framework : Swift.Equatable {}
+extension BidMachine.Product.Framework : Swift.Hashable {}
+extension BidMachine.ProductOverlay.Style : Swift.Equatable {}
+extension BidMachine.ProductOverlay.Style : Swift.Hashable {}
+extension BidMachine.ProductOverlay.Style : Swift.RawRepresentable {}

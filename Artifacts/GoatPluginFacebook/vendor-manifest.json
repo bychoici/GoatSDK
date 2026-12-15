@@ -1,0 +1,50 @@
+{
+  "plugin": "GoatPluginFacebook",
+  "managerProduct": "FacebookSdkManager",
+  "vendorScanRoot": "example-ios-objc/GOAT_LIB/Facebook",
+  "maxLayout": false,
+  "vendorStaging": "xcframework-directory",
+  "entries": [
+    {
+      "kind": "manager",
+      "basename": "FacebookSdkManager",
+      "target": "FacebookSdkManagerBinary",
+      "zip": "FacebookSdkManager.xcframework.zip"
+    },
+    {
+      "kind": "vendor",
+      "basename": "FBAEMKit",
+      "target": "FBAEMKitVendorBinary",
+      "artifact": "FBAEMKit.xcframework",
+      "relativePath": "FBAEMKit.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "FBSDKCoreKit",
+      "target": "FBSDKCoreKitVendorBinary",
+      "artifact": "FBSDKCoreKit.xcframework",
+      "relativePath": "FBSDKCoreKit.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "FBSDKCoreKit_Basics",
+      "target": "FBSDKCoreKitBasicsVendorBinary",
+      "artifact": "FBSDKCoreKit_Basics.xcframework",
+      "relativePath": "FBSDKCoreKit_Basics.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "FBSDKLoginKit",
+      "target": "FBSDKLoginKitVendorBinary",
+      "artifact": "FBSDKLoginKit.xcframework",
+      "relativePath": "FBSDKLoginKit.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "FBSDKShareKit",
+      "target": "FBSDKShareKitVendorBinary",
+      "artifact": "FBSDKShareKit.xcframework",
+      "relativePath": "FBSDKShareKit.xcframework"
+    }
+  ]
+}

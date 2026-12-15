@@ -1,0 +1,4804 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "VKCaptchaSDK",
+    "printedName": "VKCaptchaSDK",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "OSLog",
+        "printedName": "OSLog",
+        "declKind": "Import",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "Logger",
+        "printedName": "Logger",
+        "declKind": "Class",
+        "usr": "s:12VKCaptchaSDK6LoggerC",
+        "mangledName": "$s12VKCaptchaSDK6LoggerC",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "Final",
+          "AccessControl"
+        ],
+        "hasMissingDesignatedInitializers": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "VKCaptchaResultError",
+        "printedName": "VKCaptchaResultError",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "unknown",
+            "printedName": "unknown",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VKCaptchaSDK.VKCaptchaResultError.Type) -> VKCaptchaSDK.VKCaptchaResultError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "VKCaptchaResultError",
+                    "printedName": "VKCaptchaSDK.VKCaptchaResultError",
+                    "usr": "s:12VKCaptchaSDK0A11ResultErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VKCaptchaSDK.VKCaptchaResultError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "VKCaptchaResultError",
+                        "printedName": "VKCaptchaSDK.VKCaptchaResultError",
+                        "usr": "s:12VKCaptchaSDK0A11ResultErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12VKCaptchaSDK0A11ResultErrorO7unknownyA2CmF",
+            "mangledName": "$s12VKCaptchaSDK0A11ResultErrorO7unknownyA2CmF",
+            "moduleName": "VKCaptchaSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "cancel",
+            "printedName": "cancel",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VKCaptchaSDK.VKCaptchaResultError.Type) -> VKCaptchaSDK.VKCaptchaResultError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "VKCaptchaResultError",
+                    "printedName": "VKCaptchaSDK.VKCaptchaResultError",
+                    "usr": "s:12VKCaptchaSDK0A11ResultErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VKCaptchaSDK.VKCaptchaResultError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "VKCaptchaResultError",
+                        "printedName": "VKCaptchaSDK.VKCaptchaResultError",
+                        "usr": "s:12VKCaptchaSDK0A11ResultErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12VKCaptchaSDK0A11ResultErrorO6cancelyA2CmF",
+            "mangledName": "$s12VKCaptchaSDK0A11ResultErrorO6cancelyA2CmF",
+            "moduleName": "VKCaptchaSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "connection",
+            "printedName": "connection",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VKCaptchaSDK.VKCaptchaResultError.Type) -> VKCaptchaSDK.VKCaptchaResultError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "VKCaptchaResultError",
+                    "printedName": "VKCaptchaSDK.VKCaptchaResultError",
+                    "usr": "s:12VKCaptchaSDK0A11ResultErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VKCaptchaSDK.VKCaptchaResultError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "VKCaptchaResultError",
+                        "printedName": "VKCaptchaSDK.VKCaptchaResultError",
+                        "usr": "s:12VKCaptchaSDK0A11ResultErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12VKCaptchaSDK0A11ResultErrorO10connectionyA2CmF",
+            "mangledName": "$s12VKCaptchaSDK0A11ResultErrorO10connectionyA2CmF",
+            "moduleName": "VKCaptchaSDK"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VKCaptchaResultError",
+                "printedName": "VKCaptchaSDK.VKCaptchaResultError",
+                "usr": "s:12VKCaptchaSDK0A11ResultErrorO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VKCaptchaResultError",
+                "printedName": "VKCaptchaSDK.VKCaptchaResultError",
+                "usr": "s:12VKCaptchaSDK0A11ResultErrorO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12VKCaptchaSDK0A11ResultErrorO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s12VKCaptchaSDK0A11ResultErrorO2eeoiySbAC_ACtFZ",
+            "moduleName": "VKCaptchaSDK",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12VKCaptchaSDK0A11ResultErrorO9hashValueSivp",
+            "mangledName": "$s12VKCaptchaSDK0A11ResultErrorO9hashValueSivp",
+            "moduleName": "VKCaptchaSDK",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12VKCaptchaSDK0A11ResultErrorO9hashValueSivg",
+                "mangledName": "$s12VKCaptchaSDK0A11ResultErrorO9hashValueSivg",
+                "moduleName": "VKCaptchaSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12VKCaptchaSDK0A11ResultErrorO4hash4intoys6HasherVz_tF",
+            "mangledName": "$s12VKCaptchaSDK0A11ResultErrorO4hash4intoys6HasherVz_tF",
+            "moduleName": "VKCaptchaSDK",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:12VKCaptchaSDK0A11ResultErrorO",
+        "mangledName": "$s12VKCaptchaSDK0A11ResultErrorO",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Error",
+            "printedName": "Error",
+            "usr": "s:s5ErrorP",
+            "mangledName": "$ss5ErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "WebKit",
+        "printedName": "WebKit",
+        "declKind": "Import",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "WebKit",
+        "printedName": "WebKit",
+        "declKind": "Import",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "WebKit",
+        "printedName": "WebKit",
+        "declKind": "Import",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "WebKit",
+        "printedName": "WebKit",
+        "declKind": "Import",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "WebKit",
+        "printedName": "WebKit",
+        "declKind": "Import",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CoreMotion",
+        "printedName": "CoreMotion",
+        "declKind": "Import",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CoreMotion",
+        "printedName": "CoreMotion",
+        "declKind": "Import",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CoreMotion",
+        "printedName": "CoreMotion",
+        "declKind": "Import",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "VKCaptchaSDK"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "CaptchaHandlingError",
+        "printedName": "CaptchaHandlingError",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "failedToCreateCaptchaData",
+            "printedName": "failedToCreateCaptchaData",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VKCaptchaSDK.CaptchaHandlingError.Type) -> VKCaptchaSDK.CaptchaHandlingError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CaptchaHandlingError",
+                    "printedName": "VKCaptchaSDK.CaptchaHandlingError",
+                    "usr": "s:12VKCaptchaSDK20CaptchaHandlingErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VKCaptchaSDK.CaptchaHandlingError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CaptchaHandlingError",
+                        "printedName": "VKCaptchaSDK.CaptchaHandlingError",
+                        "usr": "s:12VKCaptchaSDK20CaptchaHandlingErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12VKCaptchaSDK20CaptchaHandlingErrorO014failedToCreateC4DatayA2CmF",
+            "mangledName": "$s12VKCaptchaSDK20CaptchaHandlingErrorO014failedToCreateC4DatayA2CmF",
+            "moduleName": "VKCaptchaSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "noCaptcha",
+            "printedName": "noCaptcha",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VKCaptchaSDK.CaptchaHandlingError.Type) -> VKCaptchaSDK.CaptchaHandlingError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CaptchaHandlingError",
+                    "printedName": "VKCaptchaSDK.CaptchaHandlingError",
+                    "usr": "s:12VKCaptchaSDK20CaptchaHandlingErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VKCaptchaSDK.CaptchaHandlingError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CaptchaHandlingError",
+                        "printedName": "VKCaptchaSDK.CaptchaHandlingError",
+                        "usr": "s:12VKCaptchaSDK20CaptchaHandlingErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12VKCaptchaSDK20CaptchaHandlingErrorO02noC0yA2CmF",
+            "mangledName": "$s12VKCaptchaSDK20CaptchaHandlingErrorO02noC0yA2CmF",
+            "moduleName": "VKCaptchaSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "captchaError",
+            "printedName": "captchaError",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VKCaptchaSDK.CaptchaHandlingError.Type) -> (any Swift.Error) -> VKCaptchaSDK.CaptchaHandlingError",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(any Swift.Error) -> VKCaptchaSDK.CaptchaHandlingError",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CaptchaHandlingError",
+                        "printedName": "VKCaptchaSDK.CaptchaHandlingError",
+                        "usr": "s:12VKCaptchaSDK20CaptchaHandlingErrorO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Error",
+                        "printedName": "any Swift.Error",
+                        "usr": "s:s5ErrorP"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VKCaptchaSDK.CaptchaHandlingError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CaptchaHandlingError",
+                        "printedName": "VKCaptchaSDK.CaptchaHandlingError",
+                        "usr": "s:12VKCaptchaSDK20CaptchaHandlingErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12VKCaptchaSDK20CaptchaHandlingErrorO07captchaE0yACs0E0_pcACmF",
+            "mangledName": "$s12VKCaptchaSDK20CaptchaHandlingErrorO07captchaE0yACs0E0_pcACmF",
+            "moduleName": "VKCaptchaSDK"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:12VKCaptchaSDK20CaptchaHandlingErrorO",
+        "mangledName": "$s12VKCaptchaSDK20CaptchaHandlingErrorO",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Error",
+            "printedName": "Error",
+            "usr": "s:s5ErrorP",
+            "mangledName": "$ss5ErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "VKCaptchaType",
+        "printedName": "VKCaptchaType",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "domain",
+            "printedName": "domain",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VKCaptchaSDK.VKCaptchaType.Type) -> (Swift.String) -> VKCaptchaSDK.VKCaptchaType",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String) -> VKCaptchaSDK.VKCaptchaType",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "VKCaptchaType",
+                        "printedName": "VKCaptchaSDK.VKCaptchaType",
+                        "usr": "s:12VKCaptchaSDK0A4TypeO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VKCaptchaSDK.VKCaptchaType.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "VKCaptchaType",
+                        "printedName": "VKCaptchaSDK.VKCaptchaType",
+                        "usr": "s:12VKCaptchaSDK0A4TypeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12VKCaptchaSDK0A4TypeO6domainyACSScACmF",
+            "mangledName": "$s12VKCaptchaSDK0A4TypeO6domainyACSScACmF",
+            "moduleName": "VKCaptchaSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "default",
+            "printedName": "default",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VKCaptchaSDK.VKCaptchaType.Type) -> VKCaptchaSDK.VKCaptchaType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "VKCaptchaType",
+                    "printedName": "VKCaptchaSDK.VKCaptchaType",
+                    "usr": "s:12VKCaptchaSDK0A4TypeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VKCaptchaSDK.VKCaptchaType.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "VKCaptchaType",
+                        "printedName": "VKCaptchaSDK.VKCaptchaType",
+                        "usr": "s:12VKCaptchaSDK0A4TypeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12VKCaptchaSDK0A4TypeO7defaultyA2CmF",
+            "mangledName": "$s12VKCaptchaSDK0A4TypeO7defaultyA2CmF",
+            "moduleName": "VKCaptchaSDK"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:12VKCaptchaSDK0A4TypeO",
+        "mangledName": "$s12VKCaptchaSDK0A4TypeO",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "VKCaptchaData",
+        "printedName": "VKCaptchaData",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "type",
+            "printedName": "type",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "VKCaptchaType",
+                "printedName": "VKCaptchaSDK.VKCaptchaType",
+                "usr": "s:12VKCaptchaSDK0A4TypeO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12VKCaptchaSDK0A4DataV4typeAA0A4TypeOvp",
+            "mangledName": "$s12VKCaptchaSDK0A4DataV4typeAA0A4TypeOvp",
+            "moduleName": "VKCaptchaSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "VKCaptchaType",
+                    "printedName": "VKCaptchaSDK.VKCaptchaType",
+                    "usr": "s:12VKCaptchaSDK0A4TypeO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12VKCaptchaSDK0A4DataV4typeAA0A4TypeOvg",
+                "mangledName": "$s12VKCaptchaSDK0A4DataV4typeAA0A4TypeOvg",
+                "moduleName": "VKCaptchaSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:12VKCaptchaSDK0A4DataV",
+        "mangledName": "$s12VKCaptchaSDK0A4DataV",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "VKCaptchaToken",
+        "printedName": "VKCaptchaToken",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "value",
+            "printedName": "value",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12VKCaptchaSDK0A5TokenV5valueSSvp",
+            "mangledName": "$s12VKCaptchaSDK0A5TokenV5valueSSvp",
+            "moduleName": "VKCaptchaSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12VKCaptchaSDK0A5TokenV5valueSSvg",
+                "mangledName": "$s12VKCaptchaSDK0A5TokenV5valueSSvg",
+                "moduleName": "VKCaptchaSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "type",
+            "printedName": "type",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "VKCaptchaType",
+                "printedName": "VKCaptchaSDK.VKCaptchaType",
+                "usr": "s:12VKCaptchaSDK0A4TypeO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12VKCaptchaSDK0A5TokenV4typeAA0A4TypeOvp",
+            "mangledName": "$s12VKCaptchaSDK0A5TokenV4typeAA0A4TypeOvp",
+            "moduleName": "VKCaptchaSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "VKCaptchaType",
+                    "printedName": "VKCaptchaSDK.VKCaptchaType",
+                    "usr": "s:12VKCaptchaSDK0A4TypeO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12VKCaptchaSDK0A5TokenV4typeAA0A4TypeOvg",
+                "mangledName": "$s12VKCaptchaSDK0A5TokenV4typeAA0A4TypeOvg",
+                "moduleName": "VKCaptchaSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:12VKCaptchaSDK0A5TokenV",
+        "mangledName": "$s12VKCaptchaSDK0A5TokenV",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "VKCaptchaConstants",
+        "printedName": "VKCaptchaConstants",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "domainCaptchaHeaderName",
+            "printedName": "domainCaptchaHeaderName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12VKCaptchaSDK0A9ConstantsO23domainCaptchaHeaderNameSSvpZ",
+            "mangledName": "$s12VKCaptchaSDK0A9ConstantsO23domainCaptchaHeaderNameSSvpZ",
+            "moduleName": "VKCaptchaSDK",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12VKCaptchaSDK0A9ConstantsO23domainCaptchaHeaderNameSSvgZ",
+                "mangledName": "$s12VKCaptchaSDK0A9ConstantsO23domainCaptchaHeaderNameSSvgZ",
+                "moduleName": "VKCaptchaSDK",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "defaultCaptchaParamName",
+            "printedName": "defaultCaptchaParamName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12VKCaptchaSDK0A9ConstantsO23defaultCaptchaParamNameSSvpZ",
+            "mangledName": "$s12VKCaptchaSDK0A9ConstantsO23defaultCaptchaParamNameSSvpZ",
+            "moduleName": "VKCaptchaSDK",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12VKCaptchaSDK0A9ConstantsO23defaultCaptchaParamNameSSvgZ",
+                "mangledName": "$s12VKCaptchaSDK0A9ConstantsO23defaultCaptchaParamNameSSvgZ",
+                "moduleName": "VKCaptchaSDK",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:12VKCaptchaSDK0A9ConstantsO",
+        "mangledName": "$s12VKCaptchaSDK0A9ConstantsO",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "VKCaptchaHandler",
+        "printedName": "VKCaptchaHandler",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "VKCaptchaHandler",
+                "printedName": "VKCaptchaSDK.VKCaptchaHandler",
+                "usr": "s:12VKCaptchaSDK0A7HandlerC"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12VKCaptchaSDK0A7HandlerCACycfc",
+            "mangledName": "$s12VKCaptchaSDK0A7HandlerCACycfc",
+            "moduleName": "VKCaptchaSDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "getDomainToken",
+            "printedName": "getDomainToken(for:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "VKCaptchaSDK.VKCaptchaToken?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "VKCaptchaToken",
+                    "printedName": "VKCaptchaSDK.VKCaptchaToken",
+                    "usr": "s:12VKCaptchaSDK0A5TokenV"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12VKCaptchaSDK0A7HandlerC14getDomainToken3forAA0aF0VSgSS_tFZ",
+            "mangledName": "$s12VKCaptchaSDK0A7HandlerC14getDomainToken3forAA0aF0VSgSS_tFZ",
+            "moduleName": "VKCaptchaSDK",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "handleCaptcha",
+            "printedName": "handleCaptcha(from:responseHeaders:domain:with:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.Data?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.AnyHashable : Any]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.AnyHashable : Any]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AnyHashable",
+                        "printedName": "Swift.AnyHashable",
+                        "usr": "s:s11AnyHashableV"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VKCaptchaPresenter",
+                "printedName": "any VKCaptchaSDK.VKCaptchaPresenter",
+                "hasDefaultArg": true,
+                "usr": "s:12VKCaptchaSDK0A9PresenterP"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Result<VKCaptchaSDK.VKCaptchaToken, VKCaptchaSDK.CaptchaHandlingError>) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Result",
+                    "printedName": "Swift.Result<VKCaptchaSDK.VKCaptchaToken, VKCaptchaSDK.CaptchaHandlingError>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "VKCaptchaToken",
+                        "printedName": "VKCaptchaSDK.VKCaptchaToken",
+                        "usr": "s:12VKCaptchaSDK0A5TokenV"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CaptchaHandlingError",
+                        "printedName": "VKCaptchaSDK.CaptchaHandlingError",
+                        "usr": "s:12VKCaptchaSDK20CaptchaHandlingErrorO"
+                      }
+                    ],
+                    "usr": "s:s6ResultO"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12VKCaptchaSDK0A7HandlerC13handleCaptcha4from15responseHeaders6domain4with10completiony10Foundation4DataVSg_SDys11AnyHashableVypGSgSSAA0A9Presenter_pys6ResultOyAA0A5TokenVAA0E13HandlingErrorOGctF",
+            "mangledName": "$s12VKCaptchaSDK0A7HandlerC13handleCaptcha4from15responseHeaders6domain4with10completiony10Foundation4DataVSg_SDys11AnyHashableVypGSgSSAA0A9Presenter_pys6ResultOyAA0A5TokenVAA0E13HandlingErrorOGctF",
+            "moduleName": "VKCaptchaSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "handleCaptchaData",
+            "printedName": "handleCaptchaData(from:responseHeaders:domain:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Result",
+                "printedName": "Swift.Result<VKCaptchaSDK.VKCaptchaData, VKCaptchaSDK.CaptchaHandlingError>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "VKCaptchaData",
+                    "printedName": "VKCaptchaSDK.VKCaptchaData",
+                    "usr": "s:12VKCaptchaSDK0A4DataV"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CaptchaHandlingError",
+                    "printedName": "VKCaptchaSDK.CaptchaHandlingError",
+                    "usr": "s:12VKCaptchaSDK20CaptchaHandlingErrorO"
+                  }
+                ],
+                "usr": "s:s6ResultO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.Data?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.AnyHashable : Any]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.AnyHashable : Any]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AnyHashable",
+                        "printedName": "Swift.AnyHashable",
+                        "usr": "s:s11AnyHashableV"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12VKCaptchaSDK0A7HandlerC17handleCaptchaData4from15responseHeaders6domains6ResultOyAA0aF0VAA0E13HandlingErrorOG10Foundation0F0VSg_SDys11AnyHashableVypGSgSStF",
+            "mangledName": "$s12VKCaptchaSDK0A7HandlerC17handleCaptchaData4from15responseHeaders6domains6ResultOyAA0aF0VAA0E13HandlingErrorOG10Foundation0F0VSg_SDys11AnyHashableVypGSgSStF",
+            "moduleName": "VKCaptchaSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "openCaptcha",
+            "printedName": "openCaptcha(captchaData:presenter:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VKCaptchaData",
+                "printedName": "VKCaptchaSDK.VKCaptchaData",
+                "usr": "s:12VKCaptchaSDK0A4DataV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VKCaptchaPresenter",
+                "printedName": "any VKCaptchaSDK.VKCaptchaPresenter",
+                "hasDefaultArg": true,
+                "usr": "s:12VKCaptchaSDK0A9PresenterP"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Result<VKCaptchaSDK.VKCaptchaToken, VKCaptchaSDK.CaptchaHandlingError>) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Result",
+                    "printedName": "Swift.Result<VKCaptchaSDK.VKCaptchaToken, VKCaptchaSDK.CaptchaHandlingError>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "VKCaptchaToken",
+                        "printedName": "VKCaptchaSDK.VKCaptchaToken",
+                        "usr": "s:12VKCaptchaSDK0A5TokenV"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CaptchaHandlingError",
+                        "printedName": "VKCaptchaSDK.CaptchaHandlingError",
+                        "usr": "s:12VKCaptchaSDK20CaptchaHandlingErrorO"
+                      }
+                    ],
+                    "usr": "s:s6ResultO"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12VKCaptchaSDK0A7HandlerC11openCaptcha11captchaData9presenter10completionyAA0aG0V_AA0A9Presenter_pys6ResultOyAA0A5TokenVAA0E13HandlingErrorOGctF",
+            "mangledName": "$s12VKCaptchaSDK0A7HandlerC11openCaptcha11captchaData9presenter10completionyAA0aG0V_AA0A9Presenter_pys6ResultOyAA0A5TokenVAA0E13HandlingErrorOGctF",
+            "moduleName": "VKCaptchaSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getCaptchaViewController",
+            "printedName": "getCaptchaViewController(captchaData:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIViewController?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIViewController",
+                    "printedName": "UIKit.UIViewController",
+                    "usr": "c:objc(cs)UIViewController"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VKCaptchaData",
+                "printedName": "VKCaptchaSDK.VKCaptchaData",
+                "usr": "s:12VKCaptchaSDK0A4DataV"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Result<VKCaptchaSDK.VKCaptchaToken, VKCaptchaSDK.CaptchaHandlingError>) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Result",
+                    "printedName": "Swift.Result<VKCaptchaSDK.VKCaptchaToken, VKCaptchaSDK.CaptchaHandlingError>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "VKCaptchaToken",
+                        "printedName": "VKCaptchaSDK.VKCaptchaToken",
+                        "usr": "s:12VKCaptchaSDK0A5TokenV"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CaptchaHandlingError",
+                        "printedName": "VKCaptchaSDK.CaptchaHandlingError",
+                        "usr": "s:12VKCaptchaSDK20CaptchaHandlingErrorO"
+                      }
+                    ],
+                    "usr": "s:s6ResultO"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12VKCaptchaSDK0A7HandlerC24getCaptchaViewController11captchaData10completionSo06UIViewG0CSgAA0aI0V_ys6ResultOyAA0A5TokenVAA0E13HandlingErrorOGctF",
+            "mangledName": "$s12VKCaptchaSDK0A7HandlerC24getCaptchaViewController11captchaData10completionSo06UIViewG0CSgAA0aI0V_ys6ResultOyAA0A5TokenVAA0E13HandlingErrorOGctF",
+            "moduleName": "VKCaptchaSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:12VKCaptchaSDK0A7HandlerC",
+        "mangledName": "$s12VKCaptchaSDK0A7HandlerC",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "Final",
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CoreMotion",
+        "printedName": "CoreMotion",
+        "declKind": "Import",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "CaptchaLanguage",
+        "printedName": "CaptchaLanguage",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "russian",
+            "printedName": "russian",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VKCaptchaSDK.CaptchaLanguage.Type) -> VKCaptchaSDK.CaptchaLanguage",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CaptchaLanguage",
+                    "printedName": "VKCaptchaSDK.CaptchaLanguage",
+                    "usr": "s:12VKCaptchaSDK15CaptchaLanguageO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VKCaptchaSDK.CaptchaLanguage.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CaptchaLanguage",
+                        "printedName": "VKCaptchaSDK.CaptchaLanguage",
+                        "usr": "s:12VKCaptchaSDK15CaptchaLanguageO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12VKCaptchaSDK15CaptchaLanguageO7russianyA2CmF",
+            "mangledName": "$s12VKCaptchaSDK15CaptchaLanguageO7russianyA2CmF",
+            "moduleName": "VKCaptchaSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "ukrainian",
+            "printedName": "ukrainian",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VKCaptchaSDK.CaptchaLanguage.Type) -> VKCaptchaSDK.CaptchaLanguage",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CaptchaLanguage",
+                    "printedName": "VKCaptchaSDK.CaptchaLanguage",
+                    "usr": "s:12VKCaptchaSDK15CaptchaLanguageO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VKCaptchaSDK.CaptchaLanguage.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CaptchaLanguage",
+                        "printedName": "VKCaptchaSDK.CaptchaLanguage",
+                        "usr": "s:12VKCaptchaSDK15CaptchaLanguageO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12VKCaptchaSDK15CaptchaLanguageO9ukrainianyA2CmF",
+            "mangledName": "$s12VKCaptchaSDK15CaptchaLanguageO9ukrainianyA2CmF",
+            "moduleName": "VKCaptchaSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "english",
+            "printedName": "english",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VKCaptchaSDK.CaptchaLanguage.Type) -> VKCaptchaSDK.CaptchaLanguage",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CaptchaLanguage",
+                    "printedName": "VKCaptchaSDK.CaptchaLanguage",
+                    "usr": "s:12VKCaptchaSDK15CaptchaLanguageO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VKCaptchaSDK.CaptchaLanguage.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CaptchaLanguage",
+                        "printedName": "VKCaptchaSDK.CaptchaLanguage",
+                        "usr": "s:12VKCaptchaSDK15CaptchaLanguageO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12VKCaptchaSDK15CaptchaLanguageO7englishyA2CmF",
+            "mangledName": "$s12VKCaptchaSDK15CaptchaLanguageO7englishyA2CmF",
+            "moduleName": "VKCaptchaSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "spanish",
+            "printedName": "spanish",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VKCaptchaSDK.CaptchaLanguage.Type) -> VKCaptchaSDK.CaptchaLanguage",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CaptchaLanguage",
+                    "printedName": "VKCaptchaSDK.CaptchaLanguage",
+                    "usr": "s:12VKCaptchaSDK15CaptchaLanguageO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VKCaptchaSDK.CaptchaLanguage.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CaptchaLanguage",
+                        "printedName": "VKCaptchaSDK.CaptchaLanguage",
+                        "usr": "s:12VKCaptchaSDK15CaptchaLanguageO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12VKCaptchaSDK15CaptchaLanguageO7spanishyA2CmF",
+            "mangledName": "$s12VKCaptchaSDK15CaptchaLanguageO7spanishyA2CmF",
+            "moduleName": "VKCaptchaSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "german",
+            "printedName": "german",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VKCaptchaSDK.CaptchaLanguage.Type) -> VKCaptchaSDK.CaptchaLanguage",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CaptchaLanguage",
+                    "printedName": "VKCaptchaSDK.CaptchaLanguage",
+                    "usr": "s:12VKCaptchaSDK15CaptchaLanguageO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VKCaptchaSDK.CaptchaLanguage.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CaptchaLanguage",
+                        "printedName": "VKCaptchaSDK.CaptchaLanguage",
+                        "usr": "s:12VKCaptchaSDK15CaptchaLanguageO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12VKCaptchaSDK15CaptchaLanguageO6germanyA2CmF",
+            "mangledName": "$s12VKCaptchaSDK15CaptchaLanguageO6germanyA2CmF",
+            "moduleName": "VKCaptchaSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "polish",
+            "printedName": "polish",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VKCaptchaSDK.CaptchaLanguage.Type) -> VKCaptchaSDK.CaptchaLanguage",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CaptchaLanguage",
+                    "printedName": "VKCaptchaSDK.CaptchaLanguage",
+                    "usr": "s:12VKCaptchaSDK15CaptchaLanguageO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VKCaptchaSDK.CaptchaLanguage.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CaptchaLanguage",
+                        "printedName": "VKCaptchaSDK.CaptchaLanguage",
+                        "usr": "s:12VKCaptchaSDK15CaptchaLanguageO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12VKCaptchaSDK15CaptchaLanguageO6polishyA2CmF",
+            "mangledName": "$s12VKCaptchaSDK15CaptchaLanguageO6polishyA2CmF",
+            "moduleName": "VKCaptchaSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "french",
+            "printedName": "french",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VKCaptchaSDK.CaptchaLanguage.Type) -> VKCaptchaSDK.CaptchaLanguage",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CaptchaLanguage",
+                    "printedName": "VKCaptchaSDK.CaptchaLanguage",
+                    "usr": "s:12VKCaptchaSDK15CaptchaLanguageO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VKCaptchaSDK.CaptchaLanguage.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CaptchaLanguage",
+                        "printedName": "VKCaptchaSDK.CaptchaLanguage",
+                        "usr": "s:12VKCaptchaSDK15CaptchaLanguageO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12VKCaptchaSDK15CaptchaLanguageO6frenchyA2CmF",
+            "mangledName": "$s12VKCaptchaSDK15CaptchaLanguageO6frenchyA2CmF",
+            "moduleName": "VKCaptchaSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "turkish",
+            "printedName": "turkish",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VKCaptchaSDK.CaptchaLanguage.Type) -> VKCaptchaSDK.CaptchaLanguage",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CaptchaLanguage",
+                    "printedName": "VKCaptchaSDK.CaptchaLanguage",
+                    "usr": "s:12VKCaptchaSDK15CaptchaLanguageO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VKCaptchaSDK.CaptchaLanguage.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CaptchaLanguage",
+                        "printedName": "VKCaptchaSDK.CaptchaLanguage",
+                        "usr": "s:12VKCaptchaSDK15CaptchaLanguageO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12VKCaptchaSDK15CaptchaLanguageO7turkishyA2CmF",
+            "mangledName": "$s12VKCaptchaSDK15CaptchaLanguageO7turkishyA2CmF",
+            "moduleName": "VKCaptchaSDK"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "VKCaptchaSDK.CaptchaLanguage?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CaptchaLanguage",
+                    "printedName": "VKCaptchaSDK.CaptchaLanguage",
+                    "usr": "s:12VKCaptchaSDK15CaptchaLanguageO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12VKCaptchaSDK15CaptchaLanguageO8rawValueACSgSS_tcfc",
+            "mangledName": "$s12VKCaptchaSDK15CaptchaLanguageO8rawValueACSgSS_tcfc",
+            "moduleName": "VKCaptchaSDK",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12VKCaptchaSDK15CaptchaLanguageO8rawValueSSvp",
+            "mangledName": "$s12VKCaptchaSDK15CaptchaLanguageO8rawValueSSvp",
+            "moduleName": "VKCaptchaSDK",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12VKCaptchaSDK15CaptchaLanguageO8rawValueSSvg",
+                "mangledName": "$s12VKCaptchaSDK15CaptchaLanguageO8rawValueSSvg",
+                "moduleName": "VKCaptchaSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "allCases",
+            "printedName": "allCases",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[VKCaptchaSDK.CaptchaLanguage]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CaptchaLanguage",
+                    "printedName": "VKCaptchaSDK.CaptchaLanguage",
+                    "usr": "s:12VKCaptchaSDK15CaptchaLanguageO"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12VKCaptchaSDK15CaptchaLanguageO8allCasesSayACGvpZ",
+            "mangledName": "$s12VKCaptchaSDK15CaptchaLanguageO8allCasesSayACGvpZ",
+            "moduleName": "VKCaptchaSDK",
+            "static": true,
+            "implicit": true,
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[VKCaptchaSDK.CaptchaLanguage]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CaptchaLanguage",
+                        "printedName": "VKCaptchaSDK.CaptchaLanguage",
+                        "usr": "s:12VKCaptchaSDK15CaptchaLanguageO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12VKCaptchaSDK15CaptchaLanguageO8allCasesSayACGvgZ",
+                "mangledName": "$s12VKCaptchaSDK15CaptchaLanguageO8allCasesSayACGvgZ",
+                "moduleName": "VKCaptchaSDK",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:12VKCaptchaSDK15CaptchaLanguageO",
+        "mangledName": "$s12VKCaptchaSDK15CaptchaLanguageO",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "enumRawTypeName": "String",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CaseIterable",
+            "printedName": "CaseIterable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "AllCases",
+                "printedName": "AllCases",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[VKCaptchaSDK.CaptchaLanguage]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CaptchaLanguage",
+                        "printedName": "VKCaptchaSDK.CaptchaLanguage",
+                        "usr": "s:12VKCaptchaSDK15CaptchaLanguageO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s12CaseIterableP",
+            "mangledName": "$ss12CaseIterableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SafariServices",
+        "printedName": "SafariServices",
+        "declKind": "Import",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "WebKit",
+        "printedName": "WebKit",
+        "declKind": "Import",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "Preconcurrency"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "CaptchaTheme",
+        "printedName": "CaptchaTheme",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "light",
+            "printedName": "light",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VKCaptchaSDK.CaptchaTheme.Type) -> VKCaptchaSDK.CaptchaTheme",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CaptchaTheme",
+                    "printedName": "VKCaptchaSDK.CaptchaTheme",
+                    "usr": "s:12VKCaptchaSDK12CaptchaThemeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VKCaptchaSDK.CaptchaTheme.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CaptchaTheme",
+                        "printedName": "VKCaptchaSDK.CaptchaTheme",
+                        "usr": "s:12VKCaptchaSDK12CaptchaThemeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12VKCaptchaSDK12CaptchaThemeO5lightyA2CmF",
+            "mangledName": "$s12VKCaptchaSDK12CaptchaThemeO5lightyA2CmF",
+            "moduleName": "VKCaptchaSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "dark",
+            "printedName": "dark",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VKCaptchaSDK.CaptchaTheme.Type) -> VKCaptchaSDK.CaptchaTheme",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CaptchaTheme",
+                    "printedName": "VKCaptchaSDK.CaptchaTheme",
+                    "usr": "s:12VKCaptchaSDK12CaptchaThemeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VKCaptchaSDK.CaptchaTheme.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CaptchaTheme",
+                        "printedName": "VKCaptchaSDK.CaptchaTheme",
+                        "usr": "s:12VKCaptchaSDK12CaptchaThemeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12VKCaptchaSDK12CaptchaThemeO4darkyA2CmF",
+            "mangledName": "$s12VKCaptchaSDK12CaptchaThemeO4darkyA2CmF",
+            "moduleName": "VKCaptchaSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "system",
+            "printedName": "system",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VKCaptchaSDK.CaptchaTheme.Type) -> VKCaptchaSDK.CaptchaTheme",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CaptchaTheme",
+                    "printedName": "VKCaptchaSDK.CaptchaTheme",
+                    "usr": "s:12VKCaptchaSDK12CaptchaThemeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VKCaptchaSDK.CaptchaTheme.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CaptchaTheme",
+                        "printedName": "VKCaptchaSDK.CaptchaTheme",
+                        "usr": "s:12VKCaptchaSDK12CaptchaThemeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12VKCaptchaSDK12CaptchaThemeO6systemyA2CmF",
+            "mangledName": "$s12VKCaptchaSDK12CaptchaThemeO6systemyA2CmF",
+            "moduleName": "VKCaptchaSDK"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CaptchaTheme",
+                "printedName": "VKCaptchaSDK.CaptchaTheme",
+                "usr": "s:12VKCaptchaSDK12CaptchaThemeO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CaptchaTheme",
+                "printedName": "VKCaptchaSDK.CaptchaTheme",
+                "usr": "s:12VKCaptchaSDK12CaptchaThemeO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12VKCaptchaSDK12CaptchaThemeO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s12VKCaptchaSDK12CaptchaThemeO2eeoiySbAC_ACtFZ",
+            "moduleName": "VKCaptchaSDK",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12VKCaptchaSDK12CaptchaThemeO9hashValueSivp",
+            "mangledName": "$s12VKCaptchaSDK12CaptchaThemeO9hashValueSivp",
+            "moduleName": "VKCaptchaSDK",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12VKCaptchaSDK12CaptchaThemeO9hashValueSivg",
+                "mangledName": "$s12VKCaptchaSDK12CaptchaThemeO9hashValueSivg",
+                "moduleName": "VKCaptchaSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12VKCaptchaSDK12CaptchaThemeO4hash4intoys6HasherVz_tF",
+            "mangledName": "$s12VKCaptchaSDK12CaptchaThemeO4hash4intoys6HasherVz_tF",
+            "moduleName": "VKCaptchaSDK",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:12VKCaptchaSDK12CaptchaThemeO",
+        "mangledName": "$s12VKCaptchaSDK12CaptchaThemeO",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "VKCaptchaConfiguration",
+        "printedName": "VKCaptchaConfiguration",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(url:theme:language:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "VKCaptchaConfiguration",
+                "printedName": "VKCaptchaSDK.VKCaptchaConfiguration",
+                "usr": "s:12VKCaptchaSDK0A13ConfigurationV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CaptchaTheme",
+                "printedName": "VKCaptchaSDK.CaptchaTheme",
+                "hasDefaultArg": true,
+                "usr": "s:12VKCaptchaSDK12CaptchaThemeO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "VKCaptchaSDK.CaptchaLanguage?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CaptchaLanguage",
+                    "printedName": "VKCaptchaSDK.CaptchaLanguage",
+                    "usr": "s:12VKCaptchaSDK15CaptchaLanguageO"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12VKCaptchaSDK0A13ConfigurationV3url5theme8languageAC10Foundation3URLV_AA12CaptchaThemeOAA0I8LanguageOSgtcfc",
+            "mangledName": "$s12VKCaptchaSDK0A13ConfigurationV3url5theme8languageAC10Foundation3URLV_AA12CaptchaThemeOAA0I8LanguageOSgtcfc",
+            "moduleName": "VKCaptchaSDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:12VKCaptchaSDK0A13ConfigurationV",
+        "mangledName": "$s12VKCaptchaSDK0A13ConfigurationV",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "VKCaptchaPresentationStyle",
+        "printedName": "VKCaptchaPresentationStyle",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "modal",
+            "printedName": "modal",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VKCaptchaSDK.VKCaptchaPresentationStyle.Type) -> VKCaptchaSDK.VKCaptchaPresentationStyle",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "VKCaptchaPresentationStyle",
+                    "printedName": "VKCaptchaSDK.VKCaptchaPresentationStyle",
+                    "usr": "s:12VKCaptchaSDK0A17PresentationStyleO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VKCaptchaSDK.VKCaptchaPresentationStyle.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "VKCaptchaPresentationStyle",
+                        "printedName": "VKCaptchaSDK.VKCaptchaPresentationStyle",
+                        "usr": "s:12VKCaptchaSDK0A17PresentationStyleO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12VKCaptchaSDK0A17PresentationStyleO5modalyA2CmF",
+            "mangledName": "$s12VKCaptchaSDK0A17PresentationStyleO5modalyA2CmF",
+            "moduleName": "VKCaptchaSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "push",
+            "printedName": "push",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VKCaptchaSDK.VKCaptchaPresentationStyle.Type) -> VKCaptchaSDK.VKCaptchaPresentationStyle",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "VKCaptchaPresentationStyle",
+                    "printedName": "VKCaptchaSDK.VKCaptchaPresentationStyle",
+                    "usr": "s:12VKCaptchaSDK0A17PresentationStyleO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VKCaptchaSDK.VKCaptchaPresentationStyle.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "VKCaptchaPresentationStyle",
+                        "printedName": "VKCaptchaSDK.VKCaptchaPresentationStyle",
+                        "usr": "s:12VKCaptchaSDK0A17PresentationStyleO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12VKCaptchaSDK0A17PresentationStyleO4pushyA2CmF",
+            "mangledName": "$s12VKCaptchaSDK0A17PresentationStyleO4pushyA2CmF",
+            "moduleName": "VKCaptchaSDK"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "VKCaptchaSDK.VKCaptchaPresentationStyle?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "VKCaptchaPresentationStyle",
+                    "printedName": "VKCaptchaSDK.VKCaptchaPresentationStyle",
+                    "usr": "s:12VKCaptchaSDK0A17PresentationStyleO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12VKCaptchaSDK0A17PresentationStyleO8rawValueACSgSi_tcfc",
+            "mangledName": "$s12VKCaptchaSDK0A17PresentationStyleO8rawValueACSgSi_tcfc",
+            "moduleName": "VKCaptchaSDK",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12VKCaptchaSDK0A17PresentationStyleO8rawValueSivp",
+            "mangledName": "$s12VKCaptchaSDK0A17PresentationStyleO8rawValueSivp",
+            "moduleName": "VKCaptchaSDK",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12VKCaptchaSDK0A17PresentationStyleO8rawValueSivg",
+                "mangledName": "$s12VKCaptchaSDK0A17PresentationStyleO8rawValueSivg",
+                "moduleName": "VKCaptchaSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:12VKCaptchaSDK0A17PresentationStyleO",
+        "mangledName": "$s12VKCaptchaSDK0A17PresentationStyleO",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "enumRawTypeName": "Int",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "VKCaptchaPresenter",
+        "printedName": "VKCaptchaPresenter",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "presentingViewController",
+            "printedName": "presentingViewController",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIViewController?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIViewController",
+                    "printedName": "UIKit.UIViewController",
+                    "usr": "c:objc(cs)UIViewController"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12VKCaptchaSDK0A9PresenterP24presentingViewControllerSo06UIViewF0CSgvp",
+            "mangledName": "$s12VKCaptchaSDK0A9PresenterP24presentingViewControllerSo06UIViewF0CSgvp",
+            "moduleName": "VKCaptchaSDK",
+            "protocolReq": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "UIKit.UIViewController?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UIViewController",
+                        "printedName": "UIKit.UIViewController",
+                        "usr": "c:objc(cs)UIViewController"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12VKCaptchaSDK0A9PresenterP24presentingViewControllerSo06UIViewF0CSgvg",
+                "mangledName": "$s12VKCaptchaSDK0A9PresenterP24presentingViewControllerSo06UIViewF0CSgvg",
+                "moduleName": "VKCaptchaSDK",
+                "genericSig": "<τ_0_0 where τ_0_0 : VKCaptchaSDK.VKCaptchaPresenter>",
+                "sugared_genericSig": "<Self where Self : VKCaptchaSDK.VKCaptchaPresenter>",
+                "protocolReq": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "navigate",
+            "printedName": "navigate(viewController:presentationStyle:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewController",
+                "printedName": "UIKit.UIViewController",
+                "usr": "c:objc(cs)UIViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VKCaptchaPresentationStyle",
+                "printedName": "VKCaptchaSDK.VKCaptchaPresentationStyle",
+                "usr": "s:12VKCaptchaSDK0A17PresentationStyleO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12VKCaptchaSDK0A9PresenterP8navigate14viewController17presentationStyleySo06UIViewF0C_AA0a12PresentationH0OtF",
+            "mangledName": "$s12VKCaptchaSDK0A9PresenterP8navigate14viewController17presentationStyleySo06UIViewF0C_AA0a12PresentationH0OtF",
+            "moduleName": "VKCaptchaSDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : VKCaptchaSDK.VKCaptchaPresenter>",
+            "sugared_genericSig": "<Self where Self : VKCaptchaSDK.VKCaptchaPresenter>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "dismiss",
+            "printedName": "dismiss(viewController:animated:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewController",
+                "printedName": "UIKit.UIViewController",
+                "usr": "c:objc(cs)UIViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(() -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "() -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12VKCaptchaSDK0A9PresenterP7dismiss14viewController8animated10completionySo06UIViewF0C_SbyycSgtF",
+            "mangledName": "$s12VKCaptchaSDK0A9PresenterP7dismiss14viewController8animated10completionySo06UIViewF0C_SbyycSgtF",
+            "moduleName": "VKCaptchaSDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : VKCaptchaSDK.VKCaptchaPresenter>",
+            "sugared_genericSig": "<Self where Self : VKCaptchaSDK.VKCaptchaPresenter>",
+            "protocolReq": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "dismiss",
+            "printedName": "dismiss(viewController:animated:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewController",
+                "printedName": "UIKit.UIViewController",
+                "usr": "c:objc(cs)UIViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(() -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "() -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12VKCaptchaSDK0A9PresenterPAAE7dismiss14viewController8animated10completionySo06UIViewF0C_SbyycSgtF",
+            "mangledName": "$s12VKCaptchaSDK0A9PresenterPAAE7dismiss14viewController8animated10completionySo06UIViewF0C_SbyycSgtF",
+            "moduleName": "VKCaptchaSDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : VKCaptchaSDK.VKCaptchaPresenter>",
+            "sugared_genericSig": "<Self where Self : VKCaptchaSDK.VKCaptchaPresenter>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:12VKCaptchaSDK0A9PresenterP",
+        "mangledName": "$s12VKCaptchaSDK0A9PresenterP",
+        "moduleName": "VKCaptchaSDK",
+        "genericSig": "<τ_0_0 : AnyObject>",
+        "sugared_genericSig": "<Self : AnyObject>",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "VKCaptchaPresenterDefault",
+        "printedName": "VKCaptchaPresenterDefault",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "presentingViewController",
+            "printedName": "presentingViewController",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIViewController?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIViewController",
+                    "printedName": "UIKit.UIViewController",
+                    "usr": "c:objc(cs)UIViewController"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12VKCaptchaSDK0A16PresenterDefaultC24presentingViewControllerSo06UIViewG0CSgvp",
+            "mangledName": "$s12VKCaptchaSDK0A16PresenterDefaultC24presentingViewControllerSo06UIViewG0CSgvp",
+            "moduleName": "VKCaptchaSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "UIKit.UIViewController?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UIViewController",
+                        "printedName": "UIKit.UIViewController",
+                        "usr": "c:objc(cs)UIViewController"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12VKCaptchaSDK0A16PresenterDefaultC24presentingViewControllerSo06UIViewG0CSgvg",
+                "mangledName": "$s12VKCaptchaSDK0A16PresenterDefaultC24presentingViewControllerSo06UIViewG0CSgvg",
+                "moduleName": "VKCaptchaSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "UIKit.UIViewController?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UIViewController",
+                        "printedName": "UIKit.UIViewController",
+                        "usr": "c:objc(cs)UIViewController"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12VKCaptchaSDK0A16PresenterDefaultC24presentingViewControllerSo06UIViewG0CSgvs",
+                "mangledName": "$s12VKCaptchaSDK0A16PresenterDefaultC24presentingViewControllerSo06UIViewG0CSgvs",
+                "moduleName": "VKCaptchaSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12VKCaptchaSDK0A16PresenterDefaultC24presentingViewControllerSo06UIViewG0CSgvM",
+                "mangledName": "$s12VKCaptchaSDK0A16PresenterDefaultC24presentingViewControllerSo06UIViewG0CSgvM",
+                "moduleName": "VKCaptchaSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(presentingViewController:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "VKCaptchaPresenterDefault",
+                "printedName": "VKCaptchaSDK.VKCaptchaPresenterDefault",
+                "usr": "c:@M@VKCaptchaSDK@objc(cs)VKCaptchaPresenterDefault"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewController",
+                "printedName": "UIKit.UIViewController",
+                "usr": "c:objc(cs)UIViewController"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12VKCaptchaSDK0A16PresenterDefaultC24presentingViewControllerACSo06UIViewG0C_tcfc",
+            "mangledName": "$s12VKCaptchaSDK0A16PresenterDefaultC24presentingViewControllerACSo06UIViewG0C_tcfc",
+            "moduleName": "VKCaptchaSDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "navigate",
+            "printedName": "navigate(viewController:presentationStyle:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewController",
+                "printedName": "UIKit.UIViewController",
+                "usr": "c:objc(cs)UIViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VKCaptchaPresentationStyle",
+                "printedName": "VKCaptchaSDK.VKCaptchaPresentationStyle",
+                "usr": "s:12VKCaptchaSDK0A17PresentationStyleO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12VKCaptchaSDK0A16PresenterDefaultC8navigate14viewController17presentationStyleySo06UIViewG0C_AA0a12PresentationI0OtF",
+            "mangledName": "$s12VKCaptchaSDK0A16PresenterDefaultC8navigate14viewController17presentationStyleySo06UIViewG0C_AA0a12PresentationI0OtF",
+            "moduleName": "VKCaptchaSDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "VKCaptchaPresenterDefault",
+                "printedName": "VKCaptchaSDK.VKCaptchaPresenterDefault",
+                "usr": "c:@M@VKCaptchaSDK@objc(cs)VKCaptchaPresenterDefault"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@VKCaptchaSDK@objc(cs)VKCaptchaPresenterDefault(im)init",
+            "mangledName": "$s12VKCaptchaSDK0A16PresenterDefaultCACycfc",
+            "moduleName": "VKCaptchaSDK",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@VKCaptchaSDK@objc(cs)VKCaptchaPresenterDefault",
+        "mangledName": "$s12VKCaptchaSDK0A16PresenterDefaultC",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "VKCaptchaPresenter",
+            "printedName": "VKCaptchaPresenter",
+            "usr": "s:12VKCaptchaSDK0A9PresenterP",
+            "mangledName": "$s12VKCaptchaSDK0A9PresenterP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "VKCaptchaNewUIWindowPresenter",
+        "printedName": "VKCaptchaNewUIWindowPresenter",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "presentingViewController",
+            "printedName": "presentingViewController",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIViewController?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIViewController",
+                    "printedName": "UIKit.UIViewController",
+                    "usr": "c:objc(cs)UIViewController"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12VKCaptchaSDK0A20NewUIWindowPresenterC24presentingViewControllerSo06UIViewH0CSgvp",
+            "mangledName": "$s12VKCaptchaSDK0A20NewUIWindowPresenterC24presentingViewControllerSo06UIViewH0CSgvp",
+            "moduleName": "VKCaptchaSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "UIKit.UIViewController?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UIViewController",
+                        "printedName": "UIKit.UIViewController",
+                        "usr": "c:objc(cs)UIViewController"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12VKCaptchaSDK0A20NewUIWindowPresenterC24presentingViewControllerSo06UIViewH0CSgvg",
+                "mangledName": "$s12VKCaptchaSDK0A20NewUIWindowPresenterC24presentingViewControllerSo06UIViewH0CSgvg",
+                "moduleName": "VKCaptchaSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "UIKit.UIViewController?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UIViewController",
+                        "printedName": "UIKit.UIViewController",
+                        "usr": "c:objc(cs)UIViewController"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12VKCaptchaSDK0A20NewUIWindowPresenterC24presentingViewControllerSo06UIViewH0CSgvs",
+                "mangledName": "$s12VKCaptchaSDK0A20NewUIWindowPresenterC24presentingViewControllerSo06UIViewH0CSgvs",
+                "moduleName": "VKCaptchaSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12VKCaptchaSDK0A20NewUIWindowPresenterC24presentingViewControllerSo06UIViewH0CSgvM",
+                "mangledName": "$s12VKCaptchaSDK0A20NewUIWindowPresenterC24presentingViewControllerSo06UIViewH0CSgvM",
+                "moduleName": "VKCaptchaSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "VKCaptchaNewUIWindowPresenter",
+                "printedName": "VKCaptchaSDK.VKCaptchaNewUIWindowPresenter",
+                "usr": "c:@M@VKCaptchaSDK@objc(cs)VKCaptchaNewUIWindowPresenter"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@VKCaptchaSDK@objc(cs)VKCaptchaNewUIWindowPresenter(im)init",
+            "mangledName": "$s12VKCaptchaSDK0A20NewUIWindowPresenterCACycfc",
+            "moduleName": "VKCaptchaSDK",
+            "overriding": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override",
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "navigate",
+            "printedName": "navigate(viewController:presentationStyle:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewController",
+                "printedName": "UIKit.UIViewController",
+                "usr": "c:objc(cs)UIViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VKCaptchaPresentationStyle",
+                "printedName": "VKCaptchaSDK.VKCaptchaPresentationStyle",
+                "usr": "s:12VKCaptchaSDK0A17PresentationStyleO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12VKCaptchaSDK0A20NewUIWindowPresenterC8navigate14viewController17presentationStyleySo06UIViewH0C_AA0a12PresentationJ0OtF",
+            "mangledName": "$s12VKCaptchaSDK0A20NewUIWindowPresenterC8navigate14viewController17presentationStyleySo06UIViewH0C_AA0a12PresentationJ0OtF",
+            "moduleName": "VKCaptchaSDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "dismiss",
+            "printedName": "dismiss(viewController:animated:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewController",
+                "printedName": "UIKit.UIViewController",
+                "usr": "c:objc(cs)UIViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(() -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "() -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12VKCaptchaSDK0A20NewUIWindowPresenterC7dismiss14viewController8animated10completionySo06UIViewH0C_SbyycSgtF",
+            "mangledName": "$s12VKCaptchaSDK0A20NewUIWindowPresenterC7dismiss14viewController8animated10completionySo06UIViewH0C_SbyycSgtF",
+            "moduleName": "VKCaptchaSDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@VKCaptchaSDK@objc(cs)VKCaptchaNewUIWindowPresenter",
+        "mangledName": "$s12VKCaptchaSDK0A20NewUIWindowPresenterC",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "VKCaptchaPresenter",
+            "printedName": "VKCaptchaPresenter",
+            "usr": "s:12VKCaptchaSDK0A9PresenterP",
+            "mangledName": "$s12VKCaptchaSDK0A9PresenterP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "VKCaptcha",
+        "printedName": "VKCaptcha",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(configuration:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "VKCaptcha",
+                "printedName": "VKCaptchaSDK.VKCaptcha",
+                "usr": "c:@M@VKCaptchaSDK@objc(cs)VKCaptcha"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VKCaptchaConfiguration",
+                "printedName": "VKCaptchaSDK.VKCaptchaConfiguration",
+                "usr": "s:12VKCaptchaSDK0A13ConfigurationV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12VKCaptchaSDK0A0C13configurationAcA0A13ConfigurationV_tcfc",
+            "mangledName": "$s12VKCaptchaSDK0A0C13configurationAcA0A13ConfigurationV_tcfc",
+            "moduleName": "VKCaptchaSDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "getHitmanToken",
+            "printedName": "getHitmanToken(for:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12VKCaptchaSDK0A0C14getHitmanToken3forSSSgSS_tFZ",
+            "mangledName": "$s12VKCaptchaSDK0A0C14getHitmanToken3forSSSgSS_tFZ",
+            "moduleName": "VKCaptchaSDK",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getCaptchaViewController",
+            "printedName": "getCaptchaViewController(completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewController",
+                "printedName": "UIKit.UIViewController",
+                "usr": "c:objc(cs)UIViewController"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Result<Swift.String, any Swift.Error>) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Result",
+                    "printedName": "Swift.Result<Swift.String, any Swift.Error>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Error",
+                        "printedName": "any Swift.Error",
+                        "usr": "s:s5ErrorP"
+                      }
+                    ],
+                    "usr": "s:s6ResultO"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12VKCaptchaSDK0A0C24getCaptchaViewController10completionSo06UIViewF0Cys6ResultOySSs5Error_pGc_tF",
+            "mangledName": "$s12VKCaptchaSDK0A0C24getCaptchaViewController10completionSo06UIViewF0Cys6ResultOySSs5Error_pGc_tF",
+            "moduleName": "VKCaptchaSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "openCaptcha",
+            "printedName": "openCaptcha(presenter:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VKCaptchaPresenter",
+                "printedName": "any VKCaptchaSDK.VKCaptchaPresenter",
+                "usr": "s:12VKCaptchaSDK0A9PresenterP"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Result<Swift.String, any Swift.Error>) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Result",
+                    "printedName": "Swift.Result<Swift.String, any Swift.Error>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Error",
+                        "printedName": "any Swift.Error",
+                        "usr": "s:s5ErrorP"
+                      }
+                    ],
+                    "usr": "s:s6ResultO"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12VKCaptchaSDK0A0C11openCaptcha9presenter10completionyAA0A9Presenter_p_ys6ResultOySSs5Error_pGctF",
+            "mangledName": "$s12VKCaptchaSDK0A0C11openCaptcha9presenter10completionyAA0A9Presenter_p_ys6ResultOySSs5Error_pGctF",
+            "moduleName": "VKCaptchaSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "passChallenge",
+            "printedName": "passChallenge(presenter:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VKCaptchaPresenter",
+                "printedName": "any VKCaptchaSDK.VKCaptchaPresenter",
+                "usr": "s:12VKCaptchaSDK0A9PresenterP"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Result<Swift.String, any Swift.Error>) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Result",
+                    "printedName": "Swift.Result<Swift.String, any Swift.Error>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Error",
+                        "printedName": "any Swift.Error",
+                        "usr": "s:s5ErrorP"
+                      }
+                    ],
+                    "usr": "s:s6ResultO"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12VKCaptchaSDK0A0C13passChallenge9presenter10completionyAA0A9Presenter_p_ys6ResultOySSs5Error_pGctF",
+            "mangledName": "$s12VKCaptchaSDK0A0C13passChallenge9presenter10completionyAA0A9Presenter_p_ys6ResultOySSs5Error_pGctF",
+            "moduleName": "VKCaptchaSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "passChallenge",
+            "printedName": "passChallenge(completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewController",
+                "printedName": "UIKit.UIViewController",
+                "usr": "c:objc(cs)UIViewController"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Result<Swift.String, any Swift.Error>) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Result",
+                    "printedName": "Swift.Result<Swift.String, any Swift.Error>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Error",
+                        "printedName": "any Swift.Error",
+                        "usr": "s:s5ErrorP"
+                      }
+                    ],
+                    "usr": "s:s6ResultO"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12VKCaptchaSDK0A0C13passChallenge10completionSo16UIViewControllerCys6ResultOySSs5Error_pGc_tF",
+            "mangledName": "$s12VKCaptchaSDK0A0C13passChallenge10completionSo16UIViewControllerCys6ResultOySSs5Error_pGc_tF",
+            "moduleName": "VKCaptchaSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "closeCaptcha",
+            "printedName": "closeCaptcha(animated:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(() -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "() -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12VKCaptchaSDK0A0C12closeCaptcha8animated10completionySb_yycSgtF",
+            "mangledName": "$s12VKCaptchaSDK0A0C12closeCaptcha8animated10completionySb_yycSgtF",
+            "moduleName": "VKCaptchaSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "VKCaptcha",
+                "printedName": "VKCaptchaSDK.VKCaptcha",
+                "usr": "c:@M@VKCaptchaSDK@objc(cs)VKCaptcha"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@VKCaptchaSDK@objc(cs)VKCaptcha(im)init",
+            "mangledName": "$s12VKCaptchaSDK0A0CACycfc",
+            "moduleName": "VKCaptchaSDK",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@VKCaptchaSDK@objc(cs)VKCaptcha",
+        "mangledName": "$s12VKCaptchaSDK0A0C",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "RawDocComment",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "VKCaptchaSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "URLRequest",
+        "printedName": "URLRequest",
+        "children": [
+          {
+            "kind": "TypeDecl",
+            "name": "AddingCaptchaTokenError",
+            "printedName": "AddingCaptchaTokenError",
+            "children": [
+              {
+                "kind": "Var",
+                "name": "urlError",
+                "printedName": "urlError",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Foundation.URLRequest.AddingCaptchaTokenError.Type) -> Foundation.URLRequest.AddingCaptchaTokenError",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AddingCaptchaTokenError",
+                        "printedName": "Foundation.URLRequest.AddingCaptchaTokenError",
+                        "usr": "s:10Foundation10URLRequestV12VKCaptchaSDKE23AddingCaptchaTokenErrorO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "Foundation.URLRequest.AddingCaptchaTokenError.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "AddingCaptchaTokenError",
+                            "printedName": "Foundation.URLRequest.AddingCaptchaTokenError",
+                            "usr": "s:10Foundation10URLRequestV12VKCaptchaSDKE23AddingCaptchaTokenErrorO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:10Foundation10URLRequestV12VKCaptchaSDKE23AddingCaptchaTokenErrorO03urlH0yA2FmF",
+                "mangledName": "$s10Foundation10URLRequestV12VKCaptchaSDKE23AddingCaptchaTokenErrorO03urlH0yA2FmF",
+                "moduleName": "VKCaptchaSDK"
+              },
+              {
+                "kind": "Function",
+                "name": "==",
+                "printedName": "==(_:_:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AddingCaptchaTokenError",
+                    "printedName": "Foundation.URLRequest.AddingCaptchaTokenError",
+                    "usr": "s:10Foundation10URLRequestV12VKCaptchaSDKE23AddingCaptchaTokenErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AddingCaptchaTokenError",
+                    "printedName": "Foundation.URLRequest.AddingCaptchaTokenError",
+                    "usr": "s:10Foundation10URLRequestV12VKCaptchaSDKE23AddingCaptchaTokenErrorO"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:10Foundation10URLRequestV12VKCaptchaSDKE23AddingCaptchaTokenErrorO2eeoiySbAF_AFtFZ",
+                "mangledName": "$s10Foundation10URLRequestV12VKCaptchaSDKE23AddingCaptchaTokenErrorO2eeoiySbAF_AFtFZ",
+                "moduleName": "VKCaptchaSDK",
+                "static": true,
+                "implicit": true,
+                "funcSelfKind": "NonMutating"
+              },
+              {
+                "kind": "Var",
+                "name": "hashValue",
+                "printedName": "hashValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:10Foundation10URLRequestV12VKCaptchaSDKE23AddingCaptchaTokenErrorO9hashValueSivp",
+                "mangledName": "$s10Foundation10URLRequestV12VKCaptchaSDKE23AddingCaptchaTokenErrorO9hashValueSivp",
+                "moduleName": "VKCaptchaSDK",
+                "implicit": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int",
+                        "printedName": "Swift.Int",
+                        "usr": "s:Si"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:10Foundation10URLRequestV12VKCaptchaSDKE23AddingCaptchaTokenErrorO9hashValueSivg",
+                    "mangledName": "$s10Foundation10URLRequestV12VKCaptchaSDKE23AddingCaptchaTokenErrorO9hashValueSivg",
+                    "moduleName": "VKCaptchaSDK",
+                    "implicit": true,
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Function",
+                "name": "hash",
+                "printedName": "hash(into:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Hasher",
+                    "printedName": "Swift.Hasher",
+                    "paramValueOwnership": "InOut",
+                    "usr": "s:s6HasherV"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:10Foundation10URLRequestV12VKCaptchaSDKE23AddingCaptchaTokenErrorO4hash4intoys6HasherVz_tF",
+                "mangledName": "$s10Foundation10URLRequestV12VKCaptchaSDKE23AddingCaptchaTokenErrorO4hash4intoys6HasherVz_tF",
+                "moduleName": "VKCaptchaSDK",
+                "implicit": true,
+                "funcSelfKind": "NonMutating"
+              }
+            ],
+            "declKind": "Enum",
+            "usr": "s:10Foundation10URLRequestV12VKCaptchaSDKE23AddingCaptchaTokenErrorO",
+            "mangledName": "$s10Foundation10URLRequestV12VKCaptchaSDKE23AddingCaptchaTokenErrorO",
+            "moduleName": "VKCaptchaSDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "conformances": [
+              {
+                "kind": "Conformance",
+                "name": "Copyable",
+                "printedName": "Copyable",
+                "usr": "s:s8CopyableP",
+                "mangledName": "$ss8CopyableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Equatable",
+                "printedName": "Equatable",
+                "usr": "s:SQ",
+                "mangledName": "$sSQ"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Hashable",
+                "printedName": "Hashable",
+                "usr": "s:SH",
+                "mangledName": "$sSH"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Error",
+                "printedName": "Error",
+                "usr": "s:s5ErrorP",
+                "mangledName": "$ss5ErrorP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Sendable",
+                "printedName": "Sendable",
+                "usr": "s:s8SendableP",
+                "mangledName": "$ss8SendableP"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "addCaptchaToken",
+            "printedName": "addCaptchaToken(token:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VKCaptchaToken",
+                "printedName": "VKCaptchaSDK.VKCaptchaToken",
+                "usr": "s:12VKCaptchaSDK0A5TokenV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10Foundation10URLRequestV12VKCaptchaSDKE15addCaptchaToken5tokenyAD0cG0V_tKF",
+            "mangledName": "$s10Foundation10URLRequestV12VKCaptchaSDKE15addCaptchaToken5tokenyAD0cG0V_tKF",
+            "moduleName": "VKCaptchaSDK",
+            "declAttributes": [
+              "Mutating",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "throwing": true,
+            "funcSelfKind": "Mutating"
+          },
+          {
+            "kind": "Function",
+            "name": "addDomainCaptcha",
+            "printedName": "addDomainCaptcha(token:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10Foundation10URLRequestV12VKCaptchaSDKE16addDomainCaptcha5tokenySS_tF",
+            "mangledName": "$s10Foundation10URLRequestV12VKCaptchaSDKE16addDomainCaptcha5tokenySS_tF",
+            "moduleName": "VKCaptchaSDK",
+            "declAttributes": [
+              "Mutating",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "Mutating"
+          },
+          {
+            "kind": "Function",
+            "name": "addDefaultCaptcha",
+            "printedName": "addDefaultCaptcha(token:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10Foundation10URLRequestV12VKCaptchaSDKE17addDefaultCaptcha5tokenySS_tKF",
+            "mangledName": "$s10Foundation10URLRequestV12VKCaptchaSDKE17addDefaultCaptcha5tokenySS_tKF",
+            "moduleName": "VKCaptchaSDK",
+            "declAttributes": [
+              "Mutating",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "throwing": true,
+            "funcSelfKind": "Mutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:10Foundation10URLRequestV",
+        "mangledName": "$s10Foundation10URLRequestV",
+        "moduleName": "Foundation",
+        "intro_Macosx": "10.10",
+        "intro_iOS": "8.0",
+        "intro_tvOS": "9.0",
+        "intro_watchOS": "2.0",
+        "declAttributes": [
+          "Available",
+          "Available",
+          "Available",
+          "Available"
+        ],
+        "isExternal": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "ReferenceConvertible",
+            "printedName": "ReferenceConvertible",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "ReferenceType",
+                "printedName": "ReferenceType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NSURLRequest",
+                    "printedName": "Foundation.NSURLRequest",
+                    "usr": "c:objc(cs)NSURLRequest"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:10Foundation20ReferenceConvertibleP",
+            "mangledName": "$s10Foundation20ReferenceConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomReflectable",
+            "printedName": "CustomReflectable",
+            "usr": "s:s17CustomReflectableP",
+            "mangledName": "$ss17CustomReflectableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_ObjectiveCBridgeable",
+            "printedName": "_ObjectiveCBridgeable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "_ObjectiveCType",
+                "printedName": "_ObjectiveCType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NSURLRequest",
+                    "printedName": "Foundation.NSURLRequest",
+                    "usr": "c:objc(cs)NSURLRequest"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s21_ObjectiveCBridgeableP",
+            "mangledName": "$ss21_ObjectiveCBridgeableP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/Sensors\/AccelerometerDataProvider.swift",
+      "kind": "FloatLiteral",
+      "offset": 1523,
+      "length": 7,
+      "value": "9.80665"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/Sensors\/DeviceSensorsProvider.swift",
+      "kind": "StringLiteral",
+      "offset": 1498,
+      "length": 8,
+      "value": "\"motion\""
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/Sensors\/DeviceSensorsProvider.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2248,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/VKCaptchaHandler.swift",
+      "kind": "StringLiteral",
+      "offset": 1999,
+      "length": 22,
+      "value": "\"x-challenge-solution\""
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/VKCaptchaHandler.swift",
+      "kind": "StringLiteral",
+      "offset": 2070,
+      "length": 15,
+      "value": "\"success_token\""
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/VKCaptchaHandler.swift",
+      "kind": "StringLiteral",
+      "offset": 2158,
+      "length": 13,
+      "value": "\"x-challenge\""
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/VKCaptchaHandler.swift",
+      "kind": "StringLiteral",
+      "offset": 2207,
+      "length": 10,
+      "value": "\"required\""
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/VKCaptchaHandler.swift",
+      "kind": "StringLiteral",
+      "offset": 2259,
+      "length": 17,
+      "value": "\"x-challenge-url\""
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/VKCaptchaHandler.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2824,
+      "length": 2,
+      "value": "14"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1504,
+      "length": 2,
+      "value": "20"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1554,
+      "length": 2,
+      "value": "14"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1607,
+      "length": 2,
+      "value": "17"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1660,
+      "length": 2,
+      "value": "24"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1708,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1755,
+      "length": 2,
+      "value": "33"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1807,
+      "length": 2,
+      "value": "40"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1852,
+      "length": 2,
+      "value": "56"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1902,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1947,
+      "length": 2,
+      "value": "24"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2001,
+      "length": 3,
+      "value": "-32"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2055,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2102,
+      "length": 2,
+      "value": "40"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2158,
+      "length": 2,
+      "value": "62"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2209,
+      "length": 2,
+      "value": "44"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2266,
+      "length": 3,
+      "value": "-32"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2324,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "StringLiteral",
+      "offset": 2418,
+      "length": 11,
+      "value": "\"vkid_logo\""
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2583,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "StringLiteral",
+      "offset": 2710,
+      "length": 9,
+      "value": "\"antenna\""
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2872,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "StringLiteral",
+      "offset": 3003,
+      "length": 19,
+      "value": "\"error_popup_title\""
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3212,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "StringLiteral",
+      "offset": 3342,
+      "length": 22,
+      "value": "\"error_popup_subtitle\""
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3506,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3604,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "StringLiteral",
+      "offset": 3743,
+      "length": 26,
+      "value": "\"error_popup_button_title\""
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "StringLiteral",
+      "offset": 3922,
+      "length": 19,
+      "value": "\"button_text_color\""
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "StringLiteral",
+      "offset": 4041,
+      "length": 14,
+      "value": "\"button_color\""
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/ErrorPopupView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4223,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/CaptchaErrorPopupViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1533,
+      "length": 2,
+      "value": "12"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/CaptchaErrorPopupViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1584,
+      "length": 3,
+      "value": "-16"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/CaptchaErrorPopupViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1630,
+      "length": 3,
+      "value": "342"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/CaptchaErrorPopupViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1701,
+      "length": 3,
+      "value": "416"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/CaptchaErrorPopupViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1929,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/CaptchaErrorPopupViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2052,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/CaptchaLanguage.swift",
+      "kind": "StringLiteral",
+      "offset": 1477,
+      "length": 4,
+      "value": "\"ru\""
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/CaptchaLanguage.swift",
+      "kind": "StringLiteral",
+      "offset": 1503,
+      "length": 4,
+      "value": "\"uk\""
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/CaptchaLanguage.swift",
+      "kind": "StringLiteral",
+      "offset": 1527,
+      "length": 4,
+      "value": "\"en\""
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/CaptchaLanguage.swift",
+      "kind": "StringLiteral",
+      "offset": 1551,
+      "length": 4,
+      "value": "\"es\""
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/CaptchaLanguage.swift",
+      "kind": "StringLiteral",
+      "offset": 1574,
+      "length": 4,
+      "value": "\"de\""
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/CaptchaLanguage.swift",
+      "kind": "StringLiteral",
+      "offset": 1597,
+      "length": 4,
+      "value": "\"pl\""
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/CaptchaLanguage.swift",
+      "kind": "StringLiteral",
+      "offset": 1620,
+      "length": 4,
+      "value": "\"fr\""
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/CaptchaLanguage.swift",
+      "kind": "StringLiteral",
+      "offset": 1644,
+      "length": 4,
+      "value": "\"tr\""
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/CaptchaWebViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1926,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/CaptchaWebViewController.swift",
+      "kind": "StringLiteral",
+      "offset": 2007,
+      "length": 14,
+      "value": "\"VKCaptchaSDK\""
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/CaptchaWebViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2315,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/CaptchaWebViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2588,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/CaptchaWebViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2662,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/CaptchaWebViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3026,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/CaptchaWebViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3066,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/VKCaptchaPresenter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1470,
+      "length": 4,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/VKCaptchaSDK.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3974,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/macbuilder\/Documents\/buildAgentFull\/work\/5819eae1bef93407\/VKCaptchaSDKDemo\/VKCaptchaSDK\/Sources\/Bundle+VKCaptcha.swift",
+      "kind": "StringLiteral",
+      "offset": 1879,
+      "length": 30,
+      "value": "\"VKCaptchaSDKResources.bundle\""
+    }
+  ]
+}

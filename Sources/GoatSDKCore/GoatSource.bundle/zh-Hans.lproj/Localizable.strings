@@ -1,0 +1,63 @@
+/*
+  Localizable.strings
+
+  Created by choici o on 2021/3/27.
+  
+*/
+
+
+"__UC_STRING_OOPS__" = "哎呀！发生了未知错误，请联系客服。";
+"__GTS_STRING_ALERT__" = "警示";
+"__GTS_STRING_CONFRIM__" = "确认";
+"__GTS_STRING_INPUT__" = "输入";
+"__GTS_STRING_CANCEL__" = "取消";
+"__GTS_STRING_OK__" = "可以";
+"__GTS_STRING_ORDER_MSG__" = "你现在没有任何待定的订单了。请确认您的订单。";
+"__GTS_STRING_SHARE_SUCC__" = "分享成功";
+"__GTS_STRING_SHARE_FAIL__" = "分享失败";
+"__GTS_STRING_SHARE_CANCEL__" = "分享取消";
+"__GTS_STRING_CORRECT__" = "输入正确的类型";
+"__GTS_STRING_LOGIN_FAIL__" = "您的登录状态已过期，请重新登录。";
+"__GTS_STRING_ERROR__" = "错误";
+"__GTS_STRING_SET_ACCOUNT__" = "请在系统设置中开启Game Center功能";
+"__GTS_STRING_CANCELLED__" = "已取消";
+"__GTS_STRING_PRO_ERROR__" = "流程错误";
+"__GTS_STRING_TRY_AGAIN__" = "失败，请再试一次";
+"__UC_UPDATE_MES__" = "更新提示:";
+"__UC_UPDATE_LIJI__" = "立即更新";
+"__CS_TEXT_ERROR__" = "语言纠错";
+"__GTS_UC_NO_ALWAYS_REMIND__" = "近7天不再提示";
+"__JP_PL_TITLE__" = "充值限制";
+"__JP_PL_CONTENT__" = "请选择你的年龄。\n未成年在购买APP内的通用货币时，必须要得到监护人（父母等）的同意。";
+"__JP_PL_CHOOSE_AGE_1__" = "未满16岁：";
+"__JP_PL_CHOOSE_CONTENT_1__" = "1个月不超过5000日元";
+"__JP_PL_CHOOSE_AGE_2__" = "16岁以上19岁以下：";
+"__JP_PL_CHOOSE_CONTENT_2__" = "1个月不超过20000日元";
+"__JP_PL_CHOOSE_AGE_3__" = "20岁以上：";
+"__JP_PL_CHOOSE_CONTENT_3__" = "无限制";
+"__JP_PL_BACK_ALERT__" = "若不选择年龄，则无法使用商城功能。";
+"__JP_PL_CONFRIM__" = "确认";
+"__JP_PL_CANCEL__" = "返回";
+
+/* Phone Binding */
+"__GTS_PHONE_BINDING_TITLE__" = "绑定手机号";
+"__GTS_PHONE_BINDING_SUBTITLE__" = "绑定领取专属奖励";
+"__GTS_PHONE_REMIND_NUMBER__" = "手机号码";
+"__GTS_PHONE_INPUT_NUMBER__" = "请输入手机号码";
+"__GTS_PHONE_REMIND_CODE__" = "验证码";
+"__GTS_PHONE_INPUT_VERIFY_CODE__" = "请输入验证码";
+"__GTS_PHONE_GET_VERIFY_CODE__" = "获取验证码";
+"__GTS_PHONE_BIND_PHONE__" = "立即绑定";
+"__GTS_PHONE_BINDED__" = "已绑定";
+"__GTS_PHONE_BINDING_TIP__" = "成功绑定后,该手机号将用于接收游戏活动、更新等通知，同时保障账号安全,提升游戏体验。点击\"获取验证码\"即表示您同意我们向该手机号发送验证及相关服务短信";
+
+"__GTS_PAY_ERROR_MESSAGE_CANCEL__" = "购买已取消";
+"__GTS_PAY_ERROR_MESSAGE_SKU_INVALID__" = "商品ID无效";
+"__GTS_PAY_ERROR_MESSAGE_CLIENT_NO_ALLOWED__" = "不允许购买";
+"__GTS_PAY_ERROR_MESSAGE_DEVICE_NO_ALLOWED__" = "此设备不允许支付";
+"__GTS_PAY_ERROR_MESSAGE_SKU_NO_AVALIABLE__" = "您所在地区无法购买此商品";
+"__GTS_PAY_ERROR_MESSAGE_NOT_NETWORK__" = "网络连接失败";
+"__GTS_PAY_ERROR_MESSAGE_USER_NOT_ALLOWED__" = "请允许访问云服务";
+"__GTS_PAY_ERROR_MESSAGE_USER_PRIVACY__" = "请接受Apple隐私政策";
+
+"__GTS_PAY_ERROR_MESSAGE_APPLE_PRODUCT_NOT_FOUND__" = "当前 Apple 账号未查询到支付商品，请切换帐号或稍后重试";

@@ -1,0 +1,431 @@
+{
+  "plugin": "GoatPluginApplovin",
+  "managerProduct": "MaxSdkManager",
+  "vendorScanRoot": "example-ios-objc/GOAT_LIB/Max",
+  "maxLayout": true,
+  "vendorStaging": "xcframework-directory",
+  "entries": [
+    {
+      "kind": "manager",
+      "basename": "MaxSdkManager",
+      "target": "MaxSdkManagerBinary",
+      "zip": "MaxSdkManager.xcframework.zip"
+    },
+    {
+      "kind": "vendor",
+      "basename": "PAGAdSDK",
+      "target": "PAGAdSDKVendorBinary",
+      "artifact": "PAGAdSDK.xcframework",
+      "relativePath": "Ads-Global/PAGAdSDK.xcframework",
+      "maxTopLevel": "Ads-Global"
+    },
+    {
+      "kind": "vendor",
+      "basename": "TikTokBusinessSDK",
+      "target": "TikTokBusinessSDKVendorBinary",
+      "artifact": "TikTokBusinessSDK.xcframework",
+      "relativePath": "Ads-Global/TikTokBusinessSDK.xcframework",
+      "maxTopLevel": "Ads-Global"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppLovinMediationBidMachineAdapter",
+      "target": "AppLovinMediationBidMachineAdapterVendorBinary",
+      "artifact": "AppLovinMediationBidMachineAdapter.xcframework",
+      "relativePath": "AppLovinMediationBidMachineAdapter/AppLovinMediationBidMachineAdapter.xcframework",
+      "maxTopLevel": "AppLovinMediationBidMachineAdapter"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppLovinMediationByteDanceAdapter",
+      "target": "AppLovinMediationByteDanceAdapterVendorBinary",
+      "artifact": "AppLovinMediationByteDanceAdapter.xcframework",
+      "relativePath": "AppLovinMediationByteDanceAdapter/AppLovinMediationByteDanceAdapter.xcframework",
+      "maxTopLevel": "AppLovinMediationByteDanceAdapter"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppLovinMediationFacebookAdapter",
+      "target": "AppLovinMediationFacebookAdapterVendorBinary",
+      "artifact": "AppLovinMediationFacebookAdapter.xcframework",
+      "relativePath": "AppLovinMediationFacebookAdapter/AppLovinMediationFacebookAdapter.xcframework",
+      "maxTopLevel": "AppLovinMediationFacebookAdapter"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppLovinMediationGoogleAdapter",
+      "target": "AppLovinMediationGoogleAdapterVendorBinary",
+      "artifact": "AppLovinMediationGoogleAdapter.xcframework",
+      "relativePath": "AppLovinMediationGoogleAdapter/AppLovinMediationGoogleAdapter.xcframework",
+      "maxTopLevel": "AppLovinMediationGoogleAdapter"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppLovinMediationMintegralAdapter",
+      "target": "AppLovinMediationMintegralAdapterVendorBinary",
+      "artifact": "AppLovinMediationMintegralAdapter.xcframework",
+      "relativePath": "AppLovinMediationMintegralAdapter/AppLovinMediationMintegralAdapter.xcframework",
+      "maxTopLevel": "AppLovinMediationMintegralAdapter"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppLovinMediationMolocoAdapter",
+      "target": "AppLovinMediationMolocoAdapterVendorBinary",
+      "artifact": "AppLovinMediationMolocoAdapter.xcframework",
+      "relativePath": "AppLovinMediationMolocoAdapter/AppLovinMediationMolocoAdapter.xcframework",
+      "maxTopLevel": "AppLovinMediationMolocoAdapter"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppLovinMediationUnityAdsAdapter",
+      "target": "AppLovinMediationUnityAdsAdapterVendorBinary",
+      "artifact": "AppLovinMediationUnityAdsAdapter.xcframework",
+      "relativePath": "AppLovinMediationUnityAdsAdapter/AppLovinMediationUnityAdsAdapter.xcframework",
+      "maxTopLevel": "AppLovinMediationUnityAdsAdapter"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppLovinMediationYandexAdapter",
+      "target": "AppLovinMediationYandexAdapterVendorBinary",
+      "artifact": "AppLovinMediationYandexAdapter.xcframework",
+      "relativePath": "AppLovinMediationYandexAdapter/AppLovinMediationYandexAdapter.xcframework",
+      "maxTopLevel": "AppLovinMediationYandexAdapter"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppLovinSDK",
+      "target": "AppLovinSDKVendorBinary",
+      "artifact": "AppLovinSDK.xcframework",
+      "relativePath": "AppLovinSDK/AppLovinSDK.xcframework",
+      "maxTopLevel": "AppLovinSDK"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppMetricaAdSupport",
+      "target": "AppMetricaAdSupportVendorBinary",
+      "artifact": "AppMetricaAdSupport.xcframework",
+      "relativePath": "AppMetricaAdSupport/AppMetricaAdSupport.xcframework",
+      "maxTopLevel": "AppMetricaAdSupport"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppMetricaCore",
+      "target": "AppMetricaCoreVendorBinary",
+      "artifact": "AppMetricaCore.xcframework",
+      "relativePath": "AppMetricaCore/AppMetricaCore.xcframework",
+      "maxTopLevel": "AppMetricaCore"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppMetricaCoreExtension",
+      "target": "AppMetricaCoreExtensionVendorBinary",
+      "artifact": "AppMetricaCoreExtension.xcframework",
+      "relativePath": "AppMetricaCoreExtension/AppMetricaCoreExtension.xcframework",
+      "maxTopLevel": "AppMetricaCoreExtension"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppMetricaCoreUtils",
+      "target": "AppMetricaCoreUtilsVendorBinary",
+      "artifact": "AppMetricaCoreUtils.xcframework",
+      "relativePath": "AppMetricaCoreUtils/AppMetricaCoreUtils.xcframework",
+      "maxTopLevel": "AppMetricaCoreUtils"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppMetricaCrashes",
+      "target": "AppMetricaCrashesVendorBinary",
+      "artifact": "AppMetricaCrashes.xcframework",
+      "relativePath": "AppMetricaCrashes/AppMetricaCrashes.xcframework",
+      "maxTopLevel": "AppMetricaCrashes"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppMetricaEncodingUtils",
+      "target": "AppMetricaEncodingUtilsVendorBinary",
+      "artifact": "AppMetricaEncodingUtils.xcframework",
+      "relativePath": "AppMetricaEncodingUtils/AppMetricaEncodingUtils.xcframework",
+      "maxTopLevel": "AppMetricaEncodingUtils"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppMetricaFMDB",
+      "target": "AppMetricaFMDBVendorBinary",
+      "artifact": "AppMetricaFMDB.xcframework",
+      "relativePath": "AppMetricaFMDB/AppMetricaFMDB.xcframework",
+      "maxTopLevel": "AppMetricaFMDB"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppMetricaHostState",
+      "target": "AppMetricaHostStateVendorBinary",
+      "artifact": "AppMetricaHostState.xcframework",
+      "relativePath": "AppMetricaHostState/AppMetricaHostState.xcframework",
+      "maxTopLevel": "AppMetricaHostState"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppMetricaIDSync",
+      "target": "AppMetricaIDSyncVendorBinary",
+      "artifact": "AppMetricaIDSync.xcframework",
+      "relativePath": "AppMetricaIDSync/AppMetricaIDSync.xcframework",
+      "maxTopLevel": "AppMetricaIDSync"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppMetricaIdentifiers",
+      "target": "AppMetricaIdentifiersVendorBinary",
+      "artifact": "AppMetricaIdentifiers.xcframework",
+      "relativePath": "AppMetricaIdentifiers/AppMetricaIdentifiers.xcframework",
+      "maxTopLevel": "AppMetricaIdentifiers"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppMetricaKeychain",
+      "target": "AppMetricaKeychainVendorBinary",
+      "artifact": "AppMetricaKeychain.xcframework",
+      "relativePath": "AppMetricaKeychain/AppMetricaKeychain.xcframework",
+      "maxTopLevel": "AppMetricaKeychain"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppMetricaLibraryAdapter",
+      "target": "AppMetricaLibraryAdapterVendorBinary",
+      "artifact": "AppMetricaLibraryAdapter.xcframework",
+      "relativePath": "AppMetricaLibraryAdapter/AppMetricaLibraryAdapter.xcframework",
+      "maxTopLevel": "AppMetricaLibraryAdapter"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppMetricaLog",
+      "target": "AppMetricaLogVendorBinary",
+      "artifact": "AppMetricaLog.xcframework",
+      "relativePath": "AppMetricaLog/AppMetricaLog.xcframework",
+      "maxTopLevel": "AppMetricaLog"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppMetricaLogSwift",
+      "target": "AppMetricaLogSwiftVendorBinary",
+      "artifact": "AppMetricaLogSwift.xcframework",
+      "relativePath": "AppMetricaLogSwift/AppMetricaLogSwift.xcframework",
+      "maxTopLevel": "AppMetricaLogSwift"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppMetricaNetwork",
+      "target": "AppMetricaNetworkVendorBinary",
+      "artifact": "AppMetricaNetwork.xcframework",
+      "relativePath": "AppMetricaNetwork/AppMetricaNetwork.xcframework",
+      "maxTopLevel": "AppMetricaNetwork"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppMetricaPlatform",
+      "target": "AppMetricaPlatformVendorBinary",
+      "artifact": "AppMetricaPlatform.xcframework",
+      "relativePath": "AppMetricaPlatform/AppMetricaPlatform.xcframework",
+      "maxTopLevel": "AppMetricaPlatform"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppMetricaProtobuf",
+      "target": "AppMetricaProtobufVendorBinary",
+      "artifact": "AppMetricaProtobuf.xcframework",
+      "relativePath": "AppMetricaProtobuf/AppMetricaProtobuf.xcframework",
+      "maxTopLevel": "AppMetricaProtobuf"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppMetricaProtobufUtils",
+      "target": "AppMetricaProtobufUtilsVendorBinary",
+      "artifact": "AppMetricaProtobufUtils.xcframework",
+      "relativePath": "AppMetricaProtobufUtils/AppMetricaProtobufUtils.xcframework",
+      "maxTopLevel": "AppMetricaProtobufUtils"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppMetricaStorageUtils",
+      "target": "AppMetricaStorageUtilsVendorBinary",
+      "artifact": "AppMetricaStorageUtils.xcframework",
+      "relativePath": "AppMetricaStorageUtils/AppMetricaStorageUtils.xcframework",
+      "maxTopLevel": "AppMetricaStorageUtils"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppMetricaSynchronization",
+      "target": "AppMetricaSynchronizationVendorBinary",
+      "artifact": "AppMetricaSynchronization.xcframework",
+      "relativePath": "AppMetricaSynchronization/AppMetricaSynchronization.xcframework",
+      "maxTopLevel": "AppMetricaSynchronization"
+    },
+    {
+      "kind": "vendor",
+      "basename": "BidMachine",
+      "target": "BidMachineVendorBinary",
+      "artifact": "BidMachine.xcframework",
+      "relativePath": "BidMachine/BidMachine.xcframework",
+      "maxTopLevel": "BidMachine"
+    },
+    {
+      "kind": "vendor",
+      "basename": "ChartboostSDK",
+      "target": "ChartboostSDKVendorBinary",
+      "artifact": "ChartboostSDK.xcframework",
+      "relativePath": "ChartboostSDK/ChartboostSDK.xcframework",
+      "maxTopLevel": "ChartboostSDK"
+    },
+    {
+      "kind": "vendor",
+      "basename": "FBAudienceNetwork",
+      "target": "FBAudienceNetworkVendorBinary",
+      "artifact": "FBAudienceNetwork.xcframework",
+      "relativePath": "FBAudienceNetwork/FBAudienceNetwork.xcframework",
+      "maxTopLevel": "FBAudienceNetwork"
+    },
+    {
+      "kind": "vendor",
+      "basename": "GoogleMobileAds",
+      "target": "GoogleMobileAdsVendorBinary",
+      "artifact": "GoogleMobileAds.xcframework",
+      "relativePath": "Google-Mobile-Ads-SDK/GoogleMobileAds.xcframework",
+      "maxTopLevel": "Google-Mobile-Ads-SDK"
+    },
+    {
+      "kind": "vendor",
+      "basename": "UserMessagingPlatform",
+      "target": "UserMessagingPlatformVendorBinary",
+      "artifact": "UserMessagingPlatform.xcframework",
+      "relativePath": "GoogleUserMessagingPlatform/UserMessagingPlatform.xcframework",
+      "maxTopLevel": "GoogleUserMessagingPlatform"
+    },
+    {
+      "kind": "vendor",
+      "basename": "IronSourceAdQualitySDK",
+      "target": "IronSourceAdQualitySDKVendorBinary",
+      "artifact": "IronSourceAdQualitySDK.xcframework",
+      "relativePath": "IronSourceAdQualitySDK/IronSourceAdQualitySDK.xcframework",
+      "maxTopLevel": "IronSourceAdQualitySDK"
+    },
+    {
+      "kind": "vendor",
+      "basename": "KSCrash",
+      "target": "KSCrashVendorBinary",
+      "artifact": "KSCrash.xcframework",
+      "relativePath": "KSCrash/KSCrash.xcframework",
+      "maxTopLevel": "KSCrash"
+    },
+    {
+      "kind": "vendor",
+      "basename": "MTGSDK",
+      "target": "MTGSDKVendorBinary",
+      "artifact": "MTGSDK.xcframework",
+      "relativePath": "MintegralAdSDK/MTGSDK.xcframework",
+      "maxTopLevel": "MintegralAdSDK"
+    },
+    {
+      "kind": "vendor",
+      "basename": "MTGSDKBanner",
+      "target": "MTGSDKBannerVendorBinary",
+      "artifact": "MTGSDKBanner.xcframework",
+      "relativePath": "MintegralAdSDK/MTGSDKBanner.xcframework",
+      "maxTopLevel": "MintegralAdSDK"
+    },
+    {
+      "kind": "vendor",
+      "basename": "MTGSDKBidding",
+      "target": "MTGSDKBiddingVendorBinary",
+      "artifact": "MTGSDKBidding.xcframework",
+      "relativePath": "MintegralAdSDK/MTGSDKBidding.xcframework",
+      "maxTopLevel": "MintegralAdSDK"
+    },
+    {
+      "kind": "vendor",
+      "basename": "MTGSDKInterstitialVideo",
+      "target": "MTGSDKInterstitialVideoVendorBinary",
+      "artifact": "MTGSDKInterstitialVideo.xcframework",
+      "relativePath": "MintegralAdSDK/MTGSDKInterstitialVideo.xcframework",
+      "maxTopLevel": "MintegralAdSDK"
+    },
+    {
+      "kind": "vendor",
+      "basename": "MTGSDKNativeAdvanced",
+      "target": "MTGSDKNativeAdvancedVendorBinary",
+      "artifact": "MTGSDKNativeAdvanced.xcframework",
+      "relativePath": "MintegralAdSDK/MTGSDKNativeAdvanced.xcframework",
+      "maxTopLevel": "MintegralAdSDK"
+    },
+    {
+      "kind": "vendor",
+      "basename": "MTGSDKNewInterstitial",
+      "target": "MTGSDKNewInterstitialVendorBinary",
+      "artifact": "MTGSDKNewInterstitial.xcframework",
+      "relativePath": "MintegralAdSDK/MTGSDKNewInterstitial.xcframework",
+      "maxTopLevel": "MintegralAdSDK"
+    },
+    {
+      "kind": "vendor",
+      "basename": "MTGSDKReward",
+      "target": "MTGSDKRewardVendorBinary",
+      "artifact": "MTGSDKReward.xcframework",
+      "relativePath": "MintegralAdSDK/MTGSDKReward.xcframework",
+      "maxTopLevel": "MintegralAdSDK"
+    },
+    {
+      "kind": "vendor",
+      "basename": "MTGSDKSplash",
+      "target": "MTGSDKSplashVendorBinary",
+      "artifact": "MTGSDKSplash.xcframework",
+      "relativePath": "MintegralAdSDK/MTGSDKSplash.xcframework",
+      "maxTopLevel": "MintegralAdSDK"
+    },
+    {
+      "kind": "vendor",
+      "basename": "MolocoSDK",
+      "target": "MolocoSDKVendorBinary",
+      "artifact": "MolocoSDK.xcframework",
+      "relativePath": "MolocoSDKiOS/MolocoSDK.xcframework",
+      "maxTopLevel": "MolocoSDKiOS"
+    },
+    {
+      "kind": "vendor",
+      "basename": "OMSDK_Appodeal",
+      "target": "OMSDKAppodealVendorBinary",
+      "artifact": "OMSDK_Appodeal.xcframework",
+      "relativePath": "OMSDK_Appodeal/OMSDK_Appodeal.xcframework",
+      "maxTopLevel": "OMSDK_Appodeal"
+    },
+    {
+      "kind": "vendor",
+      "basename": "UnityAds",
+      "target": "UnityAdsVendorBinary",
+      "artifact": "UnityAds.xcframework",
+      "relativePath": "UnityAds/UnityAds.xcframework",
+      "maxTopLevel": "UnityAds"
+    },
+    {
+      "kind": "vendor",
+      "basename": "UnityCoherenceLib",
+      "target": "UnityCoherenceLibVendorBinary",
+      "artifact": "UnityCoherenceLib.xcframework",
+      "relativePath": "UnityCoherenceLib/UnityCoherenceLib.xcframework",
+      "maxTopLevel": "UnityCoherenceLib"
+    },
+    {
+      "kind": "vendor",
+      "basename": "VungleAdsSDK",
+      "target": "VungleAdsSDKVendorBinary",
+      "artifact": "VungleAdsSDK.xcframework",
+      "relativePath": "VungleAds/VungleAdsSDK.xcframework",
+      "maxTopLevel": "VungleAds"
+    },
+    {
+      "kind": "vendor",
+      "basename": "YandexMobileAds",
+      "target": "YandexMobileAdsVendorBinary",
+      "artifact": "YandexMobileAds.xcframework",
+      "relativePath": "YandexMobileAds/YandexMobileAds.xcframework",
+      "maxTopLevel": "YandexMobileAds"
+    }
+  ]
+}

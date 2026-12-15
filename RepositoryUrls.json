@@ -1,0 +1,5 @@
+{
+  "goatSdkSpmGitUrl": "https://github.com/bychoici/GoatSDK.git",
+  "artifactoryBase": "https://repo.goatgames.com/artifactory",
+  "_comment": "合作方 Xcode 只添加 goatSdkSpmGitUrl。绝大多数第三方 vendored 于 Git 仓 Artifacts/；单文件≥100MB 的 xcframework 见 Artifacts/remote-artifacts.json（Artifactory url+checksum）。"
+}

@@ -1,0 +1,22 @@
+{
+  "plugin": "GoatPluginTiktok",
+  "managerProduct": "TiktokSdkManager",
+  "vendorScanRoot": "example-ios-objc/GOAT_LIB/Tiktok",
+  "maxLayout": false,
+  "vendorStaging": "xcframework-directory",
+  "entries": [
+    {
+      "kind": "manager",
+      "basename": "TiktokSdkManager",
+      "target": "TiktokSdkManagerBinary",
+      "zip": "TiktokSdkManager.xcframework.zip"
+    },
+    {
+      "kind": "vendor",
+      "basename": "TikTokBusinessSDK",
+      "target": "TikTokBusinessSDKVendorBinary",
+      "artifact": "TikTokBusinessSDK.xcframework",
+      "relativePath": "TikTokBusinessSDK.xcframework"
+    }
+  ]
+}

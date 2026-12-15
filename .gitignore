@@ -1,0 +1,13 @@
+.DS_Store
+__MACOSX/
+.swiftpm/
+.build/
+Package.resolved
+*.xcuserstate
+.release-staging/
+# Vendored third-party *.xcframework dirs under Artifacts/ are tracked (ditto from GOAT_LIB).
+
+# SPM remote Artifactory binaries (sync-remote-artifacts.py)
+Artifacts/GoatPluginApplovin/PAGAdSDK.xcframework
+Artifacts/GoatPluginApplovin/PAGAdSDK.xcframework.zip
+# end remote

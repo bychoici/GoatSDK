@@ -1,0 +1,42 @@
+{
+  "spmRepository": "RepositoryUrls.json → goatSdkSpmGitUrl（GitHub）",
+  "thirdPartySpm": "vendored xcframework dirs under Artifacts/（ditto from GOAT_LIB）",
+  "packageReleaseTag": "5.13.3",
+  "modules": {
+    "GoatSDKCore": {
+      "podspecVersion": "5.13.3",
+      "artifactoryZip": "sdk-ios-5.13.3.zip",
+      "localEquivalent": "../GoatSDK.zip"
+    },
+    "GoatPluginApplovin": {
+      "podspecVersion": "2.10.1"
+    },
+    "GoatPluginAppsflyer": {
+      "podspecVersion": "1.12.0"
+    },
+    "GoatPluginFacebook": {
+      "podspecVersion": "1.10.0"
+    },
+    "GoatPluginFirebase": {
+      "podspecVersion": "1.21.1"
+    },
+    "GoatPluginNaver": {
+      "podspecVersion": "1.2.3"
+    },
+    "GoatPluginTiktok": {
+      "podspecVersion": "1.2.1"
+    },
+    "GoatPluginVK": {
+      "podspecVersion": "1.7.0"
+    }
+  },
+  "notes": {
+    "GoatPluginApplovinSPM": "GoatPluginApplovin 固定含 AppLovinSDK + Google/Chartboost/Liftoff adapter（与 MaxSdkManager 不可解耦）。其余网络 = GoatPluginApplovinMediation*；可选全量 = GoatPluginApplovinMediationAll（仅额外网络）。版本 pin 见 Package.swift。",
+    "GoatPluginApplovinYandexAdapter": "GOAT_LIB / max.zip: AppLovinMediationYandexAdapter 8.6.0.0 + YandexMobileAds 8.6.0；SPM pin 8060000.0.0（官方 git tag，与 GOAT_LIB 一致）。",
+    "GoatPluginFirebaseSPM": "firebase-ios-sdk 13.1.0 + GoogleSignIn-iOS 10.1.0 (required for gtm-session-fetcher / app-check alignment)",
+    "GoatPluginAppsflyerSPM": "AppsFlyerFramework 7.0.4",
+    "GoatPluginTiktokSPM": "TikTokBusinessSDK 1.6.1 vendored xcframework in Artifacts/GoatPluginTiktok",
+    "GoatPluginNaverSPM": "Nid 5.1.0 vendored in Artifacts/GoatPluginNaver（与 GOAT_LIB/naver 一致；勿改用 naveridlogin-sdk-ios-swift）",
+    "GoatPluginVKSPM": "VKID 3.0.0 via vkid-ios-sdk（VKCaptchaSDK 随官方包传递依赖）"
+  }
+}

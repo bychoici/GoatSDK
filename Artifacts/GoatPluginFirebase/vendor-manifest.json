@@ -1,0 +1,225 @@
+{
+  "plugin": "GoatPluginFirebase",
+  "managerProduct": "FirebaseSdkManager",
+  "vendorScanRoot": "example-ios-objc/GOAT_LIB/Firebase",
+  "maxLayout": false,
+  "vendorStaging": "xcframework-directory",
+  "entries": [
+    {
+      "kind": "manager",
+      "basename": "FirebaseSdkManager",
+      "target": "FirebaseSdkManagerBinary",
+      "zip": "FirebaseSdkManager.xcframework.zip"
+    },
+    {
+      "kind": "vendor",
+      "basename": "FBLPromises",
+      "target": "FBLPromisesVendorBinary",
+      "artifact": "FBLPromises.xcframework",
+      "relativePath": "FirebaseAnalytics/FBLPromises.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "FirebaseAnalytics",
+      "target": "FirebaseAnalyticsVendorBinary",
+      "artifact": "FirebaseAnalytics.xcframework",
+      "relativePath": "FirebaseAnalytics/FirebaseAnalytics.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "FirebaseCore",
+      "target": "FirebaseCoreVendorBinary",
+      "artifact": "FirebaseCore.xcframework",
+      "relativePath": "FirebaseAnalytics/FirebaseCore.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "FirebaseCoreInternal",
+      "target": "FirebaseCoreInternalVendorBinary",
+      "artifact": "FirebaseCoreInternal.xcframework",
+      "relativePath": "FirebaseAnalytics/FirebaseCoreInternal.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "FirebaseInstallations",
+      "target": "FirebaseInstallationsVendorBinary",
+      "artifact": "FirebaseInstallations.xcframework",
+      "relativePath": "FirebaseAnalytics/FirebaseInstallations.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "GoogleAdsOnDeviceConversion",
+      "target": "GoogleAdsOnDeviceConversionVendorBinary",
+      "artifact": "GoogleAdsOnDeviceConversion.xcframework",
+      "relativePath": "FirebaseAnalytics/GoogleAdsOnDeviceConversion.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "GoogleAppMeasurement",
+      "target": "GoogleAppMeasurementVendorBinary",
+      "artifact": "GoogleAppMeasurement.xcframework",
+      "relativePath": "FirebaseAnalytics/GoogleAppMeasurement.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "GoogleAppMeasurementIdentitySupport",
+      "target": "GoogleAppMeasurementIdentitySupportVendorBinary",
+      "artifact": "GoogleAppMeasurementIdentitySupport.xcframework",
+      "relativePath": "FirebaseAnalytics/GoogleAppMeasurementIdentitySupport.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "GoogleUtilities",
+      "target": "GoogleUtilitiesVendorBinary",
+      "artifact": "GoogleUtilities.xcframework",
+      "relativePath": "FirebaseAnalytics/GoogleUtilities.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "nanopb",
+      "target": "nanopbVendorBinary",
+      "artifact": "nanopb.xcframework",
+      "relativePath": "FirebaseAnalytics/nanopb.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "FirebaseAppCheckInterop",
+      "target": "FirebaseAppCheckInteropVendorBinary",
+      "artifact": "FirebaseAppCheckInterop.xcframework",
+      "relativePath": "FirebaseAuth/FirebaseAppCheckInterop.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "FirebaseAuth",
+      "target": "FirebaseAuthVendorBinary",
+      "artifact": "FirebaseAuth.xcframework",
+      "relativePath": "FirebaseAuth/FirebaseAuth.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "FirebaseAuthInterop",
+      "target": "FirebaseAuthInteropVendorBinary",
+      "artifact": "FirebaseAuthInterop.xcframework",
+      "relativePath": "FirebaseAuth/FirebaseAuthInterop.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "GTMSessionFetcher",
+      "target": "GTMSessionFetcherVendorBinary",
+      "artifact": "GTMSessionFetcher.xcframework",
+      "relativePath": "FirebaseAuth/GTMSessionFetcher.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "RecaptchaInterop",
+      "target": "RecaptchaInteropVendorBinary",
+      "artifact": "RecaptchaInterop.xcframework",
+      "relativePath": "FirebaseAuth/RecaptchaInterop.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "FirebaseCrashlytics",
+      "target": "FirebaseCrashlyticsVendorBinary",
+      "artifact": "FirebaseCrashlytics.xcframework",
+      "relativePath": "FirebaseCrashlytics/FirebaseCrashlytics.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "FirebaseMessaging",
+      "target": "FirebaseMessagingVendorBinary",
+      "artifact": "FirebaseMessaging.xcframework",
+      "relativePath": "FirebaseMessaging/FirebaseMessaging.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "FirebaseABTesting",
+      "target": "FirebaseABTestingVendorBinary",
+      "artifact": "FirebaseABTesting.xcframework",
+      "relativePath": "FirebasePerformance/FirebaseABTesting.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "FirebaseCoreExtension",
+      "target": "FirebaseCoreExtensionVendorBinary",
+      "artifact": "FirebaseCoreExtension.xcframework",
+      "relativePath": "FirebasePerformance/FirebaseCoreExtension.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "FirebasePerformance",
+      "target": "FirebasePerformanceVendorBinary",
+      "artifact": "FirebasePerformance.xcframework",
+      "relativePath": "FirebasePerformance/FirebasePerformance.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "FirebaseRemoteConfig",
+      "target": "FirebaseRemoteConfigVendorBinary",
+      "artifact": "FirebaseRemoteConfig.xcframework",
+      "relativePath": "FirebasePerformance/FirebaseRemoteConfig.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "FirebaseRemoteConfigInterop",
+      "target": "FirebaseRemoteConfigInteropVendorBinary",
+      "artifact": "FirebaseRemoteConfigInterop.xcframework",
+      "relativePath": "FirebasePerformance/FirebaseRemoteConfigInterop.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "FirebaseSessions",
+      "target": "FirebaseSessionsVendorBinary",
+      "artifact": "FirebaseSessions.xcframework",
+      "relativePath": "FirebasePerformance/FirebaseSessions.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "FirebaseSharedSwift",
+      "target": "FirebaseSharedSwiftVendorBinary",
+      "artifact": "FirebaseSharedSwift.xcframework",
+      "relativePath": "FirebasePerformance/FirebaseSharedSwift.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "GoogleDataTransport",
+      "target": "GoogleDataTransportVendorBinary",
+      "artifact": "GoogleDataTransport.xcframework",
+      "relativePath": "FirebasePerformance/GoogleDataTransport.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "Promises",
+      "target": "PromisesVendorBinary",
+      "artifact": "Promises.xcframework",
+      "relativePath": "FirebasePerformance/Promises.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppAuth",
+      "target": "AppAuthVendorBinary",
+      "artifact": "AppAuth.xcframework",
+      "relativePath": "GoogleSignIn/AppAuth.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "AppCheckCore",
+      "target": "AppCheckCoreVendorBinary",
+      "artifact": "AppCheckCore.xcframework",
+      "relativePath": "GoogleSignIn/AppCheckCore.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "GTMAppAuth",
+      "target": "GTMAppAuthVendorBinary",
+      "artifact": "GTMAppAuth.xcframework",
+      "relativePath": "GoogleSignIn/GTMAppAuth.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "GoogleSignIn",
+      "target": "GoogleSignInVendorBinary",
+      "artifact": "GoogleSignIn.xcframework",
+      "relativePath": "GoogleSignIn/GoogleSignIn.xcframework"
+    }
+  ]
+}

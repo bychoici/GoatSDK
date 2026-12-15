@@ -1,0 +1,36 @@
+{
+  "plugin": "GoatPluginVK",
+  "managerProduct": "VKSdkManager",
+  "vendorScanRoot": "example-ios-objc/GOAT_LIB/VK",
+  "maxLayout": false,
+  "vendorStaging": "xcframework-directory",
+  "entries": [
+    {
+      "kind": "manager",
+      "basename": "VKSdkManager",
+      "target": "VKSdkManagerBinary",
+      "zip": "VKSdkManager.xcframework.zip"
+    },
+    {
+      "kind": "vendor",
+      "basename": "VKCaptchaSDK",
+      "target": "VKCaptchaSDKVendorBinary",
+      "artifact": "VKCaptchaSDK.xcframework",
+      "relativePath": "VKCaptchaSDK/VKCaptchaSDK.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "VKID",
+      "target": "VKIDVendorBinary",
+      "artifact": "VKID.xcframework",
+      "relativePath": "VKID/VKID.xcframework"
+    },
+    {
+      "kind": "vendor",
+      "basename": "VKIDCore",
+      "target": "VKIDCoreVendorBinary",
+      "artifact": "VKIDCore.xcframework",
+      "relativePath": "VKIDCore/VKIDCore.xcframework"
+    }
+  ]
+}

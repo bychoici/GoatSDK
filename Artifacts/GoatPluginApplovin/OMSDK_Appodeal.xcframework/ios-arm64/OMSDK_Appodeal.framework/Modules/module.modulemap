@@ -1,0 +1,5 @@
+framework module OMSDK_Appodeal {
+    umbrella header "OMIDImports.h"
+    export *
+    module * { export * }
+}
