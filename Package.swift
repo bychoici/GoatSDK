@@ -49,6 +49,7 @@ let package = Package(
             linkerSettings: [
                 .linkedLibrary("c++"),
                 .linkedLibrary("compression"),
+                .linkedLibrary("resolv"),
                 .linkedLibrary("sqlite3"),
                 .linkedLibrary("z"),
                 .linkedFramework("Accelerate"),
@@ -303,6 +304,10 @@ let package = Package(
             name: "GoatPluginVK",
             dependencies: ["GoatSDKCore", "VKSdkManagerBinary", "VKVKCaptchaSDKVendorBinary", "VKVKIDVendorBinary", "VKVKIDCoreVendorBinary"],
             path: "Sources/GoatPluginVK",
+            resources: [
+                .copy("VKID-Resources.bundle"),
+                .copy("VKID-Core-Resources.bundle"),
+            ],
         ),
 
         .binaryTarget(
@@ -311,8 +316,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AdsGlobalPAGAdSDKVendorBinary",
-            url: "https://repo.goatgames.com/artifactory/goatgames/com/goatgames/sdk/spm-ios-PAGAdSDK/5.13.4-1f3da130bfa73077/spm-ios-PAGAdSDK-5.13.4-1f3da130bfa73077.zip",
-            checksum: "1f3da130bfa73077f9ca1f1278745ed709fe0592936d08a0c54bdfb945a2f9dd"
+            url: "https://repo.goatgames.com/artifactory/goatgames/com/goatgames/sdk/spm-ios-PAGAdSDK/5.13.5-53be1c31cf01b0d4/spm-ios-PAGAdSDK-5.13.5-53be1c31cf01b0d4.zip",
+            checksum: "53be1c31cf01b0d499a4457fa6dfbf9eac28686f5c2f6d6954d163d05dacb090"
         ),
         .binaryTarget(
             name: "AdsGlobalTikTokBusinessSDKVendorBinary",
@@ -536,52 +541,59 @@ let package = Package(
         .target(
             name: "GoatPluginApplovinMediationGoogle",
             dependencies: ["GoatPluginApplovin"],
-            path: "Sources/GoatPluginApplovinMediationGoogle"
+            path: "Sources/GoatPluginApplovinMediationGoogle",
         ),
         .target(
             name: "GoatPluginApplovinMediationMeta",
             dependencies: ["GoatPluginApplovin", "AppLovinMediationFacebookAdapterAppLovinMediationFacebookAdapterVendorBinary", "FBAudienceNetworkFBAudienceNetworkVendorBinary"],
-            path: "Sources/GoatPluginApplovinMediationMeta"
+            path: "Sources/GoatPluginApplovinMediationMeta",
         ),
         .target(
             name: "GoatPluginApplovinMediationMintegral",
             dependencies: ["GoatPluginApplovin", "AdsGlobalPAGAdSDKVendorBinary", "AdsGlobalTikTokBusinessSDKVendorBinary", "AppLovinMediationMintegralAdapterAppLovinMediationMintegralAdapterVendorBinary", "MintegralAdSDKMTGSDKBannerVendorBinary", "MintegralAdSDKMTGSDKBiddingVendorBinary", "MintegralAdSDKMTGSDKInterstitialVideoVendorBinary", "MintegralAdSDKMTGSDKNativeAdvancedVendorBinary", "MintegralAdSDKMTGSDKNewInterstitialVendorBinary", "MintegralAdSDKMTGSDKRewardVendorBinary", "MintegralAdSDKMTGSDKSplashVendorBinary", "MintegralAdSDKMTGSDKVendorBinary"],
-            path: "Sources/GoatPluginApplovinMediationMintegral"
+            path: "Sources/GoatPluginApplovinMediationMintegral",
+            resources: [
+                .copy("PAGAdSDK.bundle"),
+                .copy("MTGResources.bundle"),
+            ],
         ),
         .target(
             name: "GoatPluginApplovinMediationPangle",
             dependencies: ["GoatPluginApplovin", "AdsGlobalPAGAdSDKVendorBinary", "AdsGlobalTikTokBusinessSDKVendorBinary", "AppLovinMediationByteDanceAdapterAppLovinMediationByteDanceAdapterVendorBinary"],
-            path: "Sources/GoatPluginApplovinMediationPangle"
+            path: "Sources/GoatPluginApplovinMediationPangle",
+            resources: [
+                .copy("PAGAdSDK.bundle"),
+            ],
         ),
         .target(
             name: "GoatPluginApplovinMediationUnityAds",
             dependencies: ["GoatPluginApplovin", "AppLovinMediationUnityAdsAdapterAppLovinMediationUnityAdsAdapterVendorBinary", "UnityAdsUnityAdsVendorBinary", "UnityCoherenceLibUnityCoherenceLibVendorBinary"],
-            path: "Sources/GoatPluginApplovinMediationUnityAds"
+            path: "Sources/GoatPluginApplovinMediationUnityAds",
         ),
         .target(
             name: "GoatPluginApplovinMediationBidMachine",
             dependencies: ["GoatPluginApplovin", "AppLovinMediationBidMachineAdapterAppLovinMediationBidMachineAdapterVendorBinary", "BidMachineBidMachineVendorBinary", "OMSDKAppodealOMSDKAppodealVendorBinary"],
-            path: "Sources/GoatPluginApplovinMediationBidMachine"
+            path: "Sources/GoatPluginApplovinMediationBidMachine",
         ),
         .target(
             name: "GoatPluginApplovinMediationMoloco",
             dependencies: ["GoatPluginApplovin", "AppLovinMediationMolocoAdapterAppLovinMediationMolocoAdapterVendorBinary", "MolocoSDKiOSMolocoSDKVendorBinary"],
-            path: "Sources/GoatPluginApplovinMediationMoloco"
+            path: "Sources/GoatPluginApplovinMediationMoloco",
         ),
         .target(
             name: "GoatPluginApplovinMediationYandex",
             dependencies: ["GoatPluginApplovin", "AppLovinMediationYandexAdapterAppLovinMediationYandexAdapterVendorBinary", "AppMetricaAdSupportAppMetricaAdSupportVendorBinary", "AppMetricaCoreAppMetricaCoreVendorBinary", "AppMetricaCoreExtensionAppMetricaCoreExtensionVendorBinary", "AppMetricaCoreUtilsAppMetricaCoreUtilsVendorBinary", "AppMetricaCrashesAppMetricaCrashesVendorBinary", "AppMetricaEncodingUtilsAppMetricaEncodingUtilsVendorBinary", "AppMetricaFMDBAppMetricaFMDBVendorBinary", "AppMetricaHostStateAppMetricaHostStateVendorBinary", "AppMetricaIDSyncAppMetricaIDSyncVendorBinary", "AppMetricaIdentifiersAppMetricaIdentifiersVendorBinary", "AppMetricaKeychainAppMetricaKeychainVendorBinary", "AppMetricaLibraryAdapterAppMetricaLibraryAdapterVendorBinary", "AppMetricaLogAppMetricaLogVendorBinary", "AppMetricaLogSwiftAppMetricaLogSwiftVendorBinary", "AppMetricaNetworkAppMetricaNetworkVendorBinary", "AppMetricaPlatformAppMetricaPlatformVendorBinary", "AppMetricaProtobufAppMetricaProtobufVendorBinary", "AppMetricaProtobufUtilsAppMetricaProtobufUtilsVendorBinary", "AppMetricaStorageUtilsAppMetricaStorageUtilsVendorBinary", "AppMetricaSynchronizationAppMetricaSynchronizationVendorBinary", "IronSourceAdQualitySDKIronSourceAdQualitySDKVendorBinary", "KSCrashKSCrashVendorBinary", "YandexMobileAdsYandexMobileAdsVendorBinary"],
-            path: "Sources/GoatPluginApplovinMediationYandex"
+            path: "Sources/GoatPluginApplovinMediationYandex",
         ),
         .target(
             name: "GoatPluginApplovinMediationLiftoff",
             dependencies: ["GoatPluginApplovin"],
-            path: "Sources/GoatPluginApplovinMediationLiftoff"
+            path: "Sources/GoatPluginApplovinMediationLiftoff",
         ),
         .target(
             name: "GoatPluginApplovinMediationChartboost",
             dependencies: ["GoatPluginApplovin"],
-            path: "Sources/GoatPluginApplovinMediationChartboost"
+            path: "Sources/GoatPluginApplovinMediationChartboost",
         ),
         .target(
             name: "GoatPluginApplovinMediationAll",
