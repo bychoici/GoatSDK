@@ -311,8 +311,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AdsGlobalPAGAdSDKVendorBinary",
-            url: "https://repo.goatgames.com/artifactory/goatgames/com/goatgames/sdk/spm-ios-PAGAdSDK/5.13.3-e75b8615c37b6f7f/spm-ios-PAGAdSDK-5.13.3-e75b8615c37b6f7f.zip",
-            checksum: "e75b8615c37b6f7f3a905686c27dbd15d548f0f5472711888c5e868f9e60698c"
+            url: "https://repo.goatgames.com/artifactory/goatgames/com/goatgames/sdk/spm-ios-PAGAdSDK/5.13.4-1f3da130bfa73077/spm-ios-PAGAdSDK-5.13.4-1f3da130bfa73077.zip",
+            checksum: "1f3da130bfa73077f9ca1f1278745ed709fe0592936d08a0c54bdfb945a2f9dd"
         ),
         .binaryTarget(
             name: "AdsGlobalTikTokBusinessSDKVendorBinary",
