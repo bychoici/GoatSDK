@@ -1,6 +1,6 @@
 {
   "scheme": "artifactory-binary-target",
-  "packageReleaseTag": "5.13.5",
+  "packageReleaseTag": "5.13.6",
   "artifactoryBase": "https://repo.goatgames.com/artifactory",
   "artifactoryRepoPath": "goatgames/com/goatgames/sdk",
   "entries": [
@@ -10,8 +10,8 @@
       "artifact": "PAGAdSDK.xcframework",
       "artifactRel": "Artifacts/GoatPluginApplovin/PAGAdSDK.xcframework",
       "artifactId": "spm-ios-PAGAdSDK",
-      "version": "5.13.5-53be1c31cf01b0d4",
-      "url": "https://repo.goatgames.com/artifactory/goatgames/com/goatgames/sdk/spm-ios-PAGAdSDK/5.13.5-53be1c31cf01b0d4/spm-ios-PAGAdSDK-5.13.5-53be1c31cf01b0d4.zip",
+      "version": "5.13.6-53be1c31cf01b0d4",
+      "url": "https://repo.goatgames.com/artifactory/goatgames/com/goatgames/sdk/spm-ios-PAGAdSDK/5.13.6-53be1c31cf01b0d4/spm-ios-PAGAdSDK-5.13.6-53be1c31cf01b0d4.zip",
       "checksum": "53be1c31cf01b0d499a4457fa6dfbf9eac28686f5c2f6d6954d163d05dacb090",
       "localZip": ".release-staging/spm-remote-zips/GoatPluginApplovin/PAGAdSDK.xcframework.zip",
       "gitignorePaths": [

@@ -68,12 +68,12 @@ let package = Package(
             path: "Artifacts/GoatPluginAppsflyer/AppsFlyerSdkManager.xcframework.zip"
         ),
         .binaryTarget(
-            name: "AppsflyerAppsFlyerLibVendorBinary",
+            name: "AppsFlyerLibVendorBinary",
             path: "Artifacts/GoatPluginAppsflyer/AppsFlyerLib.xcframework"
         ),
         .target(
             name: "GoatPluginAppsflyer",
-            dependencies: ["GoatSDKCore", "AppsFlyerSdkManagerBinary", "AppsflyerAppsFlyerLibVendorBinary"],
+            dependencies: ["GoatSDKCore", "AppsFlyerSdkManagerBinary", "AppsFlyerLibVendorBinary"],
             path: "Sources/GoatPluginAppsflyer",
         ),
 
@@ -82,28 +82,28 @@ let package = Package(
             path: "Artifacts/GoatPluginFacebook/FacebookSdkManager.xcframework.zip"
         ),
         .binaryTarget(
-            name: "FacebookFBAEMKitVendorBinary",
+            name: "FBAEMKitVendorBinary",
             path: "Artifacts/GoatPluginFacebook/FBAEMKit.xcframework"
         ),
         .binaryTarget(
-            name: "FacebookFBSDKCoreKitVendorBinary",
+            name: "FBSDKCoreKitVendorBinary",
             path: "Artifacts/GoatPluginFacebook/FBSDKCoreKit.xcframework"
         ),
         .binaryTarget(
-            name: "FacebookFBSDKCoreKitBasicsVendorBinary",
+            name: "FBSDKCoreKitBasicsVendorBinary",
             path: "Artifacts/GoatPluginFacebook/FBSDKCoreKit_Basics.xcframework"
         ),
         .binaryTarget(
-            name: "FacebookFBSDKLoginKitVendorBinary",
+            name: "FBSDKLoginKitVendorBinary",
             path: "Artifacts/GoatPluginFacebook/FBSDKLoginKit.xcframework"
         ),
         .binaryTarget(
-            name: "FacebookFBSDKShareKitVendorBinary",
+            name: "FBSDKShareKitVendorBinary",
             path: "Artifacts/GoatPluginFacebook/FBSDKShareKit.xcframework"
         ),
         .target(
             name: "GoatPluginFacebook",
-            dependencies: ["GoatSDKCore", "FacebookSdkManagerBinary", "FacebookFBAEMKitVendorBinary", "FacebookFBSDKCoreKitVendorBinary", "FacebookFBSDKCoreKitBasicsVendorBinary", "FacebookFBSDKLoginKitVendorBinary", "FacebookFBSDKShareKitVendorBinary"],
+            dependencies: ["GoatSDKCore", "FacebookSdkManagerBinary", "FBAEMKitVendorBinary", "FBSDKCoreKitVendorBinary", "FBSDKCoreKitBasicsVendorBinary", "FBSDKLoginKitVendorBinary", "FBSDKShareKitVendorBinary"],
             path: "Sources/GoatPluginFacebook",
             linkerSettings: [
                 .linkedLibrary("c++"),
@@ -117,128 +117,128 @@ let package = Package(
             path: "Artifacts/GoatPluginFirebase/FirebaseSdkManager.xcframework.zip"
         ),
         .binaryTarget(
-            name: "FirebaseFBLPromisesVendorBinary",
+            name: "FBLPromisesVendorBinary",
             path: "Artifacts/GoatPluginFirebase/FBLPromises.xcframework"
         ),
         .binaryTarget(
-            name: "FirebaseFirebaseAnalyticsVendorBinary",
+            name: "FirebaseAnalyticsVendorBinary",
             path: "Artifacts/GoatPluginFirebase/FirebaseAnalytics.xcframework"
         ),
         .binaryTarget(
-            name: "FirebaseFirebaseCoreVendorBinary",
+            name: "FirebaseCoreVendorBinary",
             path: "Artifacts/GoatPluginFirebase/FirebaseCore.xcframework"
         ),
         .binaryTarget(
-            name: "FirebaseFirebaseCoreInternalVendorBinary",
+            name: "FirebaseCoreInternalVendorBinary",
             path: "Artifacts/GoatPluginFirebase/FirebaseCoreInternal.xcframework"
         ),
         .binaryTarget(
-            name: "FirebaseFirebaseInstallationsVendorBinary",
+            name: "FirebaseInstallationsVendorBinary",
             path: "Artifacts/GoatPluginFirebase/FirebaseInstallations.xcframework"
         ),
         .binaryTarget(
-            name: "FirebaseGoogleAdsOnDeviceConversionVendorBinary",
+            name: "GoogleAdsOnDeviceConversionVendorBinary",
             path: "Artifacts/GoatPluginFirebase/GoogleAdsOnDeviceConversion.xcframework"
         ),
         .binaryTarget(
-            name: "FirebaseGoogleAppMeasurementVendorBinary",
+            name: "GoogleAppMeasurementVendorBinary",
             path: "Artifacts/GoatPluginFirebase/GoogleAppMeasurement.xcframework"
         ),
         .binaryTarget(
-            name: "FirebaseGoogleAppMeasurementIdentitySupportVendorBinary",
+            name: "GoogleAppMeasurementIdentitySupportVendorBinary",
             path: "Artifacts/GoatPluginFirebase/GoogleAppMeasurementIdentitySupport.xcframework"
         ),
         .binaryTarget(
-            name: "FirebaseGoogleUtilitiesVendorBinary",
+            name: "GoogleUtilitiesVendorBinary",
             path: "Artifacts/GoatPluginFirebase/GoogleUtilities.xcframework"
         ),
         .binaryTarget(
-            name: "FirebasenanopbVendorBinary",
+            name: "nanopbVendorBinary",
             path: "Artifacts/GoatPluginFirebase/nanopb.xcframework"
         ),
         .binaryTarget(
-            name: "FirebaseFirebaseAppCheckInteropVendorBinary",
+            name: "FirebaseAppCheckInteropVendorBinary",
             path: "Artifacts/GoatPluginFirebase/FirebaseAppCheckInterop.xcframework"
         ),
         .binaryTarget(
-            name: "FirebaseFirebaseAuthVendorBinary",
+            name: "FirebaseAuthVendorBinary",
             path: "Artifacts/GoatPluginFirebase/FirebaseAuth.xcframework"
         ),
         .binaryTarget(
-            name: "FirebaseFirebaseAuthInteropVendorBinary",
+            name: "FirebaseAuthInteropVendorBinary",
             path: "Artifacts/GoatPluginFirebase/FirebaseAuthInterop.xcframework"
         ),
         .binaryTarget(
-            name: "FirebaseGTMSessionFetcherVendorBinary",
+            name: "GTMSessionFetcherVendorBinary",
             path: "Artifacts/GoatPluginFirebase/GTMSessionFetcher.xcframework"
         ),
         .binaryTarget(
-            name: "FirebaseRecaptchaInteropVendorBinary",
+            name: "RecaptchaInteropVendorBinary",
             path: "Artifacts/GoatPluginFirebase/RecaptchaInterop.xcframework"
         ),
         .binaryTarget(
-            name: "FirebaseFirebaseCrashlyticsVendorBinary",
+            name: "FirebaseCrashlyticsVendorBinary",
             path: "Artifacts/GoatPluginFirebase/FirebaseCrashlytics.xcframework"
         ),
         .binaryTarget(
-            name: "FirebaseFirebaseMessagingVendorBinary",
+            name: "FirebaseMessagingVendorBinary",
             path: "Artifacts/GoatPluginFirebase/FirebaseMessaging.xcframework"
         ),
         .binaryTarget(
-            name: "FirebaseFirebaseABTestingVendorBinary",
+            name: "FirebaseABTestingVendorBinary",
             path: "Artifacts/GoatPluginFirebase/FirebaseABTesting.xcframework"
         ),
         .binaryTarget(
-            name: "FirebaseFirebaseCoreExtensionVendorBinary",
+            name: "FirebaseCoreExtensionVendorBinary",
             path: "Artifacts/GoatPluginFirebase/FirebaseCoreExtension.xcframework"
         ),
         .binaryTarget(
-            name: "FirebaseFirebasePerformanceVendorBinary",
+            name: "FirebasePerformanceVendorBinary",
             path: "Artifacts/GoatPluginFirebase/FirebasePerformance.xcframework"
         ),
         .binaryTarget(
-            name: "FirebaseFirebaseRemoteConfigVendorBinary",
+            name: "FirebaseRemoteConfigVendorBinary",
             path: "Artifacts/GoatPluginFirebase/FirebaseRemoteConfig.xcframework"
         ),
         .binaryTarget(
-            name: "FirebaseFirebaseRemoteConfigInteropVendorBinary",
+            name: "FirebaseRemoteConfigInteropVendorBinary",
             path: "Artifacts/GoatPluginFirebase/FirebaseRemoteConfigInterop.xcframework"
         ),
         .binaryTarget(
-            name: "FirebaseFirebaseSessionsVendorBinary",
+            name: "FirebaseSessionsVendorBinary",
             path: "Artifacts/GoatPluginFirebase/FirebaseSessions.xcframework"
         ),
         .binaryTarget(
-            name: "FirebaseFirebaseSharedSwiftVendorBinary",
+            name: "FirebaseSharedSwiftVendorBinary",
             path: "Artifacts/GoatPluginFirebase/FirebaseSharedSwift.xcframework"
         ),
         .binaryTarget(
-            name: "FirebaseGoogleDataTransportVendorBinary",
+            name: "GoogleDataTransportVendorBinary",
             path: "Artifacts/GoatPluginFirebase/GoogleDataTransport.xcframework"
         ),
         .binaryTarget(
-            name: "FirebasePromisesVendorBinary",
+            name: "PromisesVendorBinary",
             path: "Artifacts/GoatPluginFirebase/Promises.xcframework"
         ),
         .binaryTarget(
-            name: "FirebaseAppAuthVendorBinary",
+            name: "AppAuthVendorBinary",
             path: "Artifacts/GoatPluginFirebase/AppAuth.xcframework"
         ),
         .binaryTarget(
-            name: "FirebaseAppCheckCoreVendorBinary",
+            name: "AppCheckCoreVendorBinary",
             path: "Artifacts/GoatPluginFirebase/AppCheckCore.xcframework"
         ),
         .binaryTarget(
-            name: "FirebaseGTMAppAuthVendorBinary",
+            name: "GTMAppAuthVendorBinary",
             path: "Artifacts/GoatPluginFirebase/GTMAppAuth.xcframework"
         ),
         .binaryTarget(
-            name: "FirebaseGoogleSignInVendorBinary",
+            name: "GoogleSignInVendorBinary",
             path: "Artifacts/GoatPluginFirebase/GoogleSignIn.xcframework"
         ),
         .target(
             name: "GoatPluginFirebase",
-            dependencies: ["GoatSDKCore", "FirebaseSdkManagerBinary", "FirebaseFBLPromisesVendorBinary", "FirebaseFirebaseAnalyticsVendorBinary", "FirebaseFirebaseCoreVendorBinary", "FirebaseFirebaseCoreInternalVendorBinary", "FirebaseFirebaseInstallationsVendorBinary", "FirebaseGoogleAdsOnDeviceConversionVendorBinary", "FirebaseGoogleAppMeasurementVendorBinary", "FirebaseGoogleAppMeasurementIdentitySupportVendorBinary", "FirebaseGoogleUtilitiesVendorBinary", "FirebasenanopbVendorBinary", "FirebaseFirebaseAppCheckInteropVendorBinary", "FirebaseFirebaseAuthVendorBinary", "FirebaseFirebaseAuthInteropVendorBinary", "FirebaseGTMSessionFetcherVendorBinary", "FirebaseRecaptchaInteropVendorBinary", "FirebaseFirebaseCrashlyticsVendorBinary", "FirebaseFirebaseMessagingVendorBinary", "FirebaseFirebaseABTestingVendorBinary", "FirebaseFirebaseCoreExtensionVendorBinary", "FirebaseFirebasePerformanceVendorBinary", "FirebaseFirebaseRemoteConfigVendorBinary", "FirebaseFirebaseRemoteConfigInteropVendorBinary", "FirebaseFirebaseSessionsVendorBinary", "FirebaseFirebaseSharedSwiftVendorBinary", "FirebaseGoogleDataTransportVendorBinary", "FirebasePromisesVendorBinary", "FirebaseAppAuthVendorBinary", "FirebaseAppCheckCoreVendorBinary", "FirebaseGTMAppAuthVendorBinary", "FirebaseGoogleSignInVendorBinary"],
+            dependencies: ["GoatSDKCore", "FirebaseSdkManagerBinary", "FBLPromisesVendorBinary", "FirebaseAnalyticsVendorBinary", "FirebaseCoreVendorBinary", "FirebaseCoreInternalVendorBinary", "FirebaseInstallationsVendorBinary", "GoogleAdsOnDeviceConversionVendorBinary", "GoogleAppMeasurementVendorBinary", "GoogleAppMeasurementIdentitySupportVendorBinary", "GoogleUtilitiesVendorBinary", "nanopbVendorBinary", "FirebaseAppCheckInteropVendorBinary", "FirebaseAuthVendorBinary", "FirebaseAuthInteropVendorBinary", "GTMSessionFetcherVendorBinary", "RecaptchaInteropVendorBinary", "FirebaseCrashlyticsVendorBinary", "FirebaseMessagingVendorBinary", "FirebaseABTestingVendorBinary", "FirebaseCoreExtensionVendorBinary", "FirebasePerformanceVendorBinary", "FirebaseRemoteConfigVendorBinary", "FirebaseRemoteConfigInteropVendorBinary", "FirebaseSessionsVendorBinary", "FirebaseSharedSwiftVendorBinary", "GoogleDataTransportVendorBinary", "PromisesVendorBinary", "AppAuthVendorBinary", "AppCheckCoreVendorBinary", "GTMAppAuthVendorBinary", "GoogleSignInVendorBinary"],
             path: "Sources/GoatPluginFirebase",
             linkerSettings: [
                 .linkedLibrary("c++"),
@@ -254,12 +254,12 @@ let package = Package(
             path: "Artifacts/GoatPluginTiktok/TiktokSdkManager.xcframework.zip"
         ),
         .binaryTarget(
-            name: "TiktokTikTokBusinessSDKVendorBinary",
+            name: "TikTokBusinessSDKVendorBinary",
             path: "Artifacts/GoatPluginTiktok/TikTokBusinessSDK.xcframework"
         ),
         .target(
             name: "GoatPluginTiktok",
-            dependencies: ["GoatSDKCore", "TiktokSdkManagerBinary", "TiktokTikTokBusinessSDKVendorBinary"],
+            dependencies: ["GoatSDKCore", "TiktokSdkManagerBinary", "TikTokBusinessSDKVendorBinary"],
             path: "Sources/GoatPluginTiktok",
             linkerSettings: [
                 .linkedLibrary("c++"),
@@ -271,16 +271,16 @@ let package = Package(
             path: "Artifacts/GoatPluginNaver/NaverSdkManager.xcframework.zip"
         ),
         .binaryTarget(
-            name: "NaverNidCoreVendorBinary",
+            name: "NidCoreVendorBinary",
             path: "Artifacts/GoatPluginNaver/NidCore.xcframework"
         ),
         .binaryTarget(
-            name: "NaverNidThirdPartyLoginVendorBinary",
+            name: "NidThirdPartyLoginVendorBinary",
             path: "Artifacts/GoatPluginNaver/NidThirdPartyLogin.xcframework"
         ),
         .target(
             name: "GoatPluginNaver",
-            dependencies: ["GoatSDKCore", "NaverSdkManagerBinary", "NaverNidCoreVendorBinary", "NaverNidThirdPartyLoginVendorBinary"],
+            dependencies: ["GoatSDKCore", "NaverSdkManagerBinary", "NidCoreVendorBinary", "NidThirdPartyLoginVendorBinary"],
             path: "Sources/GoatPluginNaver",
         ),
 
@@ -289,25 +289,21 @@ let package = Package(
             path: "Artifacts/GoatPluginVK/VKSdkManager.xcframework.zip"
         ),
         .binaryTarget(
-            name: "VKVKCaptchaSDKVendorBinary",
+            name: "VKCaptchaSDKVendorBinary",
             path: "Artifacts/GoatPluginVK/VKCaptchaSDK.xcframework"
         ),
         .binaryTarget(
-            name: "VKVKIDVendorBinary",
+            name: "VKIDVendorBinary",
             path: "Artifacts/GoatPluginVK/VKID.xcframework"
         ),
         .binaryTarget(
-            name: "VKVKIDCoreVendorBinary",
+            name: "VKIDCoreVendorBinary",
             path: "Artifacts/GoatPluginVK/VKIDCore.xcframework"
         ),
         .target(
             name: "GoatPluginVK",
-            dependencies: ["GoatSDKCore", "VKSdkManagerBinary", "VKVKCaptchaSDKVendorBinary", "VKVKIDVendorBinary", "VKVKIDCoreVendorBinary"],
+            dependencies: ["GoatSDKCore", "VKSdkManagerBinary", "VKCaptchaSDKVendorBinary", "VKIDVendorBinary", "VKIDCoreVendorBinary"],
             path: "Sources/GoatPluginVK",
-            resources: [
-                .copy("VKID-Resources.bundle"),
-                .copy("VKID-Core-Resources.bundle"),
-            ],
         ),
 
         .binaryTarget(
@@ -315,217 +311,213 @@ let package = Package(
             path: "Artifacts/GoatPluginApplovin/MaxSdkManager.xcframework.zip"
         ),
         .binaryTarget(
-            name: "AdsGlobalPAGAdSDKVendorBinary",
-            url: "https://repo.goatgames.com/artifactory/goatgames/com/goatgames/sdk/spm-ios-PAGAdSDK/5.13.5-53be1c31cf01b0d4/spm-ios-PAGAdSDK-5.13.5-53be1c31cf01b0d4.zip",
+            name: "PAGAdSDKVendorBinary",
+            url: "https://repo.goatgames.com/artifactory/goatgames/com/goatgames/sdk/spm-ios-PAGAdSDK/5.13.6-53be1c31cf01b0d4/spm-ios-PAGAdSDK-5.13.6-53be1c31cf01b0d4.zip",
             checksum: "53be1c31cf01b0d499a4457fa6dfbf9eac28686f5c2f6d6954d163d05dacb090"
         ),
         .binaryTarget(
-            name: "AdsGlobalTikTokBusinessSDKVendorBinary",
-            path: "Artifacts/GoatPluginApplovin/TikTokBusinessSDK.xcframework"
-        ),
-        .binaryTarget(
-            name: "AppLovinMediationBidMachineAdapterAppLovinMediationBidMachineAdapterVendorBinary",
+            name: "AppLovinMediationBidMachineAdapterVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppLovinMediationBidMachineAdapter.xcframework"
         ),
         .binaryTarget(
-            name: "AppLovinMediationByteDanceAdapterAppLovinMediationByteDanceAdapterVendorBinary",
+            name: "AppLovinMediationByteDanceAdapterVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppLovinMediationByteDanceAdapter.xcframework"
         ),
         .binaryTarget(
-            name: "AppLovinMediationFacebookAdapterAppLovinMediationFacebookAdapterVendorBinary",
+            name: "AppLovinMediationFacebookAdapterVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppLovinMediationFacebookAdapter.xcframework"
         ),
         .binaryTarget(
-            name: "AppLovinMediationGoogleAdapterAppLovinMediationGoogleAdapterVendorBinary",
+            name: "AppLovinMediationGoogleAdapterVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppLovinMediationGoogleAdapter.xcframework"
         ),
         .binaryTarget(
-            name: "AppLovinMediationMintegralAdapterAppLovinMediationMintegralAdapterVendorBinary",
+            name: "AppLovinMediationMintegralAdapterVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppLovinMediationMintegralAdapter.xcframework"
         ),
         .binaryTarget(
-            name: "AppLovinMediationMolocoAdapterAppLovinMediationMolocoAdapterVendorBinary",
+            name: "AppLovinMediationMolocoAdapterVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppLovinMediationMolocoAdapter.xcframework"
         ),
         .binaryTarget(
-            name: "AppLovinMediationUnityAdsAdapterAppLovinMediationUnityAdsAdapterVendorBinary",
+            name: "AppLovinMediationUnityAdsAdapterVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppLovinMediationUnityAdsAdapter.xcframework"
         ),
         .binaryTarget(
-            name: "AppLovinMediationYandexAdapterAppLovinMediationYandexAdapterVendorBinary",
+            name: "AppLovinMediationYandexAdapterVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppLovinMediationYandexAdapter.xcframework"
         ),
         .binaryTarget(
-            name: "AppLovinSDKAppLovinSDKVendorBinary",
+            name: "AppLovinSDKVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppLovinSDK.xcframework"
         ),
         .binaryTarget(
-            name: "AppMetricaAdSupportAppMetricaAdSupportVendorBinary",
+            name: "AppMetricaAdSupportVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppMetricaAdSupport.xcframework"
         ),
         .binaryTarget(
-            name: "AppMetricaCoreAppMetricaCoreVendorBinary",
+            name: "AppMetricaCoreVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppMetricaCore.xcframework"
         ),
         .binaryTarget(
-            name: "AppMetricaCoreExtensionAppMetricaCoreExtensionVendorBinary",
+            name: "AppMetricaCoreExtensionVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppMetricaCoreExtension.xcframework"
         ),
         .binaryTarget(
-            name: "AppMetricaCoreUtilsAppMetricaCoreUtilsVendorBinary",
+            name: "AppMetricaCoreUtilsVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppMetricaCoreUtils.xcframework"
         ),
         .binaryTarget(
-            name: "AppMetricaCrashesAppMetricaCrashesVendorBinary",
+            name: "AppMetricaCrashesVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppMetricaCrashes.xcframework"
         ),
         .binaryTarget(
-            name: "AppMetricaEncodingUtilsAppMetricaEncodingUtilsVendorBinary",
+            name: "AppMetricaEncodingUtilsVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppMetricaEncodingUtils.xcframework"
         ),
         .binaryTarget(
-            name: "AppMetricaFMDBAppMetricaFMDBVendorBinary",
+            name: "AppMetricaFMDBVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppMetricaFMDB.xcframework"
         ),
         .binaryTarget(
-            name: "AppMetricaHostStateAppMetricaHostStateVendorBinary",
+            name: "AppMetricaHostStateVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppMetricaHostState.xcframework"
         ),
         .binaryTarget(
-            name: "AppMetricaIDSyncAppMetricaIDSyncVendorBinary",
+            name: "AppMetricaIDSyncVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppMetricaIDSync.xcframework"
         ),
         .binaryTarget(
-            name: "AppMetricaIdentifiersAppMetricaIdentifiersVendorBinary",
+            name: "AppMetricaIdentifiersVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppMetricaIdentifiers.xcframework"
         ),
         .binaryTarget(
-            name: "AppMetricaKeychainAppMetricaKeychainVendorBinary",
+            name: "AppMetricaKeychainVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppMetricaKeychain.xcframework"
         ),
         .binaryTarget(
-            name: "AppMetricaLibraryAdapterAppMetricaLibraryAdapterVendorBinary",
+            name: "AppMetricaLibraryAdapterVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppMetricaLibraryAdapter.xcframework"
         ),
         .binaryTarget(
-            name: "AppMetricaLogAppMetricaLogVendorBinary",
+            name: "AppMetricaLogVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppMetricaLog.xcframework"
         ),
         .binaryTarget(
-            name: "AppMetricaLogSwiftAppMetricaLogSwiftVendorBinary",
+            name: "AppMetricaLogSwiftVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppMetricaLogSwift.xcframework"
         ),
         .binaryTarget(
-            name: "AppMetricaNetworkAppMetricaNetworkVendorBinary",
+            name: "AppMetricaNetworkVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppMetricaNetwork.xcframework"
         ),
         .binaryTarget(
-            name: "AppMetricaPlatformAppMetricaPlatformVendorBinary",
+            name: "AppMetricaPlatformVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppMetricaPlatform.xcframework"
         ),
         .binaryTarget(
-            name: "AppMetricaProtobufAppMetricaProtobufVendorBinary",
+            name: "AppMetricaProtobufVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppMetricaProtobuf.xcframework"
         ),
         .binaryTarget(
-            name: "AppMetricaProtobufUtilsAppMetricaProtobufUtilsVendorBinary",
+            name: "AppMetricaProtobufUtilsVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppMetricaProtobufUtils.xcframework"
         ),
         .binaryTarget(
-            name: "AppMetricaStorageUtilsAppMetricaStorageUtilsVendorBinary",
+            name: "AppMetricaStorageUtilsVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppMetricaStorageUtils.xcframework"
         ),
         .binaryTarget(
-            name: "AppMetricaSynchronizationAppMetricaSynchronizationVendorBinary",
+            name: "AppMetricaSynchronizationVendorBinary",
             path: "Artifacts/GoatPluginApplovin/AppMetricaSynchronization.xcframework"
         ),
         .binaryTarget(
-            name: "BidMachineBidMachineVendorBinary",
+            name: "BidMachineVendorBinary",
             path: "Artifacts/GoatPluginApplovin/BidMachine.xcframework"
         ),
         .binaryTarget(
-            name: "ChartboostSDKChartboostSDKVendorBinary",
+            name: "ChartboostSDKVendorBinary",
             path: "Artifacts/GoatPluginApplovin/ChartboostSDK.xcframework"
         ),
         .binaryTarget(
-            name: "FBAudienceNetworkFBAudienceNetworkVendorBinary",
+            name: "FBAudienceNetworkVendorBinary",
             path: "Artifacts/GoatPluginApplovin/FBAudienceNetwork.xcframework"
         ),
         .binaryTarget(
-            name: "GoogleMobileAdsSDKGoogleMobileAdsVendorBinary",
+            name: "GoogleMobileAdsVendorBinary",
             path: "Artifacts/GoatPluginApplovin/GoogleMobileAds.xcframework"
         ),
         .binaryTarget(
-            name: "GoogleUserMessagingPlatformUserMessagingPlatformVendorBinary",
+            name: "UserMessagingPlatformVendorBinary",
             path: "Artifacts/GoatPluginApplovin/UserMessagingPlatform.xcframework"
         ),
         .binaryTarget(
-            name: "IronSourceAdQualitySDKIronSourceAdQualitySDKVendorBinary",
+            name: "IronSourceAdQualitySDKVendorBinary",
             path: "Artifacts/GoatPluginApplovin/IronSourceAdQualitySDK.xcframework"
         ),
         .binaryTarget(
-            name: "KSCrashKSCrashVendorBinary",
+            name: "KSCrashVendorBinary",
             path: "Artifacts/GoatPluginApplovin/KSCrash.xcframework"
         ),
         .binaryTarget(
-            name: "MintegralAdSDKMTGSDKVendorBinary",
+            name: "MTGSDKVendorBinary",
             path: "Artifacts/GoatPluginApplovin/MTGSDK.xcframework"
         ),
         .binaryTarget(
-            name: "MintegralAdSDKMTGSDKBannerVendorBinary",
+            name: "MTGSDKBannerVendorBinary",
             path: "Artifacts/GoatPluginApplovin/MTGSDKBanner.xcframework"
         ),
         .binaryTarget(
-            name: "MintegralAdSDKMTGSDKBiddingVendorBinary",
+            name: "MTGSDKBiddingVendorBinary",
             path: "Artifacts/GoatPluginApplovin/MTGSDKBidding.xcframework"
         ),
         .binaryTarget(
-            name: "MintegralAdSDKMTGSDKInterstitialVideoVendorBinary",
+            name: "MTGSDKInterstitialVideoVendorBinary",
             path: "Artifacts/GoatPluginApplovin/MTGSDKInterstitialVideo.xcframework"
         ),
         .binaryTarget(
-            name: "MintegralAdSDKMTGSDKNativeAdvancedVendorBinary",
+            name: "MTGSDKNativeAdvancedVendorBinary",
             path: "Artifacts/GoatPluginApplovin/MTGSDKNativeAdvanced.xcframework"
         ),
         .binaryTarget(
-            name: "MintegralAdSDKMTGSDKNewInterstitialVendorBinary",
+            name: "MTGSDKNewInterstitialVendorBinary",
             path: "Artifacts/GoatPluginApplovin/MTGSDKNewInterstitial.xcframework"
         ),
         .binaryTarget(
-            name: "MintegralAdSDKMTGSDKRewardVendorBinary",
+            name: "MTGSDKRewardVendorBinary",
             path: "Artifacts/GoatPluginApplovin/MTGSDKReward.xcframework"
         ),
         .binaryTarget(
-            name: "MintegralAdSDKMTGSDKSplashVendorBinary",
+            name: "MTGSDKSplashVendorBinary",
             path: "Artifacts/GoatPluginApplovin/MTGSDKSplash.xcframework"
         ),
         .binaryTarget(
-            name: "MolocoSDKiOSMolocoSDKVendorBinary",
+            name: "MolocoSDKVendorBinary",
             path: "Artifacts/GoatPluginApplovin/MolocoSDK.xcframework"
         ),
         .binaryTarget(
-            name: "OMSDKAppodealOMSDKAppodealVendorBinary",
+            name: "OMSDKAppodealVendorBinary",
             path: "Artifacts/GoatPluginApplovin/OMSDK_Appodeal.xcframework"
         ),
         .binaryTarget(
-            name: "UnityAdsUnityAdsVendorBinary",
+            name: "UnityAdsVendorBinary",
             path: "Artifacts/GoatPluginApplovin/UnityAds.xcframework"
         ),
         .binaryTarget(
-            name: "UnityCoherenceLibUnityCoherenceLibVendorBinary",
+            name: "UnityCoherenceLibVendorBinary",
             path: "Artifacts/GoatPluginApplovin/UnityCoherenceLib.xcframework"
         ),
         .binaryTarget(
-            name: "VungleAdsVungleAdsSDKVendorBinary",
+            name: "VungleAdsSDKVendorBinary",
             path: "Artifacts/GoatPluginApplovin/VungleAdsSDK.xcframework"
         ),
         .binaryTarget(
-            name: "YandexMobileAdsYandexMobileAdsVendorBinary",
+            name: "YandexMobileAdsVendorBinary",
             path: "Artifacts/GoatPluginApplovin/YandexMobileAds.xcframework"
         ),
         .target(
             name: "GoatPluginApplovin",
-            dependencies: ["GoatSDKCore", "MaxSdkManagerBinary", "AppLovinMediationGoogleAdapterAppLovinMediationGoogleAdapterVendorBinary", "AppLovinSDKAppLovinSDKVendorBinary", "ChartboostSDKChartboostSDKVendorBinary", "GoogleMobileAdsSDKGoogleMobileAdsVendorBinary", "GoogleUserMessagingPlatformUserMessagingPlatformVendorBinary", "VungleAdsVungleAdsSDKVendorBinary"],
+            dependencies: ["GoatSDKCore", "MaxSdkManagerBinary", "AppLovinMediationGoogleAdapterVendorBinary", "AppLovinSDKVendorBinary", "ChartboostSDKVendorBinary", "GoogleMobileAdsVendorBinary", "UserMessagingPlatformVendorBinary", "VungleAdsSDKVendorBinary"],
             path: "Sources/GoatPluginApplovin",
             linkerSettings: [
                 .linkedLibrary("c++"),
@@ -545,12 +537,12 @@ let package = Package(
         ),
         .target(
             name: "GoatPluginApplovinMediationMeta",
-            dependencies: ["GoatPluginApplovin", "AppLovinMediationFacebookAdapterAppLovinMediationFacebookAdapterVendorBinary", "FBAudienceNetworkFBAudienceNetworkVendorBinary"],
+            dependencies: ["GoatPluginApplovin", "AppLovinMediationFacebookAdapterVendorBinary", "FBAudienceNetworkVendorBinary"],
             path: "Sources/GoatPluginApplovinMediationMeta",
         ),
         .target(
             name: "GoatPluginApplovinMediationMintegral",
-            dependencies: ["GoatPluginApplovin", "AdsGlobalPAGAdSDKVendorBinary", "AdsGlobalTikTokBusinessSDKVendorBinary", "AppLovinMediationMintegralAdapterAppLovinMediationMintegralAdapterVendorBinary", "MintegralAdSDKMTGSDKBannerVendorBinary", "MintegralAdSDKMTGSDKBiddingVendorBinary", "MintegralAdSDKMTGSDKInterstitialVideoVendorBinary", "MintegralAdSDKMTGSDKNativeAdvancedVendorBinary", "MintegralAdSDKMTGSDKNewInterstitialVendorBinary", "MintegralAdSDKMTGSDKRewardVendorBinary", "MintegralAdSDKMTGSDKSplashVendorBinary", "MintegralAdSDKMTGSDKVendorBinary"],
+            dependencies: ["GoatPluginApplovin", "AppLovinMediationMintegralAdapterVendorBinary", "MTGSDKBannerVendorBinary", "MTGSDKBiddingVendorBinary", "MTGSDKInterstitialVideoVendorBinary", "MTGSDKNativeAdvancedVendorBinary", "MTGSDKNewInterstitialVendorBinary", "MTGSDKRewardVendorBinary", "MTGSDKSplashVendorBinary", "MTGSDKVendorBinary", "PAGAdSDKVendorBinary", "TikTokBusinessSDKVendorBinary"],
             path: "Sources/GoatPluginApplovinMediationMintegral",
             resources: [
                 .copy("PAGAdSDK.bundle"),
@@ -559,7 +551,7 @@ let package = Package(
         ),
         .target(
             name: "GoatPluginApplovinMediationPangle",
-            dependencies: ["GoatPluginApplovin", "AdsGlobalPAGAdSDKVendorBinary", "AdsGlobalTikTokBusinessSDKVendorBinary", "AppLovinMediationByteDanceAdapterAppLovinMediationByteDanceAdapterVendorBinary"],
+            dependencies: ["GoatPluginApplovin", "AppLovinMediationByteDanceAdapterVendorBinary", "PAGAdSDKVendorBinary", "TikTokBusinessSDKVendorBinary"],
             path: "Sources/GoatPluginApplovinMediationPangle",
             resources: [
                 .copy("PAGAdSDK.bundle"),
@@ -567,22 +559,22 @@ let package = Package(
         ),
         .target(
             name: "GoatPluginApplovinMediationUnityAds",
-            dependencies: ["GoatPluginApplovin", "AppLovinMediationUnityAdsAdapterAppLovinMediationUnityAdsAdapterVendorBinary", "UnityAdsUnityAdsVendorBinary", "UnityCoherenceLibUnityCoherenceLibVendorBinary"],
+            dependencies: ["GoatPluginApplovin", "AppLovinMediationUnityAdsAdapterVendorBinary", "UnityAdsVendorBinary", "UnityCoherenceLibVendorBinary"],
             path: "Sources/GoatPluginApplovinMediationUnityAds",
         ),
         .target(
             name: "GoatPluginApplovinMediationBidMachine",
-            dependencies: ["GoatPluginApplovin", "AppLovinMediationBidMachineAdapterAppLovinMediationBidMachineAdapterVendorBinary", "BidMachineBidMachineVendorBinary", "OMSDKAppodealOMSDKAppodealVendorBinary"],
+            dependencies: ["GoatPluginApplovin", "AppLovinMediationBidMachineAdapterVendorBinary", "BidMachineVendorBinary", "OMSDKAppodealVendorBinary"],
             path: "Sources/GoatPluginApplovinMediationBidMachine",
         ),
         .target(
             name: "GoatPluginApplovinMediationMoloco",
-            dependencies: ["GoatPluginApplovin", "AppLovinMediationMolocoAdapterAppLovinMediationMolocoAdapterVendorBinary", "MolocoSDKiOSMolocoSDKVendorBinary"],
+            dependencies: ["GoatPluginApplovin", "AppLovinMediationMolocoAdapterVendorBinary", "MolocoSDKVendorBinary"],
             path: "Sources/GoatPluginApplovinMediationMoloco",
         ),
         .target(
             name: "GoatPluginApplovinMediationYandex",
-            dependencies: ["GoatPluginApplovin", "AppLovinMediationYandexAdapterAppLovinMediationYandexAdapterVendorBinary", "AppMetricaAdSupportAppMetricaAdSupportVendorBinary", "AppMetricaCoreAppMetricaCoreVendorBinary", "AppMetricaCoreExtensionAppMetricaCoreExtensionVendorBinary", "AppMetricaCoreUtilsAppMetricaCoreUtilsVendorBinary", "AppMetricaCrashesAppMetricaCrashesVendorBinary", "AppMetricaEncodingUtilsAppMetricaEncodingUtilsVendorBinary", "AppMetricaFMDBAppMetricaFMDBVendorBinary", "AppMetricaHostStateAppMetricaHostStateVendorBinary", "AppMetricaIDSyncAppMetricaIDSyncVendorBinary", "AppMetricaIdentifiersAppMetricaIdentifiersVendorBinary", "AppMetricaKeychainAppMetricaKeychainVendorBinary", "AppMetricaLibraryAdapterAppMetricaLibraryAdapterVendorBinary", "AppMetricaLogAppMetricaLogVendorBinary", "AppMetricaLogSwiftAppMetricaLogSwiftVendorBinary", "AppMetricaNetworkAppMetricaNetworkVendorBinary", "AppMetricaPlatformAppMetricaPlatformVendorBinary", "AppMetricaProtobufAppMetricaProtobufVendorBinary", "AppMetricaProtobufUtilsAppMetricaProtobufUtilsVendorBinary", "AppMetricaStorageUtilsAppMetricaStorageUtilsVendorBinary", "AppMetricaSynchronizationAppMetricaSynchronizationVendorBinary", "IronSourceAdQualitySDKIronSourceAdQualitySDKVendorBinary", "KSCrashKSCrashVendorBinary", "YandexMobileAdsYandexMobileAdsVendorBinary"],
+            dependencies: ["GoatPluginApplovin", "AppLovinMediationYandexAdapterVendorBinary", "AppMetricaAdSupportVendorBinary", "AppMetricaCoreExtensionVendorBinary", "AppMetricaCoreUtilsVendorBinary", "AppMetricaCoreVendorBinary", "AppMetricaCrashesVendorBinary", "AppMetricaEncodingUtilsVendorBinary", "AppMetricaFMDBVendorBinary", "AppMetricaHostStateVendorBinary", "AppMetricaIDSyncVendorBinary", "AppMetricaIdentifiersVendorBinary", "AppMetricaKeychainVendorBinary", "AppMetricaLibraryAdapterVendorBinary", "AppMetricaLogSwiftVendorBinary", "AppMetricaLogVendorBinary", "AppMetricaNetworkVendorBinary", "AppMetricaPlatformVendorBinary", "AppMetricaProtobufUtilsVendorBinary", "AppMetricaProtobufVendorBinary", "AppMetricaStorageUtilsVendorBinary", "AppMetricaSynchronizationVendorBinary", "IronSourceAdQualitySDKVendorBinary", "KSCrashVendorBinary", "YandexMobileAdsVendorBinary"],
             path: "Sources/GoatPluginApplovinMediationYandex",
         ),
         .target(

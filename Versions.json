@@ -1,11 +1,11 @@
 {
   "spmRepository": "RepositoryUrls.json → goatSdkSpmGitUrl（GitHub）",
   "thirdPartySpm": "vendored xcframework dirs under Artifacts/（ditto from GOAT_LIB）",
-  "packageReleaseTag": "5.13.5",
+  "packageReleaseTag": "5.13.6",
   "modules": {
     "GoatSDKCore": {
-      "podspecVersion": "5.13.5",
-      "artifactoryZip": "sdk-ios-5.13.5.zip",
+      "podspecVersion": "5.13.6",
+      "artifactoryZip": "sdk-ios-5.13.6.zip",
       "localEquivalent": "../GoatSDK.zip"
     },
     "GoatPluginApplovin": {
