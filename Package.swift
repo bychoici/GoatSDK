@@ -304,10 +304,6 @@ let package = Package(
             name: "GoatPluginVK",
             dependencies: ["GoatSDKCore", "VKSdkManagerBinary", "VKCaptchaSDKVendorBinary", "VKIDVendorBinary", "VKIDCoreVendorBinary"],
             path: "Sources/GoatPluginVK",
-            exclude: [
-                "VKID-Resources.bundle",
-                "VKID-Core-Resources.bundle",
-            ],
         ),
 
         .binaryTarget(
@@ -316,7 +312,7 @@ let package = Package(
         ),
         .binaryTarget(
             name: "PAGAdSDKVendorBinary",
-            url: "https://repo.goatgames.com/artifactory/goatgames/com/goatgames/sdk/spm-ios-PAGAdSDK/5.13.7-3fd01c3e659aede0/spm-ios-PAGAdSDK-5.13.7-3fd01c3e659aede0.zip",
+            url: "https://repo.goatgames.com/artifactory/goatgames/com/goatgames/sdk/spm-ios-PAGAdSDK/5.13.1-3fd01c3e659aede0/spm-ios-PAGAdSDK-5.13.1-3fd01c3e659aede0.zip",
             checksum: "3fd01c3e659aede087f07cbe89c815983185cb2bb4417715078b12862b54338e"
         ),
         .binaryTarget(
