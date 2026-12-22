@@ -1,11 +1,11 @@
 {
   "spmRepository": "RepositoryUrls.json → goatSdkSpmGitUrl（GitHub）",
   "thirdPartySpm": "GitHub .package URLs (spm-github-packages.json); TikTok + Naver Nid remain vendored zips only",
-  "packageReleaseTag": "5.13.11",
+  "packageReleaseTag": "5.13.12",
   "modules": {
     "GoatSDKCore": {
-      "podspecVersion": "5.13.11",
-      "artifactoryZip": "sdk-ios-5.13.11.zip",
+      "podspecVersion": "5.13.12",
+      "artifactoryZip": "sdk-ios-5.13.12.zip",
       "localEquivalent": "../GoatSDK.zip"
     },
     "GoatPluginApplovin": {
@@ -35,7 +35,7 @@
     "GoatPluginApplovinYandexAdapter": "GOAT_LIB / max.zip: AppLovinMediationYandexAdapter 8.6.0.0 + YandexMobileAds 8.6.0；SPM pin 8060000.0.0（官方 git tag，与 GOAT_LIB 一致）。",
     "GoatPluginFirebaseSPM": "firebase-ios-sdk 13.1.0 + GoogleSignIn-iOS 10.1.0 (required for gtm-session-fetcher / app-check alignment)",
     "GoatPluginAppsflyerSPM": "AppsFlyerFramework 7.0.4",
-    "GoatPluginTiktokSPM": "TikTokBusinessSDK 1.6.1 vendored xcframework in Artifacts/GoatPluginTiktok",
+    "GoatPluginTiktokSPM": "No Pangle: GoatPluginTiktok (vendored zip from GOAT_LIB/Tiktok). With GoatPluginApplovinMediationPangle: GoatPluginTiktokWithPangle (TikTok via AdsGlobalPackage 8.3.0-release.8). Do not link both TikTok products.",
     "GoatPluginNaverSPM": "Nid 5.1.0 vendored in Artifacts/GoatPluginNaver（与 GOAT_LIB/naver 一致；勿改用 naveridlogin-sdk-ios-swift）",
     "GoatPluginVKSPM": "VKID 3.0.0 via vkid-ios-sdk（VKCaptchaSDK 随官方包传递依赖）"
   }

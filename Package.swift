@@ -26,6 +26,7 @@ let package = Package(
         .library(name: "GoatPluginFirebase", targets: ["GoatPluginFirebase"]),
         .library(name: "GoatPluginNaver", targets: ["GoatPluginNaver"]),
         .library(name: "GoatPluginTiktok", targets: ["GoatPluginTiktok"]),
+        .library(name: "GoatPluginTiktokWithPangle", targets: ["GoatPluginTiktokWithPangle"]),
         .library(name: "GoatPluginVK", targets: ["GoatPluginVK"]),
     ],
     dependencies: [
@@ -34,6 +35,7 @@ let package = Package(
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-Meta.git", exact: "6220004.0.0"),
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-Mintegral.git", exact: "801070001.0.0"),
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-Pangle.git", exact: "803000800.0.0"),
+        .package(url: "https://github.com/bytedance/AdsGlobalPackage.git", exact: "8.3.0-release.8"),
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-UnityAds.git", exact: "4210000.0.0"),
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-BidMachine.git", exact: "308020000.0.0"),
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-Moloco.git", exact: "4110100.0.0"),
@@ -133,6 +135,18 @@ let package = Package(
         .target(
             name: "GoatPluginTiktok",
             dependencies: ["GoatSDKCore", "TiktokSdkManagerBinary", "TikTokBusinessSDKBinary"],
+            path: "Sources/GoatPluginTiktok",
+            linkerSettings: [
+                .linkedLibrary("c++"),
+            ],
+        ),
+        .target(
+            name: "GoatPluginTiktokWithPangle",
+            dependencies: [
+                "GoatSDKCore",
+                "TiktokSdkManagerBinary",
+                .product(name: "TikTokBusinessSDK", package: "AdsGlobalPackage"),
+            ],
             path: "Sources/GoatPluginTiktok",
             linkerSettings: [
                 .linkedLibrary("c++"),

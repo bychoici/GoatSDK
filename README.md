@@ -4,7 +4,9 @@
 ## Products
 
 必须添加：`GoatSDKCore`、
-按需添加：`GoatPluginAppsflyer`、`GoatPluginFacebook`、`GoatPluginFirebase`、`GoatPluginTiktok`、`GoatPluginVK`、`GoatPluginNaver`、`GoatPluginApplovin`。
+按需添加：`GoatPluginAppsflyer`、`GoatPluginFacebook`、`GoatPluginFirebase`、`GoatPluginVK`、`GoatPluginNaver`、`GoatPluginApplovin`。
+
+**TikTok 事件（二选一）**：无 `GoatPluginApplovinMediationPangle` → **`GoatPluginTiktok`**（仓内 vendored zip，`GOAT_LIB/Tiktok`）；有 Pangle → **`GoatPluginTiktokWithPangle`**（与 MAX 共用 `AdsGlobalPackage` 的 TikTok）。勿同时勾选二者。
 
 **AppLovin MAX**：必须先添加 `GoatPluginApplovin`（**默认捆绑** `MaxSdkManager` + **AppLovinSDK** + **Google / Chartboost / Liftoff** adapter，Core 与 MAX 不可解耦）。其余 mediation（Meta、Mintegral、Pangle 等）按需添加 `GoatPluginApplovinMediation*`；迁移期可用 `GoatPluginApplovinMediationAll`（不含已默认捆绑的三家网络）。
 
