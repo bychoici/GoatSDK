@@ -1,0 +1,1 @@
+// Goat Games — SPM module marker for GoatPluginTiktokWithPangle (TikTok via AdsGlobalPackage)

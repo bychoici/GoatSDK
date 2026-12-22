@@ -147,7 +147,7 @@ let package = Package(
                 "TiktokSdkManagerBinary",
                 .product(name: "TikTokBusinessSDK", package: "AdsGlobalPackage"),
             ],
-            path: "Sources/GoatPluginTiktok",
+            path: "Sources/GoatPluginTiktokWithPangle",
             linkerSettings: [
                 .linkedLibrary("c++"),
             ],
