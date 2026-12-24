@@ -1,11 +1,11 @@
 {
   "spmRepository": "RepositoryUrls.json → goatSdkSpmGitUrl（GitHub）",
   "thirdPartySpm": "GitHub .package URLs (spm-github-packages.json); TikTok + Naver Nid remain vendored zips only",
-  "packageReleaseTag": "5.13.14",
+  "packageReleaseTag": "5.14.0",
   "modules": {
     "GoatSDKCore": {
-      "podspecVersion": "5.13.14",
-      "artifactoryZip": "sdk-ios-5.13.14.zip",
+      "podspecVersion": "5.14.0",
+      "artifactoryZip": "sdk-ios-5.14.0.zip",
       "localEquivalent": "../GoatSDK.zip"
     },
     "GoatPluginApplovin": {
